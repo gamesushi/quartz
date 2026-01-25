@@ -1,0 +1,25 @@
+﻿00_Index.md
+01_Cover.md
+02_Half_Title.md
+03_Title_Page.md
+04_Copyright_Page.md
+05_Dedication.md
+06_Table_of_Contents.md
+07_List_of_Abbreviations.md
+08_Foreword.md
+09_Acknowledgments.md
+10_Author_Bio.md
+12_Introduction_to_the_Second_Edition.md
+Card Draw, Limits,.md
+Deﬁnition.md
+Discussion.md
+Game Index.md
+Index.md
+Worker Placement\Acquiring and Losing Workers.md
+Worker Placement\Adding and Blocking Buildings.md
+Worker Placement\Building Actions and Rewards.md
+Worker Placement\Single Workers.md
+Worker Placement\Standard Worker Placement.md
+Worker Placement\Turn Order and Resolution Order.md
+Worker Placement\Workers of Diﬀering Types.md
+Worker Placement\Workers-As-Dice.md
