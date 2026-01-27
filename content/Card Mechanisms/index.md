@@ -11,6 +11,7 @@
 - [[Deck Construction]]
 - [[Multi-Use Cards]]
 - [[Tags]]
+- [[Move Through Deck]]
 
 :::
 
@@ -27,5 +28,6 @@
 - [[Deck Construction|套牌构筑]]
 - [[Multi-Use Cards|多用途卡牌]]
 - [[Tags|标签]]
+- [[Move Through Deck|牌库循环]]
 
 :::
