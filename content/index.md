@@ -1,7 +1,3 @@
----
-title: Home
----
-
 :::lang en
 
 # 📘 Building Blocks of Tabletop Game Design
