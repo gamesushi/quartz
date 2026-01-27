@@ -1,5 +1,4 @@
 :::lang en
-![[page_578.png]]
 
 ?
 
@@ -32,10 +31,9 @@ Glory to Rome (Chudyk, 2005)
 La Granja (Keller and Odendahl, 2014)
 We the People (Herman, 1993)
 
-![[page_581.png]]
 :::
+
 :::lang zh
-![[page_578.png]]
 
 ?
 
@@ -68,5 +66,4 @@ Glory to Rome (Chudyk, 2005) - 《罗马荣光》
 La Granja (Keller and Odendahl, 2014) - 《La Granja》
 We the People (Herman, 1993) - 《We the People》
 
-![[page_581.png]]
 :::

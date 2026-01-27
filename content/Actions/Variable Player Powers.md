@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p138_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Sentinels of the Multiverse (Badell, Bender, and Rebottaro, 2011)
 Sidereal Confluence: Trading and Negotiation in the Elysian Quadrant (Deichmann, 2017)
 Spirit Island (Reuss, 2017)
 
-![[page_139.png]]
 :::
+
 :::lang zh
+
 ![[p138_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Sentinels of the Multiverse (Badell, Bender, and Rebottaro, 2011) - 《多重宇
 Sidereal Confluence: Trading and Negotiation in the Elysian Quadrant (Deichmann, 2017) - 《恒星会流：伊利森象限的贸易与谈判》
 Spirit Island (Reuss, 2017) - 《灵迹岛》
 
-![[page_139.png]]
 :::

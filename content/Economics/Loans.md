@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p351_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Railroad Tycoon: The Boardgame (Drover and Wallace, 2005)
 Railways of the World (Drover and Wallace, 2005)
 Wealth of Nations (Carroll, 2008)
 
-![[page_352.png]]
 :::
+
 :::lang zh
+
 ![[p351_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Railroad Tycoon: The Boardgame (Drover and Wallace, 2005) - 《铁路大亨》
 Railways of the World (Drover and Wallace, 2005) - 《世界铁路》
 Wealth of Nations (Carroll, 2008) - 《国富论》
 
-![[page_352.png]]
 :::

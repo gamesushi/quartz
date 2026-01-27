@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p319_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ Puzzle Strike (Sirlin, 2010)
 Sagrada (Andrews, 2017)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_321.png]]
 :::
+
 :::lang zh
+
 ![[p319_0.png]]
 
 # 描述
@@ -54,5 +56,4 @@ Puzzle Strike (Sirlin, 2010) - 《Puzzle Strike》
 Sagrada (Andrews, 2017) - 《彩色玻璃窗/Sagrada》
 Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 
-![[page_321.png]]
 :::

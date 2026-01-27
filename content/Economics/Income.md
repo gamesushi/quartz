@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p347_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ Le Havre (Rosenberg, 2008)
 Monopoly (Darrow and Magie, 1933)
 Nippon (Sentieiro and Soledade, 2015)
 
-![[page_348.png]]
 :::
+
 :::lang zh
+
 ![[p347_0.png]]
 
 # 描述
@@ -52,5 +54,4 @@ Le Havre (Rosenberg, 2008) - 《勒阿弗尔》
 Monopoly (Darrow and Magie, 1933) - 《大富翁》
 Nippon (Sentieiro and Soledade, 2015) - 《日本工业革命》
 
-![[page_348.png]]
 :::

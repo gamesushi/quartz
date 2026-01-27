@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p124_0.png]]
 
 # Description
@@ -29,9 +30,10 @@ Space Alert (Chvátil, 2008)
 Twin Tin Bots (Keyaerts, 2013)
 Valparaiso (Malz and Malz, 2018)
 
-![[page_126.png]]
 :::
+
 :::lang zh
+
 ![[p124_0.png]]
 
 # 描述
@@ -64,5 +66,4 @@ Space Alert (Chvátil, 2008) - 《太空警报》
 Twin Tin Bots (Keyaerts, 2013) - 《双子机器人》
 Valparaiso (Malz and Malz, 2018) - 《瓦尔帕莱索》
 
-![[page_126.png]]
 :::

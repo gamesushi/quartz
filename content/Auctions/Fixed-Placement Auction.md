@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p423_0.png]]
 
 # Description
@@ -20,8 +21,11 @@ Vegas Showdown (Stern, 2005)
 Illustration 8.4  The auction tracks from Vegas Showdown. Each player places a token on the track to indicate their bid on that lot. If a token is overbid, it is returned to the owner to be placed again.
 
 ![[p425_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p423_0.png]]
 
 # 描述
@@ -43,4 +47,5 @@ Vegas Showdown (Stern, 2005) - 《Vegas Showdown》
 插图 8.4 《Vegas Showdown》的拍卖轨道。每个玩家在轨道上放置一个标记以指示他们对该批次的出价。如果标记被超过，它将返回给所有者以再次放置。
 
 ![[p425_0.png]]
+
 :::

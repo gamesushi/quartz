@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p349_0.png]]
 
 # Description
@@ -19,8 +20,11 @@ Hearthstone (Donais and Sakomoto, 2014)
 Illustration 7.3  Agricola player board. If there are two or more of a given type of animal, one more is added. So in this example, one more sheep (white) and cow (brown) will be added. The lone pig (black) does not create an additional pig.
 
 ![[p350_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p349_0.png]]
 
 # 描述
@@ -41,4 +45,5 @@ Hearthstone (Donais and Sakomoto, 2014) - 《炉石传说》
 插图7.3 《农场主》玩家版图。如果给定类型的动物有两只或更多，则添加一只。所以在这个例子中，将添加一只羊（白色）和一只牛（棕色）。那只猪（黑色）不会产生额外的猪。
 
 ![[p350_0.png]]
+
 :::

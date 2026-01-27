@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p251_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ The Expanse Board Game (Engelstein, 2017)
 Power Grid (Friese, 2004)
 Small World (Keyaerts, 2009)
 
-![[page_252.png]]
 :::
+
 :::lang zh
+
 ![[p251_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ The Expanse Board Game (Engelstein, 2017) - 《苍穹浩瀚》
 Power Grid (Friese, 2004) - 《电力公司》
 Small World (Keyaerts, 2009) - 《小世界》
 
-![[page_252.png]]
 :::

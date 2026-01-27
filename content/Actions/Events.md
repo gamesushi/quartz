@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p150_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Terra Mystica (Drögemüller and Ostertag, 2012)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Warhammer 40,000 (Chambers, Johnson, Priestly, and Torpe, 1993)
 
-![[page_151.png]]
 :::
+
 :::lang zh
+
 ![[p150_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Terra Mystica (Drögemüller and Ostertag, 2012) - 《神秘大地》
 Trough the Ages: A Story of Civilization (Chvátil, 2006) - 《历史巨轮》
 Warhammer 40,000 (Chambers, Johnson, Priestly, and Torpe, 1993) - 《战锤40K》
 
-![[page_151.png]]
 :::

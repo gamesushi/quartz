@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p195_0.png]]
 
 # Description
@@ -23,8 +24,6 @@ Diskwars (Gelle, Hardy, Jolly, and Petersen, 1999)
 Don’t Break the Ice (Uncredited, 1965)
 Dungeon Fighter (Buonfino, Silva, and Sorrentino, 2011)
 
-![[page_196.png]]
-
 Flick ’em Up (Beaujannot and Monpertuis, 2015)
 Flip Ships (Klenko, 2017)
 Gulo Gulo (Granau, Kramer, and Raggan, 2003)
@@ -41,9 +40,10 @@ Space Cadets (Engelstein, Engelstein, and Engelstein, 2012)
 Villa Paletti (Payne, 2001)
 Wallenstein (Henn, 2002)
 
-![[page_197.png]]
 :::
+
 :::lang zh
+
 ![[p195_0.png]]
 
 # 描述
@@ -68,8 +68,6 @@ Diskwars (Gelle, Hardy, Jolly, and Petersen, 1999) - 《Diskwars》
 Don’t Break the Ice (Uncredited, 1965) - 《敲冰块》
 Dungeon Fighter (Buonfino, Silva, and Sorrentino, 2011) - 《Dungeon Fighter》
 
-![[page_196.png]]
-
 Flick ’em Up (Beaujannot and Monpertuis, 2015) - 《Flick ’em Up》
 Flip Ships (Klenko, 2017) - 《Flip Ships》
 Gulo Gulo (Granau, Kramer, and Raggan, 2003) - 《Gulo Gulo》
@@ -86,5 +84,4 @@ Space Cadets (Engelstein, Engelstein, and Engelstein, 2012) - 《太空学员》
 Villa Paletti (Payne, 2001) - 《Villa Paletti》
 Wallenstein (Henn, 2002) - 《Wallenstein》
 
-![[page_197.png]]
 :::

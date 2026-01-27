@@ -1,3 +1,13 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+html[saved-language="en"] .lang-zh {
+  display: none !important;
+}
+html[saved-language="zh"] .lang-en {
+  display: none !important;
+}
+span.lang-en, span.lang-zh {
+  display: inline;
+}
+

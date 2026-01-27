@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p244_0.png]]
 
 # Description
@@ -32,9 +33,10 @@ Small World (Keyaerts, 2009)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_246.png]]
 :::
+
 :::lang zh
+
 ![[p244_0.png]]
 
 # 描述
@@ -68,5 +70,4 @@ Small World (Keyaerts, 2009) - 《小世界》
 Trough the Ages: A Story of Civilization (Chvátil, 2006) - 《历史巨轮》
 Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 
-![[page_246.png]]
 :::

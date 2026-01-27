@@ -1,29 +1,22 @@
-﻿:::lang en
+:::lang en
+
 # Introduction to the Second Edition
 
 ## Page 31
 
 xxxv Introduction to the Second Edition Geoffrey Engelstein and Isaac Shalev ў ў As we were writing the first edition of Building Blocks, we swung back and forth between thinking it was a terrific idea and a horrible idea. Games are so varied, and the creativity and imagination that designers bring to the medium are so expansive that it seemed quixotic and hubristic for us to attempt to draw boundaries around gameplay and say here is something that is worth naming and learning about. Getting laughed out of the room was a distinct possibility. Instead, we have been overwhelmed by the support this project has received since publication and gratified that it was accepted in the manner in which it was intended—as a stepping-stone to building a common vocabulary among game designers and not an exhaustive, definitive reference. It has been exciting to hear from teachers who have used it to give students a good grounding in core concepts, new designers looking for a place to start, and experienced designers brainstorming and drawing connections between mechanisms they may not have considered or may have simply forgotten about. Shortly after publication, we were approached by BoardGameGeek​.co​m, the premier online database of board game information, about incorporating the nomenclature of Building Blocks into their mechanism classification system. We were very pleased to work with them to develop that and also to review the classification of new games as a way to help us hone our definitions of certain mechanisms and identify new and overlooked mechanics, many of which have been incorporated into this new edition. We were also approached by Matt Smith and Andrew Peterson of Ferris State University, who had incorporated the mechanisms into their curriculum and developed a card deck to help designers brainstorm and iterate
 
-![[page_31.png]]
-
 ## Page 32
 
 xxxvi ﻿Introduction to the Second Edition through their designs. We were happy to support the project, which has since been published as The Rapid Prototyping Game by CRC Press. We are also very grateful and pleased that Building Blocks has been translated into several foreign languages, with more languages on the way. Creating a common design language means reaching across and bridging many language and culture gaps, and we have been lucky to work with partners from around the world who are as passionate as we are about game design. The success of the first edition has enabled the publication of this expanded and enhanced version. We have added many mechanisms which needed to be cut from the first edition due to space constraints, as well as incorporated color photographs of game elements to better illustrate certain mechanisms. We hope that you find this new version even more useful. For those who are familiar with the first edition, these are the new mechanisms that have been added: • ACT-19 Bingo • ACT-20 Layering • ACT-21 Slide/Push • ACT-22 Matching • ACT-23 Drawing • AUC-17 Bids as Wagers • AUC-18 Auction Compensation • CAR-07 Deck Constructions • CAR-08 Multi-Use Cards • CAR-09 Tags • ECO-20 Resource Queue • RES-23 Hot Potato • RES-24 Flicking • RES-25 Stacking and Balancing • RES-26 Neighbor Scope • UNC-12 Deduction • UNC-13 Induction • UNC-14 Questions and Answers • VIC-21 Ordering In addition, many of the mechanisms have been updated and expanded with new examples and considerations. We have also replaced some of the examples from the first edition in response to the revelations of unacceptable conduct and odious beliefs,
-
-![[page_32.png]]
 
 ## Page 33
 
 xxxvii ﻿Introduction to the Second Edition including misogyny, violence against women, racism, homophobia, and transphobia among designers of many beloved and excellent games. When we wrote the first edition, we did not consider the impact of including these games in our discussion, and we now try to rectify that mistake. We have replaced references when we could find equivalent examples, but we did retain references that we felt we could not omit or substitute for because of their uniqueness or importance. This is an uncomfortable and imperfect compromise that we reached in consultation with a diverse group of advisers, including people directly impacted by the conduct in question. We hope we made an honorable and constructive decision, and we are grateful to everyone who guided us. This book is better thanks to their labor. Tanks again to the gaming community that has supported this project and made it a success. Isaac and Geoff
 
-![[page_33.png]]
-
 ## Page 34
 
 Game Structure ў ў The first choice that designers make about a game is the game’s basic structure. Who wins? Who loses? What is the overall scope of the game experience? Will it be just one game or perhaps a series of hands? Maybe, the game will encompass many scenarios, with game-state information persisting from play to play? The last 20 years of tabletop gaming have brought us enormous innovation in game structures, with no signs of slowing down. Consideration of game structure raises the question of what it means to actually play the game. In a cooperative game, is the discussion among the players over which action to take the core of the gameplay, or is it the active player executing the action that is core? In games which limit communication, is the main gameplay overcoming the communication limits or solving the puzzle that the game presents? Designers need to be sensitive to participation issues in team games as well, because the game itself may force most of the action over to one teammate at the expense of another, which impacts player experience. An increasingly popular trend is the inclusion of multiple game structures in the same box. For example, Mage Knight includes ways to play competitively, cooperatively, and solo. This extends the potential audience for the game. In this chapter, we’ll consider both the traditional structures like competitive and team games, as well as the latest ideas in scenario-based, legacy, and consumable games. DOI:  10.1201/9781003179184-1
-
-![[page_34.png]]
 
 ## Page 35
 
@@ -73,13 +66,9 @@ Quite a few games call for cooperative play among players, including team games,
 
 STR-02 Cooperative Games﻿ players on the same team and foster comradery while allowing experienced players to help teach both the mechanics and strategy of the game, without facing conflicting incentives. For many new players, cooperative games are not only a gateway into gaming but a mainstay of their ongoing consumption of games. Cooperative games can broadly be placed into two categories: those with artificial intelligence (AI) and those without. Cooperative games with an AI, like Sentinels of the Multiverse and Mice and Mystics, feature an opponent or opponents who behave according to a simple artificial intelligence, encoded by the designer. In Sentinels, the AI is driven by a deck of cards that governs the actions of the enemy villains and the players they will target. Mice has a simple algorithm that players use to control the play of enemy figures. Non-AI games like Hanabi, the revolutionary Antoine Bauza title, and Mysterium present players with a puzzle to solve and limitations on time, resources, and interaction that players must contend with. However, these games have no villain or opposing force that drives the action and actively confronts the players. Another consideration for the designer of cooperative games is keeping the difficulty consistent while scaling with a number of players. If each player has a set number of actions they may perform on their turn (as in Pandemic, for example), four players will have twice as many actions per round as two players. While there are many techniques, a very common design pattern is alternating between a player taking a turn and the game taking a turn—basically alternating “Good thing” (player actions) with “Bad thing” (game actions). This scales naturally as the number of players increases. Another distinction between different kinds of cooperative games is whether each player retains agency over their in-game resources, actions, and choices or they seek consensus for all decisions, even if they nominally represent separate in-game characters. We might call the former game a partnership game and the latter a collaborative one. In general, cooperative games will tend to be played collaboratively unless the rules specifically and sub-stantially impede this collaboration and force players to make independent decisions rather than build consensus. Examples include limits on communications, time, and focus. For some players, collaborative play contributes to the “alpha player problem,” also known as “quarterbacking,” in which some player takes control of the group discussion and decision-making and creates a negative play experience by overriding other players. There are many possible reasons for the
 
-![[page_38.png]]
-
 ## Page 39
 
 rise of an alpha player problem, many ways that problem can manifest, and a thicket of contributory social dynamics that are beyond the scope of this work. While some players and designers believe that the alpha player problem is a group-composition problem or a problem of unshared assumptions rather than a design problem, some design choices will make a game more vulnerable to alpha player takeovers. In particular, when all players share the same information and the game state is not too complex, alpha player behavior becomes likelier. At the other end of the spectrum are games which cannot be taken over by an alpha player. Magic Maze and others of its type make player communication a game mechanism, such that players can’t freely share information or advise one another on how to play. The Mind takes this to an extreme by forbidding players from having any kind of communication about which cards they hold. These types of communication limitations (UNC-06) may be presented like any other rule, but they do not actually create a bright line of which conduct is and is not permitted. Rather, these games can be played somewhat differently by each group, with the precise contours of allowable communication varying by tacit or overt agreement. This approach is deeply polarizing, and some players will utterly reject these kinds of games or cast doubt on whether they are games at all. That said, these communication restrictions have the potential to create incredible experiences that connect participants to one another on an almost mystical level. Communication limitations are only one approach to preventing players from achieving consensus-based play. Space Cadets, Space Alert, and FUSE introduce a real-time element that forces players to make independent decisions because there is no time for players to collaborate. Other games attempt to strongly connect players to their roles, provide them with hidden information, or make operating their roles especially complicated. Mechs vs. Minions and Spirit Island both make it challenging for players to decipher each other’s powers and possibilities. Sentinels of the Multiverse attempts something similar by providing each player with a unique preconstructed deck. Escape room games from T.I.M.E Stories to the Exit and Unlock series sometimes bar players from sharing information too specifically as well. The variety of challenges and puzzles these games offer, and even the various roles that players can take in the solving effort, all help ensure that every player finds a satisfying way to participate in the game. Another notable trend in cooperative game design is the conversion of one-vs.-many, “overlord”-style games into co-ops with the assistance of an app. Mansions of Madness: Second Edition and Star Wars: Imperial Assault
-
-![[page_39.png]]
 
 ## Page 40
 
@@ -109,8 +98,6 @@ Star Wars: Imperial Assault (Kemppainen, Konieczka, and Ying, 2014)
 T.I.M.E Stories (Chassenet and Rozoy, 2015)
 Unlock! series (Various, 2017)
 
-![[page_40.png]]
-
 ## Page 41
 
 STR-03 Team-Based Games
@@ -129,13 +116,9 @@ Team-based play is an ancient human pastime and is prevalent in sports, classic 
 
 STR-03 Team-Based Games﻿ Assigning players to teams in secret is a common trope in social deduction and betrayal-style games. In Werewolf, the werewolves know one another, but the villagers are left to deduce who is a fellow human and who might devour them in the night. In Battlestar Galactica, neither humans nor Cylons are revealed to one another, leading to intense suspicion and paranoia. Battlestar Galactica features a further twist: team assignments are not static, and a player might start the game as a human, only to become a Cylon in a mid-game loyalty phase that can potentially reassign players from the human to the Cylon side. Some games support partnering at the meta-game level. In Risk, Diplomacy, and many other games, the rules specify that alliances can be formed and broken freely. There are even games that further encode these alliances into the rules. Dune provides for different end-game conditions for alliances with different numbers of factions, includes a specific phase when alliances may be formed, and has rules governing the conduct of allies (e.g., they may not attack each other). Eclipse establishes economic advantages for allying with other players, while limiting the number of these allegiances and enforcing in-game penalties on betrayers. There is a great deal of fluidity between games that allow for coordination in play and those that have explicit mechanisms to support that coordination. Another common approach to team-based games is to assign players different roles in the game. This goes well beyond the distinct player abilities common to many co-op games. Party games from Celebrity to Taboo to Codenames feature one player in a clue-giving role, with one or more teammates in a guessing role. This structure is especially suitable for party games because of the concurrent play of the guessers and the ability for the game structure to support large numbers of players at any one time. It also allows players to easily enter and exit from a game without negatively impacting the overall play experience for other players. It is not just party games that embrace role separation, though. Space Cadets: Dice Duel and Captain Sonar both have players crewing a ship as engineers, radar operators, captains, and weapons specialists. Each player plays a mini-game to model their function within the ship, and the broader game is the sum of these coordinated parts. Sometimes, these roles can be fixed for the whole game, sometimes, players will rotate through the roles every round, and sometimes, the game itself will force players to change roles. This last approach can be thematically interesting and appealing to experienced players but can be especially challenging for new players, who can easily be disoriented when forced to change roles. It also makes teaching
 
-![[page_42.png]]
-
 ## Page 43
 
 these games much more difficult, since, in theory, every player needs to know every mini-game before the play can begin. Designers need to take this into account, perhaps by reserving role-changing cards and other triggers for advanced play only. Somewhat less common are team games with more than two teams competing at once. Skirmish games like Star Wars: X-Wing can allow for these types of modes, but there are even more unusual examples. Cyclades with the Titans expansion enables a 2v2v2 mode, and Ticket to Ride: Asia also supports 2v2v2 play. Team modes are fairly common in otherwise non-team games, and some team modes are attempts to enable a 1v1 game to scale to a higher player count. The aforementioned Axis & Allies and War of the Ring have team modes, but players may simply choose to play using the 1v1 rules and have teammates collaborate in decision-making instead of using the formal rules for team play. Two other game genres feature partnerships. Card games, especially those in the trick-taking family, are one. The other partnership genre is dexterity games. Flick ’em Up has explicit partnership rules, and many flicking games like PitchCar and Caveman Curling are amenable to alternating play. Another very popular game structure is One vs. All. This structure is especially suitable for hidden-movement hunting games, in which one player attempts to escape from a group of hunters, like Scotland Yard, Specter Ops, and Hunt for the Ring. It’s also common in overlord-style games where one player controls the “bad guys” and the other players each control an individual hero. Conan, Star Wars: Imperial Assault, and Level 7 [Omega Protocol] all feature this style of play. Fantasy Flight Games has converted many of its overlord games into cooperative games by introducing an app to control the overlord player. What distinguishes One vs. All most sharply from other team games is the asymmetric nature of the factions. In hunting games, each player typically controls only one character, but the characters tend to have very distinct abilities, and the victory conditions for the two sides are different too. In overlord games, the overlord usually controls a whole host of minions that they can deploy, whereas the other players control only one
-
-![[page_43.png]]
 
 ## Page 44
 
@@ -167,8 +150,6 @@ Star Wars: Imperial Assault (Kemppainen, Konieczka, and Ying, 2014)
 Taboo (Hersch, 1989)
 War of the Ring (Second Edition) (Di Meglio, Maggi, and Nepitello, 2012)
 
-![[page_44.png]]
-
 ## Page 45
 
 STR-04 Solo Games
@@ -186,8 +167,6 @@ Solo games can stretch the definition of what a game is, but solo games have bee
 ## Page 46
 
 STR-04 Solo Games﻿ AI-based. In goal-based games, players try to achieve some goal, usually a Victory Point (VP) total, within a certain number of turns, or a certain amount of time. This type of design is most similar to multiplayer cooperative games. These games might have an AI opponent of sorts, but typically the opponent is an asymmetric villain of some kind, or even an entirely abstract process, like a spreading fire in Flash Point: Fire Rescue. The AI is not an automated version of a human player who competes as another human player might. Record-based games are those whose goal is to beat your previous high score. While this may seem like a mundane and dull victory condition, some games have developed large solitaire followings, complete with ladders and statistics that transform the game from a solo game to a community-based meta-competition. Ganz schön clever is one example of this type of game and community competition. Some goal-based games can also work as recordbased games, as long as some scoring metric can be captured that adequately measures game performance. Super Skill Pinball uses this method to great effect, as the pinball metaphor naturally lends itself to players competing for the high score. AI-based games attempt to recreate the multiplayer experience by introducing an automated player or players. Typically, this means some basic algorithm governs the moves of the AI player. These systems can be challenging to design and usually depend on decision flowcharts, as well as dice, cards, or other randomizers to create uncertainty about the AI player’s choices. However, other approaches to AI opponents are also possible, as shown by Morten Monrad Pedersen’s Automa system. Pedersen’s Automa system is more a philosophy and approach than an official system, and he and many other designers have used its principles to create Automas for games as varied as Scythe, Anachrony, Baseball Highlights 2045, and Between Two Cities. The key principles are that the solo game should feel as much as possible like the multiplayer game and that AIs should be representational, rather than procedural. The AI doesn’t observe the rules and doesn’t play the game as a player might. Rather, the AI focuses on the impact that an opponent has on the player’s plans and emulates those—a kind of Potemkin player. In Pedersen’s words, the AI is only the shell of a human player, and while the humans in a game of Viticulture have vineyards and grow grapes, the Automa players do not; they just give the impression that they do. In practice, Automas will claim action spaces, draft cards, block routes, and otherwise interfere with human players, but they will not collect resources, build buildings, or score victory points.
-
-![[page_46.png]]
 
 ## Page 47
 
@@ -214,8 +193,6 @@ Scythe (Stegmaier, 2016)
 Terraforming Mars (Fryxelius, 2016)
 The Peloponnesian War (Herman, 1991)
 
-![[page_47.png]]
-
 ## Page 48
 
 STR-05 Semi-Cooperative Games﻿ STR-05 Semi-Cooperative Games
@@ -234,8 +211,6 @@ Semi-cooperative games are like cooperative games because players can all lose t
 
 a semi-cooperative structure can create memorable moments of last-second betrayal and competitive jockeying for position. Semi-cooperative games are fascinating as a design study because of how players engage with them. Many groups will play semi-cooperatives as co-ops, ignoring the individual win conditions or treating them as a means for recognizing a great performance by some players, rather than as a win condition to be claimed. Others will embrace the notion of an individual win and engage in brinksmanship in almost total violation of the cooperative element of the game. Despite the broad range of possible play styles, each group typically has a very narrow idea of the “right way” to play the game. In other words, it’s unlikely that the same group would play Arkham Horror as a total co-op one night and then as a semi-co-op another night. Actually, you might be hard-pressed to find anyone who plays Arkham Horror with any care for the individual win condition. The game holds little attraction for players looking for that experience. Crafting a semi-co-op that is satisfying to play and that manages to incentivize both the individual and cooperative aspects of the game is like trying to land a jet plane in a phone booth. Another route a designer can consider is introducing cooperative elements into a competitive game without creating a cooperative loss condition. Games like Kingsburg and Survive: Escape from Atlantis achieve this in different ways. In Kingsburg, all players must face a common foe at the end of each year. In Survive, players can share common resources like lifeboats to escape the ocean’s dangers. These cooperative opportunities can enrich the game and create internal drama without confusing players as to their incentives or causing distress over what type of game players they thought they sat down to. Note that this structure is not applicable to games where players sometimes cooperate and sometimes compete but where one player ultimately wins. The “everyone loses” condition is a necessary component of semi-cooperative games under our definition. Games that feature both cooperation and competition but only a single winner are not structurally distinct from competitive games (STR-01), though they often have explicit Negotiation mechanisms (ECO-18).
 
-![[page_49.png]]
-
 ## Page 50
 
 STR-05 Semi-Cooperative Games﻿
@@ -252,8 +227,6 @@ Legendary Encounters family of deck-building games (Cichoski and Mandel, 2014)
 The Omega Virus (Gray, 1992)
 Republic of Rome (Berthold, Greenwood, and Haines, 1990)
 Survive: Escape from Atlantis (Courtland-Smith, 1982)
-
-![[page_50.png]]
 
 ## Page 51
 
@@ -282,8 +255,6 @@ Jenga (Scott, 1983)
 Pairs (Ernest, Glumpler, and Peterson, 2014)
 Rhino Hero (Frisco and Strumph, 2011)
 
-![[page_52.png]]
-
 ## Page 53
 
 STR-07 Traitor Games
@@ -310,8 +281,6 @@ Dead of Winter: A Crossroads Game (Gilmour and Vega, 2014)
 Saboteur (Moyersoen, 2004)
 Shadows over Camelot (Cathala and Laget, 2005)
 Werewolf (Davidoff and Plotkin, 1986)
-
-![[page_54.png]]
 
 ## Page 55
 
@@ -340,13 +309,9 @@ Dead of Winter: A Crossroads Game (Gilmour and Vega, 2014)
 Deckscape (Chiachierra and Sorrentino, 2017)
 Exit: The Game (Brand and Brand, 2016)
 
-![[page_56.png]]
-
 ## Page 57
 
 Mechs vs. Minions (Cantrell, Ernst, Librande, Saraswat, and Tiras, 2016) Memoir ’44 (Borg, 2004) Near and Far (Laukat, 2017) Oath (Wehrle, 2021) Pandemic game system (Leacock, 2008) Pathfinder Adventure Card Game (Selinker, Brown, O’Connor, Peterson, and Weidling, 2013) T.I.M.E Stories (Chassenet and Rozoy, 2015) Ticket to Ride (Moon, 2004) Unlock! series (Various, 2017)
-
-![[page_57.png]]
 
 ## Page 58
 
@@ -377,8 +342,6 @@ KLASK (Bertelsen, 2014)
 Ravenous River (Shalev, 2016)
 Red7 (Chudyk and Cieslik, 2014)
 Rhino Hero (Frisco and Strumph, 2011)
-
-![[page_59.png]]
 
 ## Page 60
 
@@ -416,13 +379,9 @@ Pandemic Legacy: Season 1 (Daviau and Leacock, 2015)
 Risk Legacy (Daviau and Dupuis, 2011)
 Zombie Teenz Evolution (Lobet, 2020)
 
-![[page_62.png]]
-
 ## Page 63
 
 Turn Order and Structure ў ў One of the elements that separates “games” from “play” is the introduction of structure. This takes many forms, including restrictions on how players perform activities and when they may perform them. Out of this arises the concept of a turn—an order or structure within which players take their actions. The concept of taking turns is one of the first game-based concepts taught to young children. Many simple games, like Candyland, exist to teach how to wait your turn, among other early building blocks of playing games. The turn structure of a game can set the tone for the entire experience, whether it is playful, strategic, or intense. Selecting the appropriate turn structure for the game is an important part of the design process. This section includes a wide variety of these structures, including some that, while appearing unstructured, like Real-Time Games, actually contain their own internal structure, logic, and design challenges. DOI:  10.1201/9781003179184-2
-
-![[page_63.png]]
 
 ## Page 64
 
@@ -433,8 +392,6 @@ Terminology For this book, we have adopted the following commonly used terminolo
 ## Page 65
 
 Terminology﻿ Many games also introduce the concept of a Phase. Phases can be inserted at different places in the hierarchy depending on the needs of the designer. For example, a Round can consist of several Phases, and each Phase can have a series of Turns, or alternatively, a series of Rounds may make up a super-structure called a Phase. The section on Interleaved vs. Sequential Structures (TRN-15) discusses this in more detail. The key distinguishing feature of Phases vs. Rounds or Turns is that there are usually multiple Phases, and each is named with a different and specific purpose. For example, there may be a “Feeding Phase” and a “Scoring Phase,” and those can be radically different from each other. In contrast, Rounds and Turns are rarely distinguished in this way. Tey are identical in their basic structure. This is not to say that each Turn, for example, always consists of exactly the same Steps. Many games give players a choice of actions to perform. But a Turn performed by one player is typically very similar in structure, if not identical, to another player’s Turn. Some games also have levels above Rounds. These have a variety of names, from the generic Stage in Die Speicherstadt to the more thematic Age in Trough the Ages. This terminology is not written in stone, and there will be esoteric structures that may require different names. However, anything that is outside what players are expecting, or that inverts this customary order, will add cognitive load to the players, both in learning and playing. You can build a car that puts the windshield wiper controls underneath the radio instead of on a steering wheel stalk or make a new icon to represent the defrosters, but drivers will find it more challenging to drive. Eventually they will adapt, but the best approach is to keep to conventions unless there is a strong reason not to do so.
-
-![[page_65.png]]
 
 ## Page 66
 
@@ -466,8 +423,6 @@ Snakes & Ladders (Unknown, ∼200 bce)
 Splendor (André, 2014)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 
-![[page_67.png]]
-
 ## Page 68
 
 TRN-02 Stat Turn Order
@@ -491,8 +446,6 @@ TRN-02 Stat Turn Order﻿ It also allows players to manipulate turn order and gi
 Civilization (Tresham, 1980)
 Power Grid (Friese, 2004)
 Rise and Decline of the Tird Reich (Greenwood and Prados, 1974)
-
-![[page_69.png]]
 
 ## Page 70
 
@@ -518,8 +471,6 @@ Age of Steam (Wallace, 2002)
 El Grande (Kramer and Ulrich, 1995)
 A Game of Trones (Petersen and Wilson, 2003)
 
-![[page_71.png]]
-
 ## Page 72
 
 TRN-04 Progressive Turn Order
@@ -538,8 +489,6 @@ There are several advantages to the Progressive Turn Order system over the Fixed
 
 TRN-04 Progressive Turn Order﻿ Poker. In this game, the first position is typically considered the worst, while the last, “the button,” is the best, as seeing what other players do before you make your decision gives you more information to work with. Terefore, in Texas Hold’Em Poker, once the player is in the best position, the button, they gradually move closer and closer to the worst position, the small blind. Ten the player jumps from being in the worst position to the best. (One might view the small blind as receiving some turn-order compensation for having the worst position, in that they must only stake half as much money as the big blind, which is the player following them in turn order.) Progressive games can leave a large gap between player turns. For example, in a five-player game, when a player moves first, the next round he or she will move fifth. That means that it will be nine turns until the player gets to go again (eight opponent turns). Depending on the game, this can lead to serious downtime. For this reason, Progressive is most effective in games with short turns or where players take actions during other player turns. The latter is done in Puerto Rico, where the other players get to perform a less powerful version of the action selected by the main player (ACT-08). Typically, games that use Progressive Turn structure are played to the end of the round in which the end-game condition is triggered. Terefore, the issue with players having an unequal number of turns does not arise as it does in Fixed Turn Order games. Sometimes, a mechanism is included to ensure that each player has the same number of opportunities to go first (often by setting the number of rounds equal to the number of players or a multiple of that number). A less-used variant on Progressive Turn structure is Regressive, where the First Player token passes counter-clockwise, while turns are taken clockwise. Much of the discussion in Progressive applies here, in terms of psychology and gaps between turns. However, there is one important difference: in a Regressive structure, the player who goes last in one round will go first in the next. Players having two turns in a row can be extremely powerful, particularly when a player knows it is happening and can plan accordingly. The game needs to be designed and structured to either take advantage of that or blunt it in some fashion. For example, in Dead of Winter, a semi-cooperative potential hidden traitor game (STR-05), the hidden traitors would do well to reveal themselves to be the traitors in the round in which they go last, as they will have two successive turns in which to wreak havoc. Regressive is unintuitive to players, because so many games go clockwise. Having a turn which moves clockwise, but a token which moves counter-clockwise, is an additional cognitive burden that should only be imposed for some specific design reason.
 
-![[page_73.png]]
-
 ## Page 74
 
 # Sample Games
@@ -553,8 +502,6 @@ Regressive Dead of Winter: A Crossroads Game (Gilmour and Vega, 2014)
 Kepler (Bariot and Montiage, 2012)
 Viticulture (Stegmaier and Stone, 2013)
 Walk the Plank! (Steely and Tinney, 2013)
-
-![[page_74.png]]
 
 ## Page 75
 
@@ -580,8 +527,6 @@ first can vary from situation to situation and player to player. The value of si
 
 TRN-05 Claim Turn Order﻿ Another pitfall to avoid is scripted play—obviously best moves by players. In earlier editions of the game Twilight Imperium, players chose an Action card on their turn to perform. One of them gave a Victory Point to the player choosing it, which was very powerful, and another let a player become First Player. Because the free Victory Point card was so strong, play almost always followed a scripted pattern. The first player to go would take the free Victory Point card, and the second player would take the card to become First Player, thus ensuring they would get the free Victory Point next turn. Turn order ended up simply moving around the table, devolving into a Progressive turn structure. However, the presentation of turn order as a choice made it seem as if the game had more flexibility than it actually did. The forcing moves for the first two players made for a much less interesting play experience. A similar issue arises in Stone Age, where expanding fields and gaining workers are invariably the first two actions chosen in each round. Sometimes, the action that determines turn order is tightly integrated into play. High Society has players bidding on objects, and the winner of an auction begins the bidding for the next auction. Trick taking games, where the winner of a trick takes the lead, are a similar example, which will be explored in more detail in Chapter 13. In both of these examples, play proceeds clockwise from the new start player. A variant of this mechanism is seen in Age of Empires III: The Age of Discovery and other games. In these, players take an action to secure their place in the turn order, but more than one player can do this. The first player to do so becomes the first player in the next round, the second player becomes second, and so on. Players who do not take this action are moved to the back of the turn order. This has similar issues to both the classic version of this mechanism and the Pass Order mechanism (TRN-06). Players must give up the opportunity for an action to improve their place in the turn order, and players that are currently early in the order have less incentive to spend an action there. Also, players that are early in the turn order have a better opportunity to keep it because they will have a first chance of using later round actions to maintain their turn position. However, it does mitigate some of the issues of the base version of this mechanism, as it puts more control into the hands of the players, albeit in an inequitable way.
 
-![[page_77.png]]
-
 ## Page 78
 
 # Sample Games
@@ -594,8 +539,6 @@ Hearts (Unknown, 1850)
 High Society (Knizia, 1995)
 Stone Age (Brunnhofer, 2008)
 Twilight Imperium (Petersen, 1997)
-
-![[page_78.png]]
 
 ## Page 79
 
@@ -627,8 +570,6 @@ Caylus (Attia, 2005)
 The Networks (Hova, 2016)
 Sentient (Kevern, 2017)
 
-![[page_81.png]]
-
 ## Page 82
 
 TRN-07 Real-Time
@@ -647,8 +588,6 @@ Real-Time Games bring a lot of excitement to the table, as players frantically w
 
 TRN-07 Real-Time﻿ • The player who touches a token first is allowed to manipulate it. • Players do not interact during the real-time portion but only after it is completed, and interactions can be resolved at leisure. The level of intensity and focus required from players in a Real-Time Game means that the game needs to be short. Twenty minutes is a reasonable maximum duration for a completely uninterrupted Real-Time Game. Another consideration is dealing with mistakes and cheating. Some games, like Pit Crew and Space Alert, have specific rules for dealing with mistakes that give a penalty to the players or cancel the attempted action. As players are absorbed in their own actions, cheating can also be an issue. In cooperative games like Space Alert, cheating is a different consideration. However, for competitive games, the designer may need to incorporate design techniques such as making sure that everything is in the open, that text on cards is large enough to be understood across the table rapidly, and that there is as little manipulation of components as possible (e.g., once a card or die is placed in a spot, it cannot be moved from that spot). However, there have been several successful games that have not protected against mistakes and cheating, and it does not appear to have impacted their success. In Captain Sonar (more correctly classified as using a Punctuated Real-Time mechanism, TRN-08), each team writes and erases on laminated control panels behind a screen. It would be quite simple for a team to cheat behind the screen or make undetected mistakes. In practice, however, the social contract seems to hold and players are not concerned about this. This may open up more complex design opportunities for Real-Time Games, as long as the game is marketed toward an audience that accepts this stance regarding potential cheating. Because of the nonstop nature of Real-Time Games, they are often structured with two phases: Action and Resolution. Action is when real-time action occurs. After a condition is met, typically a timer expiring, but possibly when a task is completed, or when a hand or deck of cards is exhausted, there is a Resolution phase. In this phase, results of the action phase are determined, without any time pressure. This two-mode approach allows for complex mechanisms that might otherwise not be possible. There are typically two types of endings to a real-time phase. In the first, whenever the end-phase condition is met, the phase ends immediately. Players are informed that it is over, and that is that. Spit (aka Speed or Blitz) and Pick-A-Polar Bear are both triggered when one player reaches a particular game state (all cards gone from their deck in Spit and a player claiming
 
-![[page_83.png]]
-
 ## Page 84
 
 to have no more legal options to take a card in Polar Bear). At that time, the phase instantly completes. Some games use the phase-end trigger to set up “bonus time” for the other players, informing them that they have a set amount of additional time before the phase ends. For example, in Show & Tile, the first player to complete their artwork flips a sand timer. When that timer runs out, the artwork phase is over, and players proceed to the guessing phase. Other games flip this dynamic around and give players who finish early an additional bonus task that must be completed by the time all players finish the core task. In Pit Crew, when a team finishes the real-time task of repairing its car and getting it out on the track, the team switches to rolling a die to move the car, rolling over and over. Meanwhile, the other teams continue to repair their car and start rolling their own die if other teams are still working. The last team to finish does not roll its die but stops all other teams from rolling. This puts added pressure and tension on the teams who are still working on their repairs while others move around the track and add some narrative arc to the activity. Games with an Elapsed Real Time ending (VIC-13), where they end after a fixed amount of time, also typically will fit into this mechanism (although not always—they may have a standard turn structure). Examples of this include “Escape Room” style games such as the Unlock series, where the players are under pressure to complete the game within a certain time frame. Note that games without a turn order but that do not have time pressure, such as The Mind, do not fit into this classification.
@@ -665,8 +604,6 @@ Show & Tile (Loomis and Shalev, 2018)
 Space Alert (Chvátil, 2008)
 Spit (Unknown)
 Unlock!: Escape Adventures (Carroll, Cauët, Demaegd, 2017)
-
-![[page_84.png]]
 
 ## Page 85
 
@@ -694,8 +631,6 @@ Merchants of Amsterdam (Knizia, 2000)
 Pit (Cayce, Gavitt, and Parker, 1903)
 Space Cadets: Dice Duel (Engelstein and Engelstein, 2013)
 
-![[page_86.png]]
-
 ## Page 87
 
 TRN-09 Simultaneous Action Selection﻿ TRN-09 Simultaneous Action Selection
@@ -722,8 +657,6 @@ Incan Gold (Faidutti and Moon, 2005)
 Libertalia (Mori, 2012)
 Robo Rally (Garfield, 1994)
 
-![[page_88.png]]
-
 ## Page 89
 
 TRN-10 Role Order﻿ TRN-10 Role Order
@@ -746,8 +679,6 @@ all players get to perform it, but the player(s) who chose it get to take a more
 
 Citadels (Faidutti, 2000)
 Race for the Galaxy (Lehmann, 2007)
-
-![[page_90.png]]
 
 ## Page 91
 
@@ -774,8 +705,6 @@ Pillars of the Earth (Rieneck and Stadler, 2006)
 A Victory Lost: Crisis in Ukraine 1942–1943 (Nakamura, 2006)
 Warrior Knights (Carver, Clequin, Faidutti, and Konieczka, 2006)
 
-![[page_92.png]]
-
 ## Page 93
 
 TRN-12 Action Timer﻿ TRN-12 Action Timer
@@ -794,8 +723,6 @@ This Action Timer mechanism is typically implemented with sand timers. Timers al
 
 Typically, the action is taken when the timer is placed. This allows the player to place the timer, then actually do the action (take cubes, gain a research card, perform an attack, move a unit, etc.) while the sands are running. This reduces overall downtime for the players. If you wait for the timer to end before doing the action, players will typically quickly move the timer to a new action to get it going, then go back and execute the original action, which can add some confusion. In spite of this mechanism being real-time, it can have a fair amount of downtime for the players and feels sluggish at points as players watch the grains of sand, waiting to take their next action. To help mitigate this, players usually have multiple sand timers to use, to allow for action combos, and to move things along. Some games also give players timers of varying durations. In Wartime: The Battle of Valyance Vale, players have 30-, 60-, and 90-second timers, and each can be used for any unit. Deciding which to use adds an additional tactical layer and also helps give the player more to do while waiting for other timers to run out. TAMSK is an abstract game that takes a unique approach to using sand timers. The pieces are sand timers, and when they make a move the timers are flipped. A key element is that if a timer runs out of sand, it is locked into place. This gives players tactical options of how to use the timers and how much time they have to think about decisions. A piece that is moved again shortly after being moved will only have a little time remaining in the timer. There are a number of physical issues that need to be dealt with in these games. First, when players interact with each other, there can be contention about which timer finished first and so which player might be able to take an action space or launch an attack first. This can be difficult to adjudicate in the midst of the game, as timers will continue to run. Also, while a Real-Time Game can be stopped by mutual agreement of the players, this is harder with a sand timer game. The sand timers need to all be tipped over, which can take some time and also change the way the sand is distributed while they lie on their sides—to say nothing of their chances of rolling off the table! Finally, there are manufacturing variations with sand timers that can lead to a timing difference of many seconds. A 30-second timer may take as long as 40 seconds to run. Indeed, the same sand timer may run faster or slower depending on the irregularity of the grains in it and how they happen to fall. Many timers have different run times depending on which side is up. These
 
-![[page_94.png]]
-
 ## Page 95
 
 TRN-12 Action Timer﻿ variations need to either simply be accepted or some type of manufacturing screening process needs to be implemented, which will add cost to production. In spite of these issues, sand timer games have a unique feel that deserves further exploration by designers. Apps and other digital-analog hybrids hold some promise here as well.
@@ -807,8 +734,6 @@ TAMSK (Burm, 1998)
 Time ‘n’ Space (Stapelfeldt, 2013)
 Wartime: The Battle of Valyance Vale (Guild, Lackey, Parks, and Tempkin, 2017)
 Wok Star (Fowers, 2010)
-
-![[page_95.png]]
 
 ## Page 96
 
@@ -837,8 +762,6 @@ High Rise (Hova, 2019)
 Tebes (Prinz, 2007)
 Tokaido (Bauza, 2012)
 
-![[page_97.png]]
-
 ## Page 98
 
 TRN-14 Passed Action Token
@@ -857,8 +780,6 @@ This mechanism is a cross between a real-time-based and a turn-based game. Simil
 
 TRN-14 Passed Action Token﻿ inadvertently or deliberately) that are present in other real-time mechanisms. The inactive players can watch what the active players are doing and interrupt if necessary. This allows for more complex mechanisms within the game itself than is possible in traditional real-time games. Generally, this mechanism requires that multiple Action Tokens are passed around the circle at the same time. The exception is if the round itself is timed in some fashion and having possession of the Action Token causes a player to lose. Hot Potato and Catch Phrase! are examples of this, where the player holding the item when time runs out loses (see Hot Potato, RES-23). When using multiple Action Tokens, a key design consideration is what happens if multiple tokens end up with the same player. In Camelot, if another token would be passed to a player who already has one, it instead skips that player and goes to the person to his or her left. This is equivalent to losing a turn, as other players will get to act a second time before the affected player does. While we recommend against players losing a turn and classify it as an anti-pattern (TRN-16), in this case, the opportunity to avoid losing a turn lies with the player and is not luck-based or the result of targeting by other players. Terefore, it is an understandable and satisfying solution to use in this case. It forces players to move at a reasonable pace, at least comparable in speed to the other players. While this solution encourages faster play, it does not mean that the faster players will always win. If a reasonably thought-out single move will beat a hasty double move, then playing as fast as possible will not be the dominant strategy. Players will need to balance optimal plays with “good enough” plays. An alternative system to penalizing players for collecting a second Action Token is seen in Diner. In Diner, all players start with an Action Token and may continue to act simultaneously with others so long as they have at least one action token. After each action, players pass one action token to the left. Several Action Token can pile up in front of the same player, and they simply sit there until the player completes a move and passes a token to the next player. There is no “lapping” as there is in Camelot. This can lead to slower and more conservative play, but in Diner, players are incentivized to play quickly in order to draft the best cards in a central tableau. Because players play simultaneously, playing slowly to accumulate several tokens will allow other players to grab more desirable cards. It is also possible to use Passed Action Tokens as an overlay or subset of another structure. Space Cadets uses a real-time turn structure, but in certain
 
-![[page_99.png]]
-
 ## Page 100
 
 situations, an Action Token (a small deck of cards in this case) is passed around to allow players to perform a special action beyond what they can normally do. Eclipse, in a variant mode that can accommodate as many as nine players, uses two Action Tokens. The only distinction between the tokens is that one provides priority over the other for acquiring new technologies. The system is surprisingly effective at speeding along what would otherwise be an unplayable behemoth of a game.
@@ -871,8 +792,6 @@ Diner (O’Malley, 2014)
 Eclipse (rule variant) (Tahkokallio, 2011)
 Hot Potato (Unknown, 1800’s)
 Space Cadets (Engelstein, Engelstein, and Engelstein, 2012)
-
-![[page_100.png]]
 
 ## Page 101
 
@@ -892,8 +811,6 @@ Interleaved structures in general are preferred in modern design, as they reduce
 
 more engaged throughout. However, there are plenty of games that stick to a Sequential turn structure for a variety of reasons. The Russian Campaign, a simulation of the German invasion of Russia during World War II, uses a strictly Sequential turn structure. Each player performs all of these steps before the turn passes to the next player: • Receive Reinforcements and Replacements • Move All Units • Combat • Breakthrough Movement • Breakthrough Combat The Sequential structure of The Russian Campaign is integral to the strategy and experience of the game. Allowing one player to move and attack twice before the opponent gets to respond gives the game epic swings and devastating breakthroughs and does a particularly good job of capturing the early and late phases of the war, which featured large-scale encirclements and desperate breakouts. In contrast, Power Grid uses an Interleaved turn structure. There are three main Phases in each Round: • Buy Power Plants • Buy Raw Materials • Build Power Lines In turn, all players perform Buy Power Plants, then in turn all players perform Buy Raw Materials, etc. There is little time between a player taking their next action. Any turn structure can be used inside the meta-structures of Sequential and Interleaved. For example, Power Grid uses a Stat Order structure (TRN-02). These structures are not mutually exclusive: some parts of a game may be interleaved and some may be sequential, and different Turn Order structures may be used for each. For example, Simultaneous Turn structure is frequently appropriate during upkeep or planning phases but the movement is usually sequential. As always, these different mechanisms are tools, and each has its place and circumstance.
 
-![[page_102.png]]
-
 ## Page 103
 
 TRN-15 Interleaved vs. Sequential Phases﻿
@@ -904,8 +821,6 @@ Sequential The Russian Campaign (Edwards, 1974)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Interleaved Orleans (Stockhausen, 2014)
 Power Grid (Friese, 2004)
-
-![[page_103.png]]
 
 ## Page 104
 
@@ -940,8 +855,6 @@ Sorry! (Haskell, Jr. and Storey, 1929)
 Trouble (Kohner, Kohner, and Kroll, 1965)
 UNO (Robbins, 1971)
 
-![[page_106.png]]
-
 ## Page 107
 
 TRN-17 Interrupts﻿ TRN-17 Interrupts
@@ -966,13 +879,9 @@ Magic: The Gathering (Garfield, 1993)
 Mille Bornes (Dujardin, 1954)
 Squad Leader (Hill, 1977)
 
-![[page_108.png]]
-
 ## Page 109
 
 Actions ў ў When watching a movie or seeing a play, the story progresses independent of the viewer. Games, however, require action by the player to move things forward. These actions may be based purely on luck, rely solely on the player’s skill, or lie somewhere in between. But a fundamental differentiator of games from many other activities is that the players must act. While later chapters will discuss what those specific actions might be, this one describes different ways that the players are permitted by the designer to take actions and the way that those flow. Tus, the mechanisms discussed here should be viewed in conjunction with the Turn Structures of Chapter 2. An Action is an atomic step or series of steps that a player chooses to perform. For example, moving a piece, picking up a cube, selling a share of stock, or initiating combat may all be Actions. An Action may also be compound, allowing a player to both pick up a cube and sell a share of stock, depending on the structure and metaphor of the game. The selection and integration of Actions into the game can give play a specific feel. These Action systems control the complexity of the game, in terms of the number of Actions a player may perform consecutively and how they interrelate, the interaction between players, and other features. Manipulation of the Action system, as in a Rondel (ACT-10, Rondel Games) or Action Queue (ACT-06), can become the focus of the game itself and a key mechanism. Or it can simply provide a framework that fades into the background. If a game is not interactive enough, or if it overwhelms players with too many choices, the root of the problem is frequently in how Actions are made available to the players. Looking closer at that part of the design may pay dividends. DOI:  10.1201/9781003179184-3
-
-![[page_109.png]]
 
 ## Page 110
 
@@ -1009,8 +918,6 @@ Starship Samurai (Vega, 2018)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Tikal (Kiesling and Kramer, 1999)
 
-![[page_112.png]]
-
 ## Page 113
 
 ACT-02 Action Drafting﻿ ACT-02 Action Drafting
@@ -1035,13 +942,9 @@ player to the left. Because the card chosen is secret, this system generates inf
 Agricola (Rosenberg, 2007)
 Citadels (Faidutti, 2000)
 
-![[page_114.png]]
-
 ## Page 115
 
 ACT-02 Action Drafting﻿ Coimbra (Brasini and Gigli, 2018) Dungeon Lords (Chvátil, 2008) La Granja (Keller and Odendahl, 2014) Puerto Rico (Seyfarth, 2002) Race for the Galaxy (Lehmann, 2007) War of the Ring (Di Meglio, Maggi, and Nepitello, 2004) Yspahan (Pauchon, 2006)
-
-![[page_115.png]]
 
 ## Page 116
 
@@ -1073,8 +976,6 @@ Champions of Hara (Barber, VanNest, and Zimmerman, 2018)
 Concordia (Gerdts, 2013)
 Gloomhaven (Childres, 2017)
 Spirit Island (Reuss, 2017)
-
-![[page_118.png]]
 
 ## Page 119
 
@@ -1109,8 +1010,6 @@ Hannibal: Rome vs Carthage (Simonitch, 1996)
 Twilight Struggle (Gupta and Matthews, 2005)
 We the People (Herman, 1993)
 World War II: Barbarossa to Berlin (Raicer, 2002)
-
-![[page_121.png]]
 
 ## Page 122
 
@@ -1180,8 +1079,6 @@ Space Alert (Chvátil, 2008)
 Twin Tin Bots (Keyaerts, 2013)
 Valparaiso (Malz and Malz, 2018)
 
-![[page_126.png]]
-
 ## Page 127
 
 ACT-07 Shared Action Queue﻿ ACT-07 Shared Action Queue
@@ -1206,8 +1103,6 @@ Impulse (Chudyk, 2013)
 Kraftwagen (Cramer, 2015)
 Major General: Duel of Time (Liu, Moorman, Yeong, and Zhao, 2017)
 Mottainai (Chudyk, 2015)
-
-![[page_128.png]]
 
 ## Page 129
 
@@ -1236,8 +1131,6 @@ Mottainai (Chudyk, 2015)
 Puerto Rico (Seyfarth, 2002)
 SPQF (Rodiek, 2018)
 Tiny Epic Galaxies (Almes, 2015)
-
-![[page_130.png]]
 
 ## Page 131
 
@@ -1269,8 +1162,6 @@ Forbidden Stars (Bailey, Kniffen, and Konieczka, 2015)
 A Game of Trones (Petersen and Wilson, 2003)
 Starcraft: The Board Game (Konieczka and Petersen, 2007)
 Victorian Masterminds (Bauza and Lang, 2019)
-
-![[page_133.png]]
 
 ## Page 134
 
@@ -1333,8 +1224,6 @@ Noria (Wagner, 2017)
 Tzolk’in: The Mayan Calendar (Luciani and Tascini, 2012)
 Warpgate (Nichipurov, 2018)
 
-![[page_137.png]]
-
 ## Page 138
 
 ACT-12 Variable Player Powers
@@ -1363,8 +1252,6 @@ Sentinels of the Multiverse (Badell, Bender, and Rebottaro, 2011)
 Sidereal Confluence: Trading and Negotiation in the Elysian Quadrant (Deichmann, 2017)
 Spirit Island (Reuss, 2017)
 
-![[page_139.png]]
-
 ## Page 140
 
 ACT-13 Once-Per-Game Abilities
@@ -1390,8 +1277,6 @@ Battlestar Galactica: The Board Game (Konieczka, 2008)
 Drakon (Jolly, 2001)
 Finca (Sentker and zur Linde, 2009)
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003)
-
-![[page_141.png]]
 
 ## Page 142
 
@@ -1419,8 +1304,6 @@ A Game of Trones (Petersen and Wilson, 2003)
 Storm over Arnhem (Allen, 1981)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_143.png]]
-
 ## Page 144
 
 ACT-15 Gating and Unlocking
@@ -1439,8 +1322,6 @@ This is a meta-mechanism of Action Selection, as it affects the availability of 
 
 ACT-15 Gating and Unlocking﻿ previously available Action cards, and others introduce a completely new Action, such as Family Growth. Adding available actions as the game progresses can help the designer control complexity. Early in the game, actions can be simple and limited, giving the players a chance to understand the system without being overwhelmed. As the game progresses, more complex actions and combos can be introduced. Good candidates for this approach are actions that are difficult or impossible to perform early in the game or are tactically inappropriate. This helps give players a positive first experience by preventing them from making poor early choices or pursuing the wrong goals. In addition to controlling complexity, adding actions also gives a sense of forward momentum and narrative arc. New options are introduced to the players, giving the game a progressively more advanced feel as it goes. Adding spaces that grant more resources or that allow earlier actions to be performed more efficiently accelerates player progress and makes player turns more powerful. The 18xx series of railroad games, such as 1830, has a strong gating system that is a critical part of the player strategy. Trains must be bought in order of power. As train levels are exhausted, a variety of game effects are triggered. Upgraded and more powerful track tiles become available, and older trains disappear. Understanding and predicting the timing of these transitions is a critical skill in 18xx games and is one of the reasons they are unforgiving for new players as these transitions accelerate as the game progresses, so timing can be tricky. Trough the Ages has the players’ progress through a variety of Age decks, with upgraded technologies, abilities, and leaders. As each deck is exhausted, players must discard cards from older Ages and increase their per-turn food upkeep costs. Like in 1830, the timing and anticipation of these transitions become a skill for players to master. SpaceCorp also has three Ages (called Eras), but the transition is more extreme as each is played on a completely separate board, with only some advantages carrying over from one Era to the next. Gating and unlocking is a useful mechanism for scaling power curves. This is particularly true in the context of cooperative game engines. For example, in Forbidden Island, the pace at which island tiles are flooded each turn is controlled by “Waters Rise” cards drawn from a deck of artifact cards. With each Waters Rise card drawn, a marker is advanced on a track. After a few track advances, the number of island tiles that get flooded each turn
 
-![[page_145.png]]
-
 ## Page 146
 
 increases by one, accelerating the sinking of the island and the danger facing the players. Pairing a player power unlock with a penalty or disadvantage is another common pattern for this mechanism. In Zombie Teenz Evolution, players can unlock character powers such as the ability to build a blockade or to reroll a die. However, on that character’s turn, players must also roll an additional die that can summon more zombies onto the board. More generally, legacy games take the fullest advantage of gating and unlocking to introduce new powers, mechanisms, threats, opportunities, and narrative developments, whether during the course of a single game or in between sessions of the same campaign.
@@ -1454,8 +1335,6 @@ Lords of Waterdeep (Lee and Tompson, 2012)
 Mechs vs. Minions (Cantrell, Ernst, Librande, Saraswat, and Tiras, 2016)
 SpaceCorp: 2025-2300 AD (Butterfield, 2018)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
-
-![[page_146.png]]
 
 ## Page 147
 
@@ -1482,8 +1361,6 @@ Civilization (Tresham, 1980)
 Clash of Cultures (Marcussen, 2012)
 Eclipse (Tahkokallio, 2011)
 Kemet (Bariot and Montiage, 2012)
-
-![[page_148.png]]
 
 ## Page 149
 
@@ -1520,8 +1397,6 @@ Terra Mystica (Drögemüller and Ostertag, 2012)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Warhammer 40,000 (Chambers, Johnson, Priestly, and Torpe, 1993)
 
-![[page_151.png]]
-
 ## Page 152
 
 ACT-18 Narrative Choice
@@ -1539,8 +1414,6 @@ With the rise of Dungeons & Dragons in the 1970s, game designers looked for new 
 ## Page 153
 
 ACT-18 Narrative Choice﻿ The strength of this mechanism is in the ability to bring a more structured narrative and flavor to the game, without the players needing to create a narrative from abstract game elements. However, the weakness of Narrative Choice systems is that the adventures they present can be disconnected from the main course of the game and thus can lack context. Arabian Nights ties the adventure to the player through the use of different environments (sea, desert, etc.) and player status (married, despondent, cursed) that impact the adventures. But the adventures themselves do not combine into a single coherent narrative. Dead of Winter: A Crossroads Game attempts to deal with this contextual issue by the Crossroads mechanism. The player to the right of the active player draws a Crossroads card that applies to that turn. The card begins with an action trigger, such as entering a certain location, which is not revealed to the phasing player. If the player takes the trigger action, the Crossroads cardholder interrupts the action and presents the mini-adventure to the player. This means that the game designer can write an adventure knowing, for example, that it will specifically take place at a certain location. This mechanism has two different implementations that are worth noting. In the tabletop version, the Crossroads cards were written so that players were told what the outcome of each choice would be prior to making the choice. In a digital implementation, the outcome of each choice is hidden from the players. This is another example of input vs. output randomness, but in the context of making a meaningful narrative choice, hiding the mechanical, in-game out-comes creates a more character-driven experience. Games such as Ambush! and Action Castle maintain narrative cohesion at the expense of replayability. In these games, players are presented with specific triggers or situations. For example, in Ambush!, moving into a specific space during a certain stage of the mission will always trigger the same paragraph to be read. Action Castle emulates computer adventure games and has players interact with the game via short phrases (such as “take sword”), but the same phrases will always work the same way in the same situation. Other games strive to maintain cohesion by locking narrative choices so they only appear at specified times. In Near and Far, some of the narrative passages are tied to the game’s campaign mode to preserve a more cohesive story. Risk Legacy uses a gating mechanism (see “ACT-15” in this chapter) to ensure that specific story beats are only revealed once players have progressed the campaign sufficiently to make the story fit. Legacy of Dragonholt, a role-playing-style game, is built nearly entirely on the Narrative Choice mechanism. A tracker sheet for both the characters and the scenario allows for lots of stat-checking to determine progress. Scenarios often
-
-![[page_153.png]]
 
 ## Page 154
 
@@ -1560,8 +1433,6 @@ Near and Far (Laukat, 2017)
 Risk Legacy (Daviau and Dupuis, 2011)
 Tales of the Arabian Nights (Freeman, Goldberg, Kaufman, Maroney, and Rolston, 1985)
 
-![[page_154.png]]
-
 ## Page 155
 
 ACT-19 Bingo﻿ ACT-19 Bingo
@@ -1573,8 +1444,6 @@ Game elements are selected at random, and each player needs to use the elements 
 # Discussion
 
 This mechanism will be familiar to most players due to its use in the eponymous and popular Bingo. As such, it can be applied to a wide range of complexity levels, from low to high. Bingo has the useful property of being able to take luck out of randomness. All the players are using the same sequence of random numbers, so if players are taking actions based on the random selection, it makes them perceive that there is less luck in the game. This typically is not strictly true, as players still must take risks based on a certain element being chosen in the future, but it still has this psychological effect. A classic example that uses this mechanism is Take It Easy. In this game, each player has the same set of numbered hexagons, each of which has three
-
-![[page_155.png]]
 
 ## Page 156
 
@@ -1591,8 +1460,6 @@ Rise of Augustus (Mori, 2013)
 Super Skill Pinball (Engelstein, 2020)
 Take It Easy (Burley, 1983)
 
-![[page_156.png]]
-
 ## Page 157
 
 ACT-20 Layering﻿ ACT-20 Layering
@@ -1605,8 +1472,6 @@ Components are placed above other components and can overlap in various ways. On
 
 This mechanism is usually implemented with cards, because they afford easy stacking. To organize the layering, the cards are laid out with grids. Patchistory and Circle the Wagons, for example, use a 4×4 grid.
 
-![[page_157.png]]
-
 ## Page 158
 
 As cards are added to a player’s tableau, they may overlay cards that were played previously. Some games have specific rules about overlap—such as at least two squares must be overlaid—while others are more freeform. The rules for overlapping are typically driven by how the visible icons are used. In Patchistory, for example, the icons give you resources or actions. The most efficient way to build would be to not overlap at all, as that will leave the most visible icons. Terefore, there is a rule that you must overlap, with certain rules about overlapping (e.g., water squares may not be built on) and maximum grid size that create interesting decisions for the players. In Circle the Wagons, the player scores by having contiguous groups of the same color, so just sprawling outwards is rarely the best play. By cleverly over-lapping the cards, players can form large groups. Terefore, there are very few rules governing how cards can be placed. While cards to be placed are usually the same size, sometimes they are not. Smartphone Inc. has players overlap two 2×3 grids of icons (cleverly themed to look like apps on a phone screen) to determine which actions they will perform. Some icons, such as raise or lower prices, cancel each other, so careful orientation is important. During the game, players may earn Improvements, which are small extra tiles with a 1×2 grid of icons that can be placed over the main grids. This gives the players more flexibility and an upgrade path, while preserving the central nature of the main grids (Illustration 3.9). Illustration 3.9  A sample action configuration formed by overlaying two cards in Smartphone, Inc. The visible icons are executed.
@@ -1616,8 +1481,6 @@ As cards are added to a player’s tableau, they may overlay cards that were pla
 ## Page 159
 
 ACT-20 Layering﻿ The layering mechanism, tile placement, and jigsaw puzzles appeal in similar ways. All have a spatial element that involves twisting and matching up pieces, and all give the players the feeling that there is an answer and a “best” placement. However, layering is typically more complex than tile placement, as there are more options for placement, and the overlapping can be more challenging to visualize than, for example, the edge matching in most tile games, such as Carcassonne. The physical implementation of this mechanism requires careful consideration. Cards are typically best because they are easiest to stack in uneven and irregular patterns and are unlikely to become unbalanced and topple over. However, even cards have a thickness, and the stacked tableau can get messy. Cards can slide and shift once the stack goes above three or four cards deep. Ticker cards or tiles will have even more of an issue as they are stacked. The sample games discussed so far are about building up the layers as the game progresses. However, a game can start with layers already built, and gameplay then proceeds with removing cards. There are many traditional solitaire games, such as Klondike (Patience) and Pyramid, that start with the cards layered on top of each other. The player is only allowed to remove cards that have no other cards covering them. This mechanism is also used in 7 Wonders Duel, where the cards are laid out in a pyramid, and Dragon Castle, which has Mahjong-style tiles placed in a stack, with only the top-most ones available for play. In this implementation, layering limits the Actions available to players. Where the tableau is shared, it also presents a level of interaction, as removing an item will uncover other items for your opponents. Another expression of this system uses transparent cards so that icons on earlier cards are still visible and have an effect. Gloom and Mystic Vale are examples of this technique. Unlike the earlier games discussed, transparent cards are typically layered exactly on top of each other, not rotated or staggered. Icons are placed strategically at specific locations so newly placed cards can cover or leave revealed certain symbols. In Mystic Vale, these transparent cards are placed into plastic sleeves, to combine into a single playable card. Tey are “constructible” in that players can choose how to combine the transparent elements to form very powerful single cards. The horror game Hecatomb has pentagonal creature cards with transparent edges. Players stack the cards to create hybrid Abominations that combine powers.
-
-![[page_159.png]]
 
 ## Page 160
 
@@ -1631,13 +1494,9 @@ Circle the Wagons (Aramini, Devine, Kluka, 2017)
 Dragon Castle (Hach, Ricci, Silva, 2017)
 Fold-it (Goh, 2016)
 
-![[page_160.png]]
-
 ## Page 161
 
 ACT-20 Layering﻿ Gloom (Baker, 2005) Hecatomb (Elliott and Tweet, 2005) Innovation (Chudyk, 2010) Klondike Solitaire (Unknown, 1783) Lotus (Goddard and Goddard, 2016) Mystic Vale (Clair, 2016) Paperback Adventures (Fowers, Larsen, 2022) Patchistory (Jung and Kim, 2013) Pyramid Solitaire (Unknown) Smart Phone, Inc. (Lashin, 2018)
-
-![[page_161.png]]
 
 ## Page 162
 
@@ -1647,13 +1506,9 @@ ACT-21 Slide/Push Definition Players slide a token, and other tokens ahead of it
 
 Slide/Push can be broadly broken up into two main categories: quantized and freeform. Quantized slides have the pieces move to specific locations, while freeform allows the pieces to move anywhere on the play surface. The classic abstract Abalone is a good example of a quantized slide mechanism. Marbles are placed onto a hexagonal grid, and a turn consists of pushing a marble in a chosen direction. The marble will push other marbles ahead of it. Marbles always settle into specific grooves, marking a delimited play area with a set number of spaces. Another example of quantized sliding is Masters of Renaissance: Lorenzo il Magnifico – The Card Game (quite the game name!), which has a 4×3 tray grid where differently colored marbles are placed. Each turn, the active player selects a row or column and gains resources based on the colors. Tey then take a spare marble and push it in the chosen row or column, changing the configuration for the next player. The player needs to consider not just what they want but also the position it will leave for the next player. There are several gameplay considerations for slide mechanisms. The first we will look at is the number of pushing axes that are used. Being on a hexagonal grid, Abalone has three axes of slide movement. Masters of Renaissance, sliding on a rectangular grid, has two axes of slide
 
-![[page_162.png]]
-
 ## Page 163
 
 ACT-21 Slide/Push﻿ movement. There are also games that have a single axis of slide movement, with pieces pushing in a line, almost as a queue. An example of this is Panamax, which is about transiting the Panama Canal. In this game, players control container ships attempting to move through the canal. In the narrow canal zones, ships may not pass each other. Terefore, when a ship at the back of the line is moved, it also moves the ships ahead of it. Positioning your ships so that other players will move them for you by pushing their ships behind yours is a key strategy. In general, increasing the number of axes increases player options. This can make decision-making more complex and adds to the weight of the game. These three examples also illustrate very different features that Slide/Push can bring to player interaction. In Abalone, the players may push in a variety of directions and can become intricately entangled. The goal is to push the opponent’s marbles off the edge, so keeping marbles in the center of the board is important, and in general, tactical placement considerations are paramount. In Masters of Renaissance, the player interaction is indirect, and each time the grid is pushed, a marble will fall off and be recycled. The removal of a marble is very transient—it will be reintroduced into the grid the next turn. This creates a lower-key interaction than Abalone, as it is not the player’s pieces that are being slid. The mechanism creates a constrained way for players to impact resource collection. A similar approach can be found in Ulm, where players slide action tiles into a 3×3 grid and take all three actions in the row or column they pushed into, including the tile they added. The tile that is pushed out of the grid does not activate. Finally, the player interaction in Panamax is progressive in that it pushes another player’s ship forward, which is always beneficial to that player and helps the ship progress towards scoring by providing it a free move. This interaction gives Panamax a bit of a taste of playing “Chicken,” as players try to make their opponents’ actions benefit them too. In Abalone, by contrast, sliding is never intended to benefit the other player, and making such a move is a blunder. Note, however, that this is a function of the zero-sum nature of a two-player game, rather than an inherent characteristic of the mechanism. A key design decision that impacts the nature of the slide mechanism significantly is what happens to pieces that are pushed off the grid. Often, these pieces are eliminated or scored. However, it is possible to reintroduce them back into the grid immediately into the now-vacated position (a wraparound effect) or on a future turn. In Ulm, for example, players can collect these tokens and reintroduce them to the grid later or spend them for other benefits as part of a different subsystem in the game’s economy.
-
-![[page_163.png]]
 
 ## Page 164
 
@@ -1677,8 +1532,6 @@ Niagra (Liesching, 2004)
 Redcap Ruckus (Ude, 2021)
 Via Appia (Feldkötter, 2013)
 
-![[page_165.png]]
-
 ## Page 166
 
 ACT-22 Matching 1♠ 1♣ 9♠ 5♠ 7♠ 2♠
@@ -1691,13 +1544,9 @@ A player is limited to playing a card or token that matches some feature on the 
 
 The purest implementation of this mechanism, and the one that many players encounter very early in their lives, is in Crazy Eights and Uno. Play proceeds around a circle, and each player must play a card into the discard pile that matches either the value or color/suit of the card currently on top. Another example that may be familiar from childhood is Dominoes, in which players match numbers, rather than suits, and each tile features two values, one on each side, to facilitate matching. The simplicity of determining which plays are valid makes this an ideal mechanism for a lower-complexity game or for a subsystem in a high-complexity game. Games that feature matching as the core mechanism are often shedding games, where the objective is for a player to get rid of all their cards. The key design criterion that drives this mechanism, and makes it inter-esting, is to have multiple axes of matching or to make a single card have multiple matching opportunities. These axes can be thought of as tracks or paths that a player can use to play. Crazy Eights has two tracks—the suit track and the value track. The suit track is much larger—13 cards on 4 tracks, while the value track is the opposite—4 cards on 13 tracks. These
 
-![[page_166.png]]
-
 ## Page 167
 
 ACT-22 Matching﻿ intersect to give players different paths to navigate through the hands to discard all cards. The designer needs to balance the number of crossing points at the different tracks and the size of each. Too many, and there will be little challenge in finding a match. Too few, and the game will lock, and many turns may be spent drawing cards or whatever the mechanism is to “unjam” the system. Matching can also be used as a subsystem or for bonuses on matches. Trick taking (CAR-01) is a matching mechanism, as players are restricted to following suit if possible. In Nightfall, cards have linking colors. Effect cards can be played in a chain, with each one linking to a color in the chain. After no more cards are added to the chain, the cards are resolved. Playing cards in chains is a key tactic in the game, as it allows for combo effects. This linking concept is used in the road game Geography, where players take turns naming a place, but it must begin with the last letter of the pre-vious player’s place. Players are not allowed to duplicate an answer already given, and the play continues until a player cannot come up with an answer. This game underscores the fundamental nature of this mechanism—restricting the domain of possible actions, hopefully to the one in which your opponent cannot. The game We the People uses matching as a combat resolution mechanism. At the start of each battle, players draw cards that show tactics. The attacker leads, and the defender must match the tactic played by the attacker or lose the battle. The defender may then attempt to seize the initiative and lead the next card, or else the attacker does. The definition of “matching” can also be extended to a category or rule, with interesting results. For example, in the difficult-to-internet-search-forgame The Game, players play cards to pile some of which must have higher cards played on them, and some of which require lower cards. The “match” space shrinks during the course of the round, giving a narrative arc. Many tile games, such as Carcassonne, require players to match sides to place tiles. These are discussed in SET-02, Tile Laying. Finally, some games require the players not to match but react to matches. This mechanism is most often found in speed games, such as Snorta! and Jungle Speed. In these games, players take turns flipping the top card of their personal draw piles. If the card flipped matches one showing for another player, the players involved must be the first to react. In Jungle Speed, players need to be the first to grab a wooden totem in the center of the table. In
-
-![[page_167.png]]
 
 ## Page 168
 
@@ -1718,8 +1567,6 @@ Stroop (Chaffer, 2017)
 Uno (Robbins, 1971)
 We the People (Herman, 1993)
 
-![[page_168.png]]
-
 ## Page 169
 
 ACT-23 Drawing﻿ ACT-23 Drawing Definition Players draw a picture and other players guess what the picture is intended to depict.
@@ -1728,13 +1575,9 @@ ACT-23 Drawing﻿ ACT-23 Drawing Definition Players draw a picture and other pla
 
 The classic example of this mechanism is Pictionary. In Pictionary, players play in teams. One person on a team draws a picture to get their teammates to guess a word or phrase. Note that we are using the term “drawing” here to imply some type of representation. There are games where you draw lines such as the classic paper and pencil game Dots & Boxes, or more recent games such as Doodle Quest and VOC. These are not included in this mechanism. However, we do intend to include games in which representation is created through collage or assembly of shapes and icons, such as in Concept or Show & Tile. A key objective for most designs in this category is to level the playing field in terms of artistic talent. Many games use time pressure to achieve
 
-![[page_169.png]]
-
 ## Page 170
 
 this. Some, such as Pictionary, achieve this through an actual timer. Others pit players against each other to create a sense of urgency. Pictionary also includes this mode (“All Play”), as well as Pictomania. In Pictomania, all players draw and guess what other players are drawing at the same time. When a player is done with both drawing and guessing, they grab a bonus token from the center of the table. When the last token is taken, the round ends immediately. Since there are fewer tokens than players, that forces a sense of urgency. Another way to limit the utility of artistic talent is to use a Targeted Clues (RES-17). In this mechanism, the person drawing wants some but not all players to be able to guess. If the drawing is too good, it is a disadvantage. An example of a drawing game that uses this mechanism is A Fake Artist Goes to New York. In this game, one player is the Question Master, who secretly gives the same word to each player except for one, who is the Fake Artist. Players then take turns adding lines to a drawing to try to let the other “real” artists know that they know the target word. At the end of the round, the artists vote on who the Fake Artist was. If they are correct, they win—maybe. If they out the Fake Artist, then the Fake Artist has the opportunity to guess what the secret word was. If they are correct, they win anyway. As a result, players who know the word need to make a drawing that gives a hint of the target word but without being too obvious. This concept can be extended beyond drawing by giving players other things to combine to represent the target. This levels the playing field by giving all players the same limited tool set to work with. In Show & Tile, players receive tangram tiles and have a set amount of time to create a shape that will help players guess a specific word. There are many other variations on this idea: • Squint gives players cards with various lines and squiggles on them. • Pantone: The Game gives players access to identically sized rectangular cards but in a rainbow of colors. • Imagine uses transparent cards that have icons on them that players can overlay in various ways. • Concept goes a step further and has a board with a variety of icons that players can indicate in different ways. All of these are specific implementations of Action Selection Restrictions (ACT-11) and Communication Limits (UNC-06).
-
-![[page_170.png]]
 
 ## Page 171
 
@@ -1752,13 +1595,9 @@ Show & Tile (Loomis and Shalev, 2018)
 Squint (Boss, 2002)
 Telestrations (Uncredited, 2009)
 
-![[page_171.png]]
-
 ## Page 172
 
 Resolution ў ў In Chapter 3, we discussed Actions and the different ways that players can choose or plan Actions. Sometimes, the outcome of an Action is specific and definite. No chance is involved. For example, in Chess, if you take the Action of moving your knight, it will happen exactly as you plan. However, some Actions have uncertain outcomes. Some are related to performative uncertainty, as in a dexterity game, where you may not succeed in performing your planned action. Others relate to chance interfering with your plans, which we call Output Randomness (see Chapter 6). For example, in Risk, you may declare an attack on Kamchatka (the Action), but the result of that Action is not known when it is declared. You may win without losing a single army, lose all your armies, or some result in between. Because Output Randomness is most often associated with conflict, many of the examples here are from war or battle games. However, there are plenty of Actions that require some form of resolution, such as trying to sell at a market, finding a hidden object, upgrading a technology, or approving a budget in a political-economic game. This chapter discusses different ways of determining the outcomes of Actions. DOI:  10.1201/9781003179184-4
-
-![[page_172.png]]
 
 ## Page 173
 
@@ -1778,8 +1617,6 @@ This is a basic and common way of resolving conflicts. The base strength can be 
 
 RES-01 High Number﻿ situation add or remove dice from the attacker’s and defender’s pools. Tey then each roll their dice and count hits (for the attacker) or shields (for the defender). The higher number prevails. If the hits exceed the shields, the defender takes damage based on the difference. This attrition-style mechanism, where damage is based on the delta between the final strengths, is common. A less common alternative is Winner Takes All, where the losing side is completely eliminated at no cost to the winner. The game 4000 AD implements this mechanism, which can lead to tension and wide swings, as a 10-strength fleet will completely eliminate both a 1- and a 9-strength fleet at no loss to itself. The lack of realism can impact theme and immersion. An Ordered High Number system is used in the Risk series of games. In these games, Attacker and Defender typically roll multiple dice. The highest roll of the Attacker is compared to the highest of the Defender, secondhighest Attacker roll to second-highest Defender roll, etc. Because of the simultaneous ordering of the rolls from highest to lowest, this system has lower variance than just making N independent rolls. It also offers a much simpler way to give an advantage to the player with greater numbers without resorting to modifiers. If a player has a 3:1 numerical advantage, they simply roll three dice versus the opponent’s one, which is much simpler than gaining modifiers to the die roll. An interesting twist on this system is to switch whether the high or low number is the winner within the same game. For example, in Battleball, a simulation of futuristic football, players are represented by dice of different sides—six-sided, eight-sided, twelve-sided, or twenty-sided. When moving, rolling higher is better. High rolls allow a player to move farther. The D20 wide receivers are great at dashing down the field. The D6 linesmen are much less mobile. But when trying to tackle, both players roll their die against each other, but now, the low number wins. So, linesmen will usually tackle wide receivers. However, this system leaves open the possibility for surprises in both running and tackling. In numeric comparison systems, some means to deal with ties need to be included. In combat simulations, these ties typically are awarded to the defender; however, any tie-breaking mechanism can be used. High Number and Stat Check mechanisms can be combined for a more nuanced mechanism. See the Stat Check section for more details.
 
-![[page_174.png]]
-
 ## Page 175
 
 # Sample Games
@@ -1791,8 +1628,6 @@ Descent: Journeys in the Dark (Wilson, 2005)
 Magic: The Gathering (Garfield, 1993)
 Risk (Lamorisse and Levin, 1959)
 War (Unknown)
-
-![[page_175.png]]
 
 ## Page 176
 
@@ -1823,8 +1658,6 @@ Nexus Ops (Cantino and Kimball, 2005)
 Titan (McAllister and Trampier, 1980)
 Warhammer Age of Sigmar (Uncredited, 2015)
 
-![[page_177.png]]
-
 ## Page 178
 
 RES-03 Critical Hits and Failures﻿ RES-03 Critical Hits and Failures
@@ -1851,8 +1684,6 @@ Dystopian Wars (Fawcett, Flack, Glover, Padfield, Sammarco, and Sinclair, 2010)
 Malifaux (Caroland, Johns, and Weber, 2009)
 Uncharted Seas (Fawcett and Sims, 2008)
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003)
-
-![[page_179.png]]
 
 ## Page 180
 
@@ -1887,8 +1718,6 @@ The Guns of August (Beyma and Davis, 1981)
 Gettysburg (Roberts, 1958)
 Squad Leader (Hill, 1977)
 
-![[page_182.png]]
-
 ## Page 183
 
 RES-05 Die Icons
@@ -1922,8 +1751,6 @@ Eclipse (Tahkokallio, 2011)
 Memoir ’44 (Borg, 2004)
 Quarriors! (Elliott and Lang, 2011)
 
-![[page_185.png]]
-
 ## Page 186
 
 RES-06 Card Play﻿ RES-06 Card Play
@@ -1953,8 +1780,6 @@ Starship Samurai (Vega, 2018)
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004)
 We the People (Herman, 1993)
 
-![[page_187.png]]
-
 ## Page 188
 
 RES-07 Rock, Paper, Scissors﻿ RES-07 Rock, Paper, Scissors
@@ -1983,8 +1808,6 @@ Nobody but Us Chickens (Nunn, 2003)
 Secret Labyrinth (Kobbert, 1998)
 Stratego (Mogendorff, 1946)
 
-![[page_189.png]]
-
 ## Page 190
 
 RES-08 Prisoner’s Dilemma﻿ RES-08 Prisoner’s Dilemma
@@ -2003,8 +1826,6 @@ The Prisoner’s Dilemma (PD) is one of the core Resolution mechanisms. Players 
 
 to being betrayed, particularly in longer games where the outcome can have a significant impact on player position. An example of this is Diplomacy, a 6–8 hour game of conquest in Europe. The players representing Austria and Italy start with two key spaces and armies, Venice and Trieste, adjacent to each other at the start of the game, the only such situation among the seven players. In Diplomacy, players write down orders and reveal them simultaneously (TRN-09, for more on Simultaneous Action Selection). After the initial negotiation phase, Italy and Austria need to decide if they will move away from their common border (Cooperate) or invade (Defect). If both Cooperate, it can set them up for a reasonable start and good long-term relationship. If both Defect, no one loses a home supply center, but it will sow distrust and put them behind the other players as their forces will not have moved. And if one Cooperates and the other Defects, a home supply center will be lost, putting one player at a significant disadvantage. While Diplomacy frequently creates high emotional moments like this, the Prisoner’s Dilemma does not always need to involve such high stakes. For example, in Hoity Toity, players in the Auction House may choose to purchase an item, play a Tief card to steal money, or a Detective card to catch a thief. While this is fundamentally an RPS mechanic (RES-07), if multiple players choose Tief, they cancel out and no thieves gain any benefit. This adds elements of a PD, but in a lighter way as there is no negotiation in Hoity Toity, and for players the stakes are much lower. Another example of this is Incan Gold, where each turn players need to decide simultaneously if they are continuing to explore an abandoned temple in search of treasure or will return home. Sometimes earlier treasures and artifacts may be left behind players, to be scooped up by players who leave the cave. In particular, artifacts create a PD, as they are only gained if a single player chooses to leave the temple. If multiple players leave the cave on the same turn, none gain the artifacts. This implementation also tends to be light as there are potential benefits for both staying and leaving, and no negotiation prior to selection. Cosmic Encounter introduces the PD through Negotiation cards. Conflict is resolved by both attacker and defender selecting a Number card from their hand. The player with the highest Number card plus Force strength wins the battle. Players also have the option to play a Negotiate card, if they have one, instead of a Number card. If both players Negotiate, they are allowed to negotiate a deal, which can be mutually beneficial. However, if only one Negotiates, that player automatically loses, and the player and their allies lose all their
 
-![[page_191.png]]
-
 ## Page 192
 
 RES-08 Prisoner’s Dilemma﻿ involved forces. In an interesting twist, the player who chose a Negotiate card in this situation gains a small compensating benefit but not Allies. Tus, inviting Allies to join you in a battle where you know you will play a Negotiate is its own form of Defection, building a secondary PD into the core mechanism. Dead Last has two players dividing up four loot cards and adds a third option to the classic PD. In addition to Share and Steal (Cooperate/Defect), players may also choose Grab One, which guarantees exactly one loot card, possibly leaving three for the opponent.
@@ -2018,8 +1839,6 @@ Fantasy Business (Boelinger, 2002)
 Hoity Toity (Teuber, 1991)
 Incan Gold (Faidutti and Moon, 2005)
 Zombie in My Pocket (Lee, 2010)
-
-![[page_192.png]]
 
 ## Page 193
 
@@ -2043,8 +1862,6 @@ RES-09 Alternate Removal﻿ This system has a variety of intriguing features. Fi
 
 Civilization (Tresham, 1980)
 Inis (Martinez, 2016)
-
-![[page_194.png]]
 
 ## Page 195
 
@@ -2076,13 +1893,9 @@ Diskwars (Gelle, Hardy, Jolly, and Petersen, 1999)
 Don’t Break the Ice (Uncredited, 1965)
 Dungeon Fighter (Buonfino, Silva, and Sorrentino, 2011)
 
-![[page_196.png]]
-
 ## Page 197
 
 Flick ’em Up (Beaujannot and Monpertuis, 2015) Flip Ships (Klenko, 2017) Gulo Gulo (Granau, Kramer, and Raggan, 2003) Jenga (Scott, 1983) Jungle Speed (Vuarchex and Yakovenko, 1997) Junk Art (stacking) (Cormier and Lim, 2016) Kamasutra (Faidutti, 2000) Ker-Plunk (Goldfarb and Soriano, 1967) Meeple Circus (Millet, 2017) Pie Face (Uncredited, 1964) Scan (Glass, 1970) Seal Team Flix (Ruth and Tomas, 2018) Space Cadets (Engelstein, Engelstein, and Engelstein, 2012) Villa Paletti (Payne, 2001) Wallenstein (Henn, 2002)
-
-![[page_197.png]]
 
 ## Page 198
 
@@ -2116,8 +1929,6 @@ Sorry! (Haskell, Jr. and Storey, 1929)
 Tash-Kalar: Arena of Legends (Chvátil, 2013)
 Trough The Desert (Knizia, 1998)
 Trouble (Kohner, Kohner, and Kroll, 1965)
-
-![[page_199.png]]
 
 ## Page 200
 
@@ -2213,8 +2024,6 @@ Rex: Final Days of an Empire (Eberle, Goodenoungh, Kitteredge, Konieczka, Olatka
 Rising Sun (Lang, 2018)
 Scythe (Stegmaier, 2016)
 
-![[page_207.png]]
-
 ## Page 208
 
 RES-15 Voting﻿ RES-15 Voting
@@ -2252,8 +2061,6 @@ The Republic of Rome (Berthold, Greenwood, and Haines, 1990)
 The Resistance (Eskrisdge, 2009)
 Werewolf (Davidoff and Plotkin, 1986)
 
-![[page_210.png]]
-
 ## Page 211
 
 RES-16 Player Judge
@@ -2278,8 +2085,6 @@ Apples to Apples (Kirby and Osterhaus, 1999)
 The Big Idea (Ernest, 2000)
 Cards Against Humanity (Dillon, Dranove, Halpern, Hantoot, Munk, Pinsof, Temkin, and Weinstein, 2009)
 Say Anything (Crapuchettes and Pillalamarri, 2008)
-
-![[page_212.png]]
 
 ## Page 213
 
@@ -2306,8 +2111,6 @@ Cluzzle (Hamilton, 2004)
 Decrypto (Dagenais-Lesperance, 2018)
 Dixit (Roubira, 2008)
 
-![[page_214.png]]
-
 ## Page 215
 
 RES-18 Tiebreakers
@@ -2328,8 +2131,6 @@ RES-18 Tiebreakers﻿ breaking the tie, and then passing the token to their oppo
 #2 on them. However, to resolve the tie, there is a smaller Flag number
 on each card, which is unique between all players. For example, one player has a 3 Flag on their Monkey card, while another has a 5, so the 3 would go first. The flag numbers are distributed so that on average each player will win the same number of ties. This gives a quick and simple way to break ties. The procedures described above, as in Libertalia and Rising Sun, determine which player wins the tie. However, some games award a tie-breaking ability to a specific player, who then decides which player is chosen. For example, in A Game of Trones, the player that wins the auction for the Trone gains the ability to decide who wins all ties. This immediately brings Negotiation elements into the game (ECO-18), as players can lobby the player who resolves ties. It is also possible to not have a tiebreaker. For in-game resolutions, ties may be resolved as friendly or unfriendly. A friendly resolution means that all tied players gain the benefit of the action. If the leader in a particular category scores ten points, for example, if players are tied, they all score the ten
 
-![[page_216.png]]
-
 ## Page 217
 
 points. In unfriendly ties, tied players receive a reduced award or no award at all. Either way, all players are treated equally. For the final victory, some games do not offer tiebreakers and have the players share in the victory. This may or may not be acceptable to players depending on the likelihood of ties and the length and seriousness of the game. If possible, tiebreakers for final victory should reward the players who have had a harder route to win, for example, by going last in the turn order, by acquiring a harder-to-obtain resource, or by using fewer resources overall.
@@ -2341,8 +2142,6 @@ Libertalia (Mori, 2012)
 Rising Sun (Lang, 2018)
 Risk (Lamorisse and Levin, 1959)
 Trade on the Tigris (Engelstein and Sturm, 2018)
-
-![[page_217.png]]
 
 ## Page 218
 
@@ -2367,8 +2166,6 @@ The table above shows the chances of rolling different numbers with a standard d
 13th Age (Heinsoo and Tweet, 2013)
 Dungeons & Dragons (Arneson and Gygax, 1977)
 Root (Wehrle, 2018)
-
-![[page_219.png]]
 
 ## Page 220
 
@@ -2396,8 +2193,6 @@ Libertalia (Mori, 2012)
 Magic: The Gathering (Garfield, 1993)
 Titan (McAllister and Trampier, 1980)
 
-![[page_221.png]]
-
 ## Page 222
 
 RES-21 Rerolling and Locking﻿ RES-21 Rerolling and Locking
@@ -2423,8 +2218,6 @@ Escape: The Curse of the Temple (Ostby, 2012)
 King of Tokyo (Garfield, 2011)
 Yahtzee (Lowe, 1956)
 Zombie Dice (Jackson, 2010)
-
-![[page_223.png]]
 
 ## Page 224
 
@@ -2453,8 +2246,6 @@ Space Freaks (Jantunen and Wikström, 2017)
 Valparaiso (Malz and Malz, 2018)
 Wildlands (Wallace, 2018)
 
-![[page_225.png]]
-
 ## Page 226
 
 RES-23 Hot Potato﻿ RES-23 Hot Potato
@@ -2468,13 +2259,9 @@ Players strive to rid themselves of an item that will incur a massive penalty wh
 
 Most gamers are introduced to this mechanism through the namesake childhood game Hot Potato or the card game Old Maid. Hot Potato involves the players sitting in a circle with an object (the “hot potato”) being passed around as music plays. When the music stops, the player holding the object is eliminated. In Old Maid, players try to avoid being left with the Old Maid card at the end of the game. The Old Maid is the only card without a pair in the deck. These two games illustrate the two main types of implementation of the mechanism. Hot Potato is a Player Elimination game (VIC-08), where the trigger is used to eliminate players one at a time until one remains. Old Maid is a Single Loser game (STR-07), where all players except the Old Maid holder win the game. Game loss is not a required feature of this mechanism so long as the penalty is comparatively quite large. This mechanism gives a very clear focus to the players, although the means of achieving that goal may not necessarily be clear. For example, in Exploding Kittens, at the end of each turn, players must draw a card, and if they draw an
 
-![[page_226.png]]
-
 ## Page 227
 
 Exploding Kitten, they are eliminated unless they hold a Defuse. This gives the players a clear loss condition and basic tactics—try to avoid drawing cards if you can or get a defuse card—but it is vague enough to allow players to determine combos and timing within that framework. Traditional Hot Potato-style games like Exploding Kittens and Electronic Catch Phrase focus the action on a single player and perhaps the player after them (see Neighbor Scope, RES-26)—but usually for a brief moment. Electronic Catch Phrase (now just “Catch Phrase”) takes advantage of this feature for an easy-to-play part game. In this game, there is an electronic “puck” that passes around a circle. The player holding it must give clues to their team to guess the phrase shown on the screen. If they guess it correctly, the puck is passed to a player on the other team. The team that is holding the puck when the built-in timer goes off is penalized. Unlike Charades and similar team party games, in Catch Phrase, the teams rapidly switch turns as the puck moves around the circle and players avoid being stuck with it. Preserving this sense of momentum and looming disaster is a key feature of the “round the circle” version of this mechanism. In Old Maid-style implementations of Hot Potato, one of the players has the losing item, but nobody except that player knows who has it. This allows the game to incorporate bluffing and feelings of paranoia as players know when the card moves to other players. Dread Curse is a modern game that incorporates this idea, as a player that ends the game with the “black spot” coin cannot win, but stealing from and trading with other players is a key mechanism, which makes stealing have a Push-Your-Luck edge (UNC-02). This highlights a potential weakness of the Old Maid style, since if the Old Maid is drawn from you, you are traditionally not supposed to show emotion or gloat, as the other players will not draw from that player for fear of gaining that card. This makes it more challenging for children to play but also opens the door for bluffing as players may pretend that the Old Maid was drawn from them when it has not. Hot Potato can be used as a submechanism. In Civilization, there are disaster cards mixed in with trade goods. Players may trade these to other players during the trade phase, who may then trade them on. Whoever is left with the disasters at the end of the trade phase suffers their effect. As in Old Maid, most groups adopt an unwritten rule that you keep it secret when you trade a disaster away to another player, so they have the opportunity to pass it on.
-
-![[page_227.png]]
 
 ## Page 228
 
@@ -2489,8 +2276,6 @@ Exploding Kittens (Inman, Lee, Small, 2015)
 Falling (Ernest, 1998)
 High Society (Knizia, 1995)
 Hot Potato (public domain) Old Maid (unknown, 1874)
-
-![[page_228.png]]
 
 ## Page 229
 
@@ -2520,8 +2305,6 @@ Flicking games sit on the line between toys, games, and sports. Flicking is an e
 
 RES-24 Flicking﻿ drama of flicking makes games more suitable to spectators, and the atmosphere of flicking games is more social and celebratory than is typical for tabletop games outside of the party genre. Because flicking is a learnable skill, there can be a sharp skill gap between players, similar to the skill gap in classic abstract games. When novice players play, flicking introduces randomness in the game’s outputs, because players don’t typically succeed in flicking as precisely as they intended. However, when experts play, there is very little randomness, and thus, it is near-certain that a skilled player will convincingly defeat beginners. The most important aspect of flicking design is the physicality of the game. The object being flicked, the method of flicking, and the surface being flicked on must be carefully selected and manufactured. Ascending Empires, a 4X game, had players flicking ships across a puzzle-cut board to travel through space. Unfortunately, the production was marred by a warped board. The jigs of the puzzle would sometimes ride up in their pockets and create seams that interfered with the smooth travel of the ships in unintended ways. Cosmic Kaboom took this lesson and had players flicking across their own tables or any other surface of their choice. ICECOOL went in the other direction, creating several nested cardboard boxes that are laid edge-to-edge and clipped together to create a large and consistently smooth surface. Mars Open: Tabletop Golf uses a novel approach by creating a folded chipboard component that is flicked into the air. Flip Ships has players flicking ships through the air from an elevated platform. Players can create courses on their tables or throughout their homes simply by placing the tee box in one place and the green somewhere else, and letting players navigate their way to the hole. Sorry Sliders provides chipboard ramps with plastic rails that create a level surface and help keep players from making invalid flicks. The characteristics of the flicked object are another opportunity for creativity. ICECOOL’s ball-bearing-mounted penguins can be flicked to consistently make them curve and jump, allowing for impressive shots and hilarious goofs. The Mars Open folded chipboard golf “ball” can similarly be manipulated to hook or draw shots, as in real golf. In Flick ’Em Up, players flick a larger disk to move their cowboys around and a smaller disk to simulate shooting. In Tumblin’ Dice, players flick the eponymous dice down a tiered set of platforms. The dice bounce in surprising ways as they tumble, making for an unpredictable and thrilling experience. Some games use flicking for its destructive capacity rather than to traverse a distance accurately. Crossbows & Catapults asks players to launch disks to
 
-![[page_230.png]]
-
 ## Page 231
 
 knock over their opponents and their fortifications. Flicking and knocking over opponents as an abstraction of shooting or striking enemies is common to several games including the aforementioned Flick ’Em Up, Catacombs, and SEAL Team Flix.
@@ -2542,8 +2325,6 @@ PitchCar (du Poël, 1995)
 SEAL Team Flix (Ruth & Tomas, 2018)
 Tumblin’ Dice (Grayson, Nash & Soued, 2004)
 
-![[page_231.png]]
-
 ## Page 232
 
 RES-25 Stacking and Balancing﻿ RES-25 Stacking and Balancing
@@ -2556,31 +2337,21 @@ Players must add, remove, or rearrange objects from a stack, a balancing contrap
 
 Dexterity mechanisms generally test both physical skill and the ability to evaluate the consequences of the physical act. Flicking games (see [flicking reference]) test both the flicking itself and the judgment of accuracy, angles, and ricochets. Stacking and balancing games test the steadiness of a player’s hands, as well as their judgment about fulcrums, levers, weights, and densities. Somewhere between balancing and flicking lies pushing and sliding, which we will also discuss in this section. Note that while most games in this section are properly dexterity games (and a subset of RES-10 Physical Action), there are some notable exceptions. While stacking and balancing games have existed in an oral culture for thousands of years, two of the most well-known modern stacking games
 
-![[page_232.png]]
-
 ## Page 233
 
 are Jenga and Blockhead! Each is an example of two primary approaches to creating stacking games. Jenga uses uniform (though not perfectly identical) pieces, while Blockhead! uses pieces in a variety of odd shapes and sizes, with unusual angles and non-level planes. The advantage of using more uniform pieces is that the tower can typically reach much higher heights than can be achieved with non-uniform pieces. Non-uniform stackers, like Animal Upon Animal, offer up interest in how odd shapes, angles, and even curves can support and counterbalance one another. Catch The Moon tries to capture the best of both worlds by asking players to stack ladders in a jumble. The ladders are similar but not identical, and players roll a die to determine whether the new ladder must touch one or two ladders or if it must be the highest ladder in the jumble after it is placed. These simple instructions, and the varied opportunities for how ladders can hook and support one another, create structures that are both tall and compelling to behold. Jenga and its many spiritual successors, like Rhino Hero, have players perform both a removal and an addition to the tower. In Jenga, players must remove a block from the tower before adding it to the top of the tower. In Rhino Hero, the tower is built out of two kinds of cards: folded cards played as walls and flat cards played as roofs. The flat cards show an action that is triggered when the roof is played onto the tower, and one such action requires the next player to remove the eponymous wooden rhino meeple from wherever it is in the tower and to place it on top. The physics of removing this dense, heavy object—relative to the cards themselves, anyway—to place it at the top of a wobbly, swaying structure are tricky, to say the least! Yura Yura Penguin takes this concept even further by offering more objects to stack, including ice crystals, penguins of different shapes and sizes, and even a polar bear. Stacking and balancing typically take center stage in a design, but hybridizing the mechanism is also possible. Kapitän Wackelpudding has players stacking wooden shapes onto a small ship, and then pushing it around the board, pick-up-and-deliver-style, to various ports. Goods that fall off of the ship are negative points, and at the end of the game, the player who knocked off the fewest goods wins. MegaCity Oceania has players constructing futuristic skyscrapers out of opaque and translucent plastic pieces that are piled on top of cardboard tiles and then sliding the tiles to join the rest of the skyscrapers already on the board. Players build and place skyscrapers to score points based on specifications in building contracts, adjacency to other tiles, and overall building height. If a building loses pieces during its journey to the central area, the player is penalized with a loss of their turn.
-
-![[page_233.png]]
 
 ## Page 234
 
 RES-25 Stacking and Balancing﻿ In Tokyo Highway, players use wooden cylinders and popsicle sticks to create roadways that pivot and loop over and under one another. Tey then add cars to these roadways—a privilege granted by successfully accomplishing the feat of crossing over another roadway as the highest crosser or crossing under it as the lowest crosser. The winner is the player who places all their cars, but even placing cars is fraught with peril. At any point, knocking over anything will cause a player to take penalties. Tokyo Highway differs from most balancing games in that the challenge is less about balance and more about positioning. The wooden roads balance reasonably solidly on the flat sides of the cylinders, and building roadways is not particularly challenging. However, maneuvering your fingers and wooden pieces through the thicket of roadways that quickly springs up and positioning your body to maintain stability in order to place roadways in scoring configurations are quite challenging. In some ways, the game is the inverse of Jonchets or its modern successor, Pick-Up Sticks, in which players remove narrow wooden sticks from a jumble, without causing any other sticks to move. Both games require intense concentration and fine motor skills but are less about finding balance and equilibrium in a structure. There is a danger in creating hybrid games. Players may be frustrated by strategizing properly but losing because of failures of dexterity. Or, players may find the physical aspects of the game more compelling and fun than the strategy. In some cases, the dexterity aspects of the game simply may not work well and consistently enough to work as a game, rather than as an activity. Coaster Park, a game about assembling cardboard roller coasters and running a steel ball bearing through them, suffered greatly from this. Players assumed that the game was signifying, for example, that the largest starting hill would generate sufficient momentum through gravity alone to climb the next-highest hill or to complete the loop-the-loop but, in fact, it took quite a bit of skill in flicking the marble—to say nothing of carefully assembling and angling the joints between sections—to make the roller coasters work at all. For many players, the difficulty of the physical mechanism made the game as a whole unplayable as intended, but for many players, the issue was not simply the difficulty, but their expectation that the game was not a dexterity challenge at all and that the roller coaster was a novelty and a gimmick, not a gameplay mechanism. Another hybrid, Terror in Meeple City (nee Rampage), has players as kaiju monsters who seek to destroy buildings made of meeples that hold up tiers of cardboard tiles. Players can use one of several techniques, including flicking, dropping, and even blowing air from their mouths, to try and dislodge the meeples and destroy the tower. Scoring is relatively complex and includes variable scoring cards that define how sets of different colored meeples score,
 
-![[page_234.png]]
-
 ## Page 235
 
 penalties for allowing meeples to escape the city, and penalties for being struck by other monsters. While Terror in Meeple City is quite ambitious in directly translating a kaiju attack into a dexterity board game, perhaps the most ambitious hybrid dexterity game is Beasts of Balance, an app-supported game featuring a virtual world. In Beasts of Balance, a central platform, called the Plinth, has an NFC (Near Field Communications) reader that can scan and read the specially shaped, oversized plastic creatures that are stacked atop it. The Plinth also keeps track of the weight of the objects piled on top of it. When players add a creature to the Plinth, the app displays that creature being added to one of three regions in a virtual world. Adding multiple creatures to a region can lead to the breeding of hybrid creatures, and some creatures prey on others. The dynamic environment and evolving creatures are all virtual, while players interact with that world almost solely through stacking creatures and special objects on the Plinth. When anything comes dislodged from the Plinth, it must be re-stacked within a few moments, as the Plinth recognizes the overall change of weight in the stack. These moments do pro-vide opportunities for rearranging the stack. Note also that Beasts of Balance is a cooperative game (though a competitive variant is included in the rules), and we will return to this point later. Stacking and balancing games are close cousins to Push-Your-Luck games (see UNC-02) in that players are uncertain about the exact impact of their actions on the physical equilibrium of the game. Causing a collapse is similar to busting and, typically, safe moves evaporate as the game progresses. Auctions are one method designers use to give players control over risk, and a series of very similar games offer several approaches to implementing an auction in this context. In Bausack, there are a variety of stacking shapes. The active player chooses one and offers it to another player, who may accept it and add it to their personal structure or discard a bean to avoid it. A player without beans can no longer avoid a block, and players are eliminated when their structures collapse. In Bandu, the core gameplay is the same, but the auction element is even stronger. The active player chooses a block and selects to run a “Use” or “Refuse” auction. The winner of a Use auction or the loser of a refuse auction places the piece. This game offers quite a lot of agency to the players, in selecting the piece up for auction, evaluating whether it is relatively easy or difficult to place for each player, given the current state of their tower, and deciding on the auction type to hold. In Sac Noir, there are several additional variations on this same gameplay, including building a shared central tower, a set of more difficult shapes, and additional auction types.
 
-![[page_235.png]]
-
 ## Page 236
 
 RES-25 Stacking and Balancing﻿ Balancing games often include a central contraption whose instability defines the underlying physics of the game. Unlike the level, though small, stage of the Plinth in Beasts of Balance, Topple features a plastic, tiered platter that looks something like a step pyramid that balances on a long plastic pole, or perhaps the skirt of a ballerina’s tutu as they stand on pointe. Players play plastic counters onto the “board” and score points for creating rows and stacks of the same color. When a player causes a topple, all the other players are awarded points. Other interesting central contraptions include the wire hanger structure of Suspend, the anthropomorphic and eponymous waiter in Don’t Tip the Waiter, and the giant wooden pirate ship featured in Riff Raff. Like hybrids mentioned earlier, Topple is something like Connect Four combined with physics. Leverage features a board balanced on a fulcrum, like a teeter-totter. Play is similar to both Checkers and Chinese Checkers but for two players only. Players move, jump, and capture using pawns of three different weights and sizes. As players advance their pawns, the equilibrium of the board shifts, sometimes causing the board to rest on one player’s side. That player must remove one or more special scoring pawns from their back row until the board reaches equilibrium again and is suspended in mid-air again. When a player runs out of scoring pawns to remove, they lose when the board touches down on their side again. A similar, more broadly available game is Rock Me Archimedes, which features this same teetering board and central mechanism. In both Leverage and Rock Me Archimedes, there is no dexterity element of any kind. Placing and moving pieces is not a challenge of execution, and accidentally toppling pieces lies outside the scope of the rules and is not penalized. The skills being tested, beyond the spatial and tactical skills of maneuvering pawns on the board, are skills of evaluation of weight and equilibrium. These may be the exceptions to the general rule of balancing games as dexterity games. Indeed, in most games, there are specific rules about how the pieces may be handled: with one or two hands, within some time limit, and more. In Lift It!, players cannot use their hands at all and instead strap a crane to their heads, using a headband, to build structures together. Rules like this point to a general concern for accessibility in balancing games. Balancing games are particularly difficult to make accessible to players with various physical limitations, be they limited vision, mobility challenges, or unsteady hands that can accompany normal aging. However, balancing games do provide affordances for managing skill differentials among players, such as playing with an off-hand. Stacking and balancing games appeal to designers who are designing for younger audiences, precisely because of how easy they are to explain. While
-
-![[page_236.png]]
 
 ## Page 237
 
@@ -2618,8 +2389,6 @@ Tokyo Highway (Shimamoto and Tomioka, 2016)
 Topple (Tibault, 1983)
 Yura Penguin (Ryoko, 2019)
 
-![[page_238.png]]
-
 ## Page 239
 
 RES-26 Neighbor Scope
@@ -2632,13 +2401,9 @@ Actions, resources, or resolutions are shared between neighbors.
 
 The concept “scope” generally means the range of impact an action has among players. The two most common scopes are global scope—impacting everyone—and personal scope—impacting only yourself. Neighbor Scope is a specific type of scope that has particular considerations and uses. Before we dive into these details, two game examples will clarify what this term means. In 7 Wonders, there are two Neighbor Scope systems. When placing cards, players may use a resource that their neighbor produces by giving them two coins. And when the military is resolved, each player compares their strength only to their immediate neighbor to see if they take a victory or defeat token. In Between Two Cities, each player builds two cities—one to their left and the other to their right. Teir cities are shared by the neighbors on either side. Each round, players draft tiles and place them into their shared cities. At the
 
-![[page_239.png]]
-
 ## Page 240
 
 RES-26 Neighbor Scope﻿ end of the game, each city is scored, and each player scores points equal to their lowest-scoring city (a form of Highest-Lowest scoring—see VIC-20). Players work with their neighbors to make each city as good as possible but are incentivized to emphasize improving their lower-scoring city. Neighbor scope has a number of positive features. The most important is that by restricting the interactions a player needs to worry about, it is easier to scale the game to higher player counts. This is evident in 7 Wonders, which comfortably goes to seven players. If you could potentially get resources from any other player or attack them, it would slow the game down quite a lot as players have more options to consider. Limiting the scope limits the number of possibilities that need to be considered and presents a smaller decision space to players. Similarly, the neighbor scope of Between Two Cities allows for negotiation and player discussion but in a controlled way. This makes it more comfortable for players who don’t like open negotiation games and also reduces the time required for negotiations—always a potential issue with these types of games (see ECO-18 Negotiation). The downside of this mechanism is that, particularly at larger player counts, players often do not need to interact, even socially, with players other than neighbors, particularly players that are across the table from them, the farthest players from them positionally. Players may go an entire game and not know how those players are doing, what their strategies are, or good or bad players they are making. Since they are only interacting with their immediate neighbors, that is who they are focusing on. Ten, when the game ends, they find out how other people did, which often comes as a surprise. Players at far distances impact them only indirectly, if at all. While this may make sense from a simulation standpoint or from allowing the game to scale smoothly, it does make for a certain type of social experience that is more fragmented and doesn’t create a group “story” per se. There are many other expressions of neighbor scope. One is the standard card draft (CAR-06 Card Drafting), where players select a card from their hand and pass the rest to their left. You most immediately impact your “downstream” neighbor as, depending on the game, you may be able to judge what people are collecting and potentially block them from gaining a set or combo. A unique implementation can be found in Crude: The Oil Game. Each player builds facilities on a 6×6 grid. At the start of a player’s turn, they roll two dice, and one activates a row in the grid and the other a column.
-
-![[page_240.png]]
 
 ## Page 241
 
@@ -2660,13 +2425,9 @@ Kodama Forest (Iglesias and Riley, 2020)
 Telephone (Unknown)
 Telestrations (Uncredited, 2009) [Published version of public domain Eat Poop You Cat]
 
-![[page_242.png]]
-
 ## Page 243
 
 Game End and Victory ў ў Two characteristics that separate games from other activities are having a goal and a defined end-game point. Even in a role-playing game (RPG), which may not have a formal end-game point, a campaign or narrative arc reaches a climax, and though the characters may continue on to the next adventure, goals still exist. Achieving goals, or achieving them better than other players, defines who wins the game. Goals and end-game points are frequently inter-twined in games, so we are exploring them together in this chapter. The first section primarily features ways of determining the winner, and the second section contains triggers for ending the game. We conclude this chapter by looking at several ancillary considerations for these topics. The first few mechanisms detail different aspects of Victory Points (VPs). Giving points to players is a straightforward way to determine who wins a game. Indeed, any victory system can be expressed as VPs. For example, Snakes & Ladders, which is a Race game (VIC-07), could be treated as having points. Rather than reaching square 100, players have points based on the square they are on. The first player to get 100 points (exactly) is the winner and ends the game. This is a trivial example, but designers should be on the lookout for other ways to define victory that better meet the theme of the game. For example, in many business or economic games, the victory goes to the player with the most money or the one who surpasses a monetary threshold. Many games allow players to collect points from several different activities. Tousands of years ago, Go allowed the players to score points by both surrounding territories and capturing enemy stones. Having multiple ways to gain points gives players multiple strategic approaches and allows players to judge the relative values of actions. DOI:  10.1201/9781003179184-5
-
-![[page_243.png]]
 
 ## Page 244
 
@@ -2685,8 +2446,6 @@ In most points-based games, players manipulate the Game State and then gain poin
 ## Page 245
 
 VIC-01 Victory Points from Game State﻿ can draft a Scoring card any time one is available. Tey do not have to do it within a certain time frame. In a Random system, there are Scoring cards or tokens that are mixed in with other items. When these are drawn, scoring occurs. In Airlines, Scoring cards are shuffled into the deck. As each is drawn, scoring happens. The drawing of the last card also ends the game (VIC-12). In practice, truly random scoring systems are rare. Frequently, Scoring cards are shuffled into the bottom third of the deck or some similar range. Other random triggers involve seeing two or even three more of the same type of card, as in Incan Gold, where the second hazard of the same type drawn ends the round, or Ethnos, where the third dragon drawn ends the age. These systems are random, but their likely outcomes fall within a predictable range. Games that score just one time, at game end, can fall into any of these categories depending on how the end of the game is triggered. Many systems are a blend between these categories. Twilight Struggle has elements of all three, as Scoring is under player control (somewhat), must occur by a definite point in the game (Scheduled), but it is also Random in that it is not known in which round the Region Scoring cards will be in play. Rather than seeing these differences as categorical, we can say that scoring systems have some or all of these characteristics. Area Majority (ARC-02) and Economic games (Chapter 7) in particular tend to use the VP from the Game State mechanism. Area Majority games are very concerned about board state, and their core concept is maneuvering your resources to be able to obtain the most majorities when scoring is triggered. Similarly, in Economic Games, where money is often a proxy for VPs, businesses can pay out based on the state of the boards and markets. Power Grid, for example, pays out money based on connected cities at the end of each turn. A Scheduled trigger is best suited for more strategic games, as it allows for long-term planning. Random triggers are excellent at creating tension but can reward players who simply happened to be in a superior position when scoring occurs. Player Action triggers can be highly strategic or quite tactical, depending on implementation. Players can plan and trigger scoring when it is most beneficial to them, leading to interesting choices. It can also add tension as other players try to take advantage of another player triggering scoring, particularly in games where the possibility of a scoring option is hidden (as in Twilight Struggle).
-
-![[page_245.png]]
 
 ## Page 246
 
@@ -2710,8 +2469,6 @@ Primordial Soup (Matthäus and Nestel, 1997)
 Small World (Keyaerts, 2009)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Twilight Struggle (Gupta and Matthews, 2005)
-
-![[page_246.png]]
 
 ## Page 247
 
@@ -2742,8 +2499,6 @@ Kemet (Bariot and Montiage, 2012)
 Lords of Waterdeep (Lee and Tompson, 2012)
 Nexus Ops (Cantino and Kimball, 2005)
 Splendor (André, 2014)
-
-![[page_248.png]]
 
 ## Page 249
 
@@ -2794,8 +2549,6 @@ Age of Steam (Wallace, 2002)
 
 Empire Builder (Bromley and Fawcett, 1982) The Expanse Board Game (Engelstein, 2017) Power Grid (Friese, 2004) Small World (Keyaerts, 2009)
 
-![[page_252.png]]
-
 ## Page 253
 
 VIC-05 Hidden and Exposed Victory Points﻿ VIC-05 Hidden and Exposed Victory Points
@@ -2821,8 +2574,6 @@ Small World (Keyaerts, 2009)
 Suburbia (Alspach, 2012)
 Tigris & Euphrates (Knizia, 1997)
 Vinci (Keyaerts, 1999)
-
-![[page_254.png]]
 
 ## Page 255
 
@@ -2851,8 +2602,6 @@ Suburbia (Alspach, 2012)
 Terraforming Mars (Fryxelius, 2016)
 Ticket to Ride (Moon, 2004)
 
-![[page_256.png]]
-
 ## Page 257
 
 VIC-07 Race﻿ VIC-07 Race
@@ -2875,8 +2624,6 @@ Backgammon (Unknown, 3000 bce)
 ## Page 258
 
 Catan (Teuber, 1995) Empire Builder (Bromley and Fawcett, 1982) Formula De (Lavauer and Randall, 1991) Hare & Tortoise (Parlett, 1973) Kemet (Bariot and Montiage, 2012) Lord of the Rings (Knizia, 2000) Mush! Mush!: Snow Tails 2 (Lamont and Lamont, 2013) Parcheesi (Unknown, 400) Senet (Unknown) Sky Runner (Glimne, Karlsson and Sevelin, 1999) Snakes & Ladders (Unknown, ∼200 bce) Sorry! (Haskell, Jr. and Storey, 1929)
-
-![[page_258.png]]
 
 ## Page 259
 
@@ -2904,13 +2651,9 @@ Coup (Tahta, 2012)
 High Society (Knizia, 1995)
 The Hunger Games: District 12 Strategy Game (Guild, Kinsella, and Parks, 2012)
 
-![[page_260.png]]
-
 ## Page 261
 
 VIC-08 Player Elimination﻿ Liar’s Dice (Unknown, 1800) Love Letter (Kanai, 2012) Monopoly (Darrow and Magie, 1933) Nuclear War (Malewicki, 1965) Risk (Lamorisse and Levin, 1959) Werewolf (Davidoff and Plotkin, 1986)
-
-![[page_261.png]]
 
 ## Page 262
 
@@ -2939,8 +2682,6 @@ Modern Art (Knizia, 1992)
 Small World (Keyaerts, 2009)
 The Speicherstadt (Feld, 2010)
 Twilight Struggle (Gupta and Matthews, 2005)
-
-![[page_263.png]]
 
 ## Page 264
 
@@ -2971,8 +2712,6 @@ Race for the Galaxy (Lehmann, 2007)
 Trough the Ages: A Story of Civilization (Chvátil, 1986)
 Ticket to Ride (Moon, 2004)
 
-![[page_265.png]]
-
 ## Page 266
 
 VIC-11 Completing Targets
@@ -3000,8 +2739,6 @@ Pandemic (Leacock, 2008)
 Race for the Galaxy (Lehmann, 2007)
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004)
 
-![[page_267.png]]
-
 ## Page 268
 
 VIC-12 Fixed Number of Events
@@ -3027,8 +2764,6 @@ The Expanse Board Game (Engelstein, 2017)
 Get the Goods (Ado and Moon, 1996)
 High Society (Knizia, 1995)
 Pandemic (Leacock, 2008)
-
-![[page_269.png]]
 
 ## Page 270
 
@@ -3058,8 +2793,6 @@ Exit: The Game (Brand and Brand, 2016)
 FUSE (Klenko, 2015)
 The Omega Virus (Gray, 1992)
 Space Alert (Chvátil, 2008)
-
-![[page_271.png]]
 
 ## Page 272
 
@@ -3122,8 +2855,6 @@ The Russian Campaign (Edwards, 1974)
 Space Base (Clair, 2018)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_275.png]]
-
 ## Page 276
 
 VIC-16 Finale
@@ -3147,8 +2878,6 @@ VIC-16 Finale﻿ This final contest rewards efficiency in both building the trac
 Cable Car (Henn, 2009)
 Killer Bunnies and the Quest for the Magic Carrot (Bellinger, 2002)
 Monsters Menace America (Connors and Knight, 2005)
-
-![[page_277.png]]
 
 ## Page 278
 
@@ -3202,8 +2931,6 @@ The Expanse Board Game (Engelstein, 2017)
 Monopoly (Darrow and Magie, 1933)
 Power Grid (Friese, 2004)
 
-![[page_281.png]]
-
 ## Page 282
 
 VIC-19 Tug of War
@@ -3224,8 +2951,6 @@ Tug of War can be both a scoring mechanism and an end-game trigger. In its simpl
 
 VIC-19 Tug of War﻿ player owning that end scores points for the location, and it is removed from the game and replaced. Tug of War is not limited to two players. When there are three or more sides represented, each has a branch leading from a central neutral point. Churchill is a three-player game, with players debating over issues around World War II. Each issue starts in the center of the track. When a player influences an issue, it moves toward their track, or, if it is on another player’s track, first toward the neutral point and then up their track. Churchill also has a special trigger if an issue reaches the end of one of the tracks. In that case, the issue is locked for that player, and it can no longer be influenced up and down the tracks. The game also features multiple issues on the tugof-war track at the same time, allowing the designer to introduce more complexity and player options by allowing multiple issues to be influenced with one action or special bonuses for certain types of issues. Another example of multiple players influencing multiple items is Starship Samurai, where players are trying to sway factions to their side. Each player has a track on the alliance board, and if a faction is on another player’s track, in order to sway them to your side, you first move the faction token down toward a neutral zone off of that player’s track and then up your track. The location of the marker can also award points or abilities at certain times. In Twilight Struggle, for example, if no Sudden Death conditions are triggered (VIC-15) and the game ends by concluding the final turn, the winner is decided by the location of the marker on the track. The location of the markers at Conference end in Churchill at the end of the debate phase determines who gets to decide on the outcome of the issue. Starship Samurai awards Victory Points or resources based on the location of each faction at the end of the round. This mechanism is very clean and easy for players to understand, particularly in the two-player version. It is easy for players to see where they stand and what actions influence the track. When used for an end-game condition, it is typically used as a Sudden Death condition, as requiring that the marker reach the end means that there need to be some means to drive the game toward a conclusion. It also means that as one player moves closer to victory, the other moves further away. This can reduce tension as compared to a Completing Targets system (VIC-11), where all players may be close to victory at the same time.
 
-![[page_283.png]]
-
 ## Page 284
 
 # Sample Games
@@ -3235,8 +2960,6 @@ Churchill (Herman, 2015)
 Guardians (Flores, 2018)
 Starship Samurai (Vega, 2018)
 Twilight Struggle (Gupta and Matthews, 2005)
-
-![[page_284.png]]
 
 ## Page 285
 
@@ -3264,8 +2987,6 @@ Tigris & Euphrates (Knizia, 1997)
 Welcome to Centerville (Jensen, 2017)
 Wendake (Sabia, 2017)
 
-![[page_286.png]]
-
 ## Page 287
 
 VIC-21 Ordering﻿ VIC-21 Ordering 4♠ Q♠ 7♠ 10♠ 6♣ K Definition The objective of the game is to rearrange a group of game elements from a disordered to an ordered state.
@@ -3274,13 +2995,9 @@ VIC-21 Ordering﻿ VIC-21 Ordering 4♠ Q♠ 7♠ 10♠ 6♣ K Definition The ob
 
 For many of us, our earliest exposure to this mechanism is Patience Solitaire (called Klondike or just Solitaire in the US and Canada). A deck of cards is dealt out into seven columns, and the objective is to convert the random shuffle into four stacks, each of a single suit ordered from ace to king. The strength of the Ordering mechanism is the clarity of the goal. In addition, it takes advantage of a combinatorial explosion to create a huge number of potential starting positions. However, depending on the rules, it may be impossible to achieve the goal, and the game may be lost before a single move is played. People seem to be more accepting of this in solitaire games. In Klondike Solitaire, for example, about 20% of deals are impossible to win— and that is assuming that the player knows where each of the 52 cards is in the deck. However, this has not diminished the popularity of the game.
 
-![[page_287.png]]
-
 ## Page 288
 
 Ordering has a puzzle-like feel, making it a good fit for cooperative games. The different elements can be randomly distributed to the different players, who need to follow rules to reach the winning configuration. Two examples that use numeric sequences, like Patience Solitaire, are Hanabi and The Mind. The main component in The Mind is a deck of cards numbered from 1 to 100. Players are randomly dealt a hand, and they need to collectively play them in ascending order to a pile in the center of the table. In Hanabi, there are five color suits with values from one to five, and players need to play cards of each suit in numeric order. Both these games work because of Communication Limits (UNC-06). The Mind prohibits all direct communication, forcing players to rely on inter-preting pauses and the occasional raised eyebrow. Hanabi has players place their cards outwards, so their partners know what they have but not themselves, and restricts players to ask specifically defined questions to determine what to play. In both cases, the simplicity of the goal gives the designer more space to explore the communication restrictions and how those manifest. In the competitive space, the popular game Rack-O uses this mechanism. Rack-O has a deck of cards numbered from 1 to 60, and 10 are dealt randomly to each player. Players must put them into their rack in the order they were received. Each turn, players draw from the deck or discard and replace a card in their rack. A player wins when they have an ascending sequence. Like Rack-O, most competitive games that use Ordering are Race games (VIC-07). Players win by being the first to achieve the ordered state. While all the examples so far have been numeric, this is not required. Some notable examples are the 10 Days series, Space Sheep, and Rail Pass. 10 Days is similar to Rack-O, except that instead of numbers, the cards have geographic areas (states in 10 Days in the USA and countries in 10 Days in Europe, for example) or means of transportation (airplanes and cars in 10 Days in the USA). The goal is to put together a series of cards that represents a valid “trip” where you can get from one card to the next in order. In the 10 Days in the USA version, you can travel by foot between states that share a border, by airplane between two states of the same color, and by car between two states that are separated by a third state. The general play follows the same rules as Rack-O—draw a card and replace an existing card in your rack. Space Sheep is a cooperative game that has planets, sheep, and shepherds of different colors. At the start of the game, the positions are randomized and
-
-![[page_288.png]]
 
 ## Page 289
 
@@ -3296,19 +3013,13 @@ Rack-O (Uncredited, 1956)
 Rail Pass (Green, 2019)
 Space Sheep (Rubbo, 2013)
 
-![[page_289.png]]
-
 ## Page 290
 
 Uncertainty ў ў Games, like life, are full of uncertainty: the roll of the dice, the turn of a card, and the cube tumbling through the cube tower. But even in games of perfect information, such as Chess, our opponents’ choices make our knowledge of how the game will unfold imperfect. The source of uncertainty and how uncertainty is perceived contribute much to the shape of the overall player experience. Uncertainty that comes from a truly random process, like a die roll, creates a lighter and more chaotic feeling for players—even if the design calls for throwing enough dice enough times to smooth out the worst ends of the distribution curve. Players participating in a rock-paper-scissors contest, however, will feel a greater sense of agency and will harbor a belief, right or wrong, that the outcome of the contest is not random. Uncertainty lurks in many unexpected places. Can you rely on your memory? Did the King of Hearts already go out? Did you properly deduce where Jack the Ripper moved to? What is your partner signaling to you with that drawing? Who is the werewolf? Can you balance Rhino Hero on the next card up the tower? Uncertainty can create chaos, but players can also manage uncertainty using different tools. Betting, bluffing, and even deck-building all help manage card-draw randomness. Letting players see the result of a random process before needing to make a decision about it, such that the random result is an input in their decision-making—input randomness—makes randomness something players respond to, rather than rely on. On the other hand, forcing players to make a high-stakes decision contingent on a random outcome— output randomness—creates enormous drama and tension. Because uncertainty can have a powerful impact on the game experience, designers often seek to control its influence in a variety of ways. In some DOI:  10.1201/9781003179184-6
 
-![[page_290.png]]
-
 ## Page 291
 
 cases, this is baked into the design itself, through the distribution of cards in a deck or the number of dice that must be rolled, and similar systemic design elements. In many cases though, the power to mitigate uncertainty is given to players. Dice manipulation powers, card- and deck-manipulation powers, and other kinds of special abilities do give players greater agency. While there is a loud contingent of players who disdain randomness and luck in games, a word to the wise: the most successful commercial games typically have far more luck in them than the most highly regarded hobby games. Games with more uncertainty and randomness tend to be accessible to more players and facilitate enjoyment even when there are large skill differences between players at the same table. Having a clear focus on the intended market for your game will serve as a crucial guide in determining how to handle uncertainty. Designers have a broad palette of colors to paint with when it comes to the sources of uncertainty, its framing, and how players experience it. Managing uncertainty properly is key to the art of game design.
-
-![[page_291.png]]
 
 ## Page 292
 
@@ -3328,8 +3039,6 @@ Some of the oldest games in human memory are betting games, often involving dice
 
 One common group of games that feature betting is trick-taking games, like Tichu, where players place a “bet” by predicting the number of tricks they will take. The role of betting in these designs is to allow players to self-balance the outcomes of a random card deal. Players will bet more aggressively with a stronger hand. Racing games like Camel Up offer wagering to allow players to wager for the same reason. One might pedantically note that the game doesn’t actually simulate or model camel racing as much as it models wagering on camel races. Nevertheless, this is a very popular way for designers to make games about racing, while sidestepping many of the challenges of modeling an actual race. The games above have wagering, without any real bluffing elements. Conversely, there are games like Coup which feature bluffing but not any wagering. In Coup, players hold role cards that enable certain actions. These cards are held in hand, as secret information, and a player can declare that they possess any card and take any connected action. As long as no player challenges, the action occurs, but if a challenge is issued, the active player must show the card they claimed and force the challenger to discard a role card, or the player must discard one of their own role cards if they do not hold the role card they claimed. Players who discard their last role cards are eliminated from the game. This dynamic is present in many social deduction games, which we discuss in a dedicated section (see “UNC-04” in this chapter). Other games that are only about bluffing include Skull and Roses, Liar’s Dice, Cockroach Poker, and the classic game Cheat (which our saltier readers may know by its more bovine name). What these games share in common is that they have no currency to wager and that when a player makes a challenge, uncertainty exists only based upon player actions. A key design element for including bluffing is not only hidden information, of course, but also some form of information transmission. In poker, the information is in the form of betting patterns, and the community cards visible on the table. In Coup, the character a player chooses gives them special abilities. The actions a player may perform based on the role give context to the choice and the possibility of the bluff. It is better if the hidden information doesn’t change too frequently, to give a history to the choices a player makes. If the hidden information constantly changes, it reduces the opportunities for players to try to see through a bluff, leaving players with a random guessing game. Bluffing is common in the party game space, but Wits & Wagers introduced betting into the trivia genre. Players answer numbers-based questions and arrange their numerical answers on a betting line in order from lowest
 
-![[page_293.png]]
-
 ## Page 294
 
 UNC-01 Betting and Bluffing﻿ to highest. Players may then make two bets on which answer is closest to the actual answer printed on the card. By cleverly allowing players to make two wagers, the game expands from being only about how much confidence players have in their own knowledge to a richer set of choices. Players must consider whether their wagers are revealing too much to their opponents, while also looking to how other players bet to try and suss out likely answers based on those betting patterns. If you’re playing with a doctor, for example, you might follow their bets on biology and medical topics—until they catch on to your strategy and lay a trap for you! One of the most interesting places to find bluffing and wagering is in modern resolution mechanisms for combat, some of which are discussed in Chapter 4. In various games, players put forward some combination of known strength, and some hidden amount of strength, and simultaneously reveal and then resolve abilities to determine a winner. The hidden strength may be represented by a number on a die, as in Tiny Epic Kingdoms, a leader card, as in Dune, or a battle card, as in Kemet. Combat is entirely deterministic, and all possible combat modifications are also known, such that in many combats, players know which player will win if they spend their maximal strength. The game is in out-thinking or out-guessing your opponent as to how much strength he or she will spend. These combat systems are what we might call all-pay, in that the committed resources are discarded. This is a key distinction between auctions and wagers more generally: in auctions only the winner pays, but in a wager, the losers pay. The ability to read and out-guess your opponents, to know their minds, is described by the Japanese word “Yomi.” Yomi is especially prominent in games with a simultaneous reveal mechanism like 1v1 fighting games. However, role-selection games (ACT-02) like Race for the Galaxy have this flavor too: assessing which roles your opponents will select, and thus, which you should select is the Yomi experience. In The Mind, that same notion is pushed to the limit, but in a co-op game. In The Mind, players must, without communicating, somehow play hands of cards in ascending numerical order. There are no turns, and not all cards are dealt from the deck, so players must simply play based on their instincts and their ability to sense what their partners might hold.
@@ -3339,13 +3048,9 @@ UNC-01 Betting and Bluffing﻿ to highest. Players may then make two bets on whi
 Camel Up (Bogen, 2014)
 Cheat (Unknown)
 
-![[page_294.png]]
-
 ## Page 295
 
 Cockroach Poker (Zeimet, 2004) Coup (Tahta, 2012) Dune (Eberle, Kittredge, and Olatka, 1979) Kemet (Bariot and Montiage, 2012) Liar’s Dice (Unknown, ∼1800) Manila (Delonge, 2005) The Mind (Warsch, 2018) Race for the Galaxy (Lehmann, 2007) Skull and Roses (Marly, 2011) Tichu (Hostettler, 1991) Tiny Epic Kingdoms (Almes, 2014) Wits & Wagers (Crapuchettes, 2003)
-
-![[page_295.png]]
 
 ## Page 296
 
@@ -3365,13 +3070,9 @@ A good example of a game whose central mechanism is Push-Your-Luck is Sid Sackso
 
 first player to reach the top of three tracks is the winner. Players may be more timid at the start, but when one player is close to reaching the top of a track, competitors also racing up that track usually become much more aggressive and risk-tolerant, as they attempt to close the track themselves. This is doubly so when a player is close to winning the game, and the other players try to win it all themselves in one epic turn. When there’s nothing to lose, why not press-your-luck? Some of the behaviors and emotions that Sackson evokes in Can’t Stop stems from behavior that echoes the sunk-cost fallacy, in which investing additional resources into some goal is based not on the chances for succeeding, or the expected return on the investment, but on an emotional connection to what has already been invested in the past. In addition, Sackson is also depending on the difficulty in computing probabilities in Can’t Stop. Avid gamers, whether raised on Backgammon or Catan, are adept at calculating probabilities featuring 2d6, but calculating the probabilities of successfully rolling at least one of two or three different numbers on 4d6 is the kind of thing that few players can do in their heads. This obfuscation is critical since games in which expected values can always be calculated exactly can feel stale and boring. Can’t Stop is unforgiving. A single miss, a single roll of the dice that fails to advance a runner on a track, leads to a bust. In Yahtzee, players roll five dice and may choose to keep any number and reroll the rest before being forced to score the results. However, players are limited to a total of three rolls. In Favor of the Pharaoh, there is an additional restriction that players must keep, or lock, at least one die result before rerolling the remaining dice. In Tiny Epic Galaxies, players may spend a specific resource to purchase additional rerolls. Alternatively, instead of focusing on the die roll, Push-Your-Luck can be implemented in the chase for rewards. In Roll Trough the Ages: The Iron Age, players race to build monuments, but the first player to complete the monument will get a larger reward than all subsequent players. Players must choose between participating in the race for monument completion and devoting their resources to a different pursuit. Similarly, in Incan Gold (also known by its original name, Diamant, which remains its European title), players simultaneously choose whether to explore more deeply into a temple in hopes of turning up more gems on the next turn of a card from the expedition deck or to leave. At first, there is no risk attached to staying in, but after the first of a type of hazard card is revealed, the danger is that a matching hazard will be revealed and all gems discovered will be lost. Players who leave early get to retain all their gems gained so far, while players who remain will be splitting
 
-![[page_297.png]]
-
 ## Page 298
 
 UNC-02 Push-Your-Luck﻿ new treasure with fewer players, making staying in the cave more rewarding as well as riskier. Formula De ties a player’s movement to gears represented by dice. Higher gears allow players to roll dice with more sides, up to a D30 for top gear—but curves offer a speed limit past which cars take damage. Take too much damage and you’re out of the race! Dice are a common means of implementing a press-your-luck mechanism, but they are far from the only one, as per the aforementioned Incan Gold. In Oh My Goods!, cards representing resources are played face-up into a market row until two cards showing a half-sun icon are revealed. Players must assign their workers after seeing one market row revealed, and can assign workers to tasks that require more goods to be completed than are currently showing in the market row. A second market row is then revealed, which may provide sufficient resources for players to complete their work … or not! Notably, the game allows players to assign workers to work in a way that will yield the maximum reward, which requires all resources are available, or to work for a lesser reward, in which case, a resource can be missing. This allows players to choose the stakes and probabilities of their wager while retaining the “bust” outcome that characterizes these games. Press-your-luck can be the central mechanism in a game, but it appears just as frequently as a part of a larger game. In Ra, players draw tiles from a bag to create an auction lot. Prior to each draw, the active player may call an auction, but auctions are more often triggered when a Ra tile is drawn out of the bag. There are multiple dimensions of luck-pressing baked into play: tiles are worth different amounts to players based on a set-collection mechanism (see Chapter 12 “Set Collection”), some tiles will impact players negatively, while other tiles are highly desirable to all players. Drawing another tile instead of calling the auction can radically change the overall value of the lots, and change them differently for each player. Toward the end of the round, when only one player remains, that player continues drawing tiles until he or she wishes to stop and purchase the lot. However, if a Ra tile is drawn at this point, the round ends immediately and the player loses his or her opportunity to buy. It is not uncommon to hear chants of “Ra! Ra! Ra!” during this phase of a game, demonstrating how meaningful the stakes feel in this masterpiece. Ra’s Push-Your-Luck mechanism permeates the whole game, yet it is clearly in service to the auction-and-set-collection core. In many games, the Push-Your-Luck element is a layer of flair rather than a core of the experience. In Mystic Vale, a kind of deck-building game (see “CAR-05” in Chapter 13) players flop cards to establish their mana pool for the turn, until three
-
-![[page_298.png]]
 
 ## Page 299
 
@@ -3391,8 +3092,6 @@ Roll Trough the Ages: The Iron Age (Lehmann, 2014)
 Tiny Epic Galaxies (Almes, 2015)
 Yahtzee (Lowe, 1956)
 
-![[page_299.png]]
-
 ## Page 300
 
 UNC-03 Memory﻿ UNC-03 Memory
@@ -3411,8 +3110,6 @@ Memory can be a game mechanism or a capability a player draws upon when engaging
 
 Further down this spectrum are games where memory is crucial to the core gameplay in patent and obvious ways. Stratego and Lord of the Rings: The Confrontation features player pieces on standees or blocks. These pieces have unit information on only one side, such that players can’t see the identities of opposing pieces before they encounter them. In an encounter, players reveal the pieces, then flip them back, leaving the players to use their memories to track the location and identity of the revealed pieces. These games have fairly small and stripped-down rulesets that put the spotlight squarely on memory, but block-style war games like Sekigahara: The Unification of Japan use this same mechanism to add fog of war—the uncertainty of the disposition of enemy forces that is typical in war. This type of memory mechanism, sometimes called “Hidden Trackable Information” (HTI), for short, challenges players to remember information that was once revealed to them. We’ve discussed positional examples so far, but those examples are perhaps the least polarizing. In Small World, players must announce how many coins (i.e., victory points or VPs) they have collected at the end of their turn but not their total. It would be trivial to track this information with a paper and pencil, but in the context of a fast-moving game of territory control, it’s easy for players to lose track of who is ahead. This is intentional on the part of the game designer! Small World is the successor to Vinci, a Roman-themed game that is mechanically almost identical. One key change between the two games was making the victory points hidden, trackable information. This helped to prevent dynamics which plagued Vinci: bash-the-leader behavior and the extent to which players optimized their play on the last turn. This change, along with cute art and a lighthearted feeling, turned Small World into an evergreen success in the casual games space. Another example of HTI is found in El Grande. In addition to placing cubes onto the board, players may choose to place them into the Castillo, a tall tower. Players cannot look in the Castillo; they need to remember how many cubes are there. At the end of the round, each player secretly selects a province in which to place his or her Castillo cubes. Remembering how many cubes of each player are in the tower can be challenging—even remembering how many of your own are in there can be difficult for players. But this lends a fun, swingy punctuation to what otherwise is a very calculable game. HTI can be especially controversial when it exists in more complex games, but it is nonetheless common in 18xx games and other heavy economic or auction games (see Chapter 7 “Economics” and Chapter 8 “Auctions”,
 
-![[page_301.png]]
-
 ## Page 302
 
 UNC-03 Memory﻿ respectively), where a player or corporate cash holdings are hidden. To some extent, this thematically reflects the ways in which corporations are secretive about their finances. Mechanically, pricing an auction or predicting an opponent’s actions is much simpler when the total money in the system is known and is even easier when the allocation of that money is known. Memory and HTI sharply reduce accessibility and inclusion. To help players who have trouble remembering, many games provide tracking components, like Clue’s guessing pad. Other games provide some aid to memory, like Hunt for the Ring, where the Nazgul players have a handful of tokens with different markings that they can use as they wish. In Hanabi, the rules explicitly encourage players to find a limit on communications that maximized the fun for the group. This leaves open an enormous range of possibilities, from playing Hanabi as a strict memory game where each individual must keep track of his or her own hand, to one with almost no memory component since players are free to remind one another what each of them has been clued to in his or her own hands previously. Even under such rules, however, players must remember when they were clued about the state of their hands, and which new cards they have drawn since then. Many games rely heavily on memory, even though they’re not explicitly memory games, and players with better memory (or card-counting systems) will have a substantial advantage. Trick-taking games and classic card games in general fall into this category, since players who can remember which cards have already been played can make better decisions about what to play next, and the relative values of cards still in their hands. Another common dynamic is games in which remembering the types of sets your opponent is collecting allows you to interfere with them effectively, as in Animals on Board. In these games, cards or tiles collected by players are hidden away after collection. These are important design considerations, but they relate to memory as a player skill rather than as a game mechanism. Admittedly, the line between these two is fuzzy, but we will wrap our discussion of memory mechanisms here.
@@ -3424,13 +3121,9 @@ Clue (Pratt, 1949)
 El Grande (Kramer and Ulrich, 1995)
 Hanabi (Bauza, 2010)
 
-![[page_302.png]]
-
 ## Page 303
 
 Hunt for the Ring (Maggi, Mari, and Nepitello, 2017) Lord of the Rings: The Confrontation (Knizia, 2002) The Magic Labyrinth (Baumann, 2009) Memoarrr! (Bortolini, 2017) Memory (Unknown, 1959) Sekigahara: The Unification of Japan (Clakins, 2011) Small World (Keyaerts, 2009) Stratego (Mogendorff, 1946) Vinci (Keyaerts, 1999)
-
-![[page_303.png]]
 
 ## Page 304
 
@@ -3450,19 +3143,13 @@ While uncertainty lurks in many games, in Hidden Roles games, uncertainty is at 
 
 at the table rather than the almost non-existent mechanical interactions. In this section, we’ll generically refer to the “villagers” to represent the team, typically positioned as the thematic protagonists, that has less knowledge of the game state, and “werewolves” to describe their opponents, who know the identities of most or all players. Shadow Hunters, Two Rooms and a Boom, and BANG! are exceptions to this general rule. In these games, the players do not know the identities of any of the other players (except for the Sheriff in BANG!, who is known to all). This gives these games a different feel, as there is less paranoia, as all players are on an equal footing, and an early part of the game is players trying to determine who is on their team without tipping their hand. Traitor games, as distinct from social deduction games, have some other win condition for the “villager” side besides revealing the traitors. In Battlestar Galactica: The Board Game, players try to reach Korhol (or some other destination), and the game operates as a cooperative game (see “STR-02” in Chapter 1). However, a traitor may lurk among the players, secretly sabotaging them. In traitor games, the traitor, upon discovery or self-revelation, often shifts into a different role with a new win condition, new actions, and different player powers. Traitor games need to use hidden resolution systems so that players can cause trouble while maintaining anonymity. In Battlestar, players play cards face-down during the crisis phase, trying to sum up to a value of cards of a certain color. Because the cards are played face-down, the traitor can sabotage the crisis resolution effort without revealing himself or herself; although, through deduction, the other players may start to uncover their identity. Dark Moon has players roll dice behind a screen. Each player must select one die to use to resolve the action. Traitors may use their worst rolls so as not to benefit the team, but showing a bad roll does not guarantee a traitor, as a loyal player may just have a bad roll and have no good dice to choose from. In our final category, competing roles games, players are not on fixed teams and have hidden identities, but revealing those identities is not directly tied to winning or losing. Ravenous River and Coup are examples of competing roles games. In Ravenous River, each player is secretly assigned one of seven animal identities. Animals eat one other type of animal and are in turn eaten by one other type. Players use cards to manipulate the positions of any animals, not just their animal, seeking to end the round in the same region as their prey and not their predator. Deducing the identities of the other players can help in executing a strategy but isn’t worth any points toward victory.
 
-![[page_305.png]]
-
 ## Page 306
 
 UNC-04 Hidden Roles﻿ The uncertainty in all of these types of games is not the operational uncertainty of attempting an outcome without knowing whether it will succeed, but it still is a kind of output randomness that injects noise between a player’s intention and the results of his or her action. In Mascarade, player roles can move around from player to player, such that a player may not know what role he or she has at any given time, which creates a lot of uncertainty. Like in Coup, players can claim the actions associated with any role, but unlike in Coup, roles can get shuffled and players may not look at their own role cards freely; they must spend their turn doing so. An important source of uncertainty in social deduction games in particular is in the unstructured conversation during which players discuss potential targets and coordinate for the upcoming resolution phase, typically a vote. The conversation phase offers players the opportunities to lie, obfuscate, bluff, posture, or hide in a shroud of silence. Experientially, this phase is crucial, and whether players enjoy this genre of the game rests largely on how much they enjoy this part of the game. Some games attempt to enforce some structure in the discussion phase, by creating mechanisms with in-game consequences that players must grapple with. In Salem 1692, players play action cards on one another that impact status and abilities, including accusation cards that operate in place of the voting phase of other social deduction games. In Shadow Hunters, players give cards with yes/no questions to other players, which they must answer. In Ravenous River, as mentioned above, a player may have the opportunity to manipulate the positions of a few animals, including animals other than themselves. These actions, and their potential point-scoring consequences, provide evidence of the player’s secret identity. This is related to hidden endgame goals (VIC-06). We’ve touched briefly on Werewolf in its most basic form. However, its most popular commercial iterations, such as Ultimate Werewolf and The Resistance: Avalon, feature a dizzying array of additional roles, each of which changes the dimensions and possibilities of gameplay. Some roles offer players additional private information about other players and their roles or team identities. Others can protect players from being eliminated, which injects performative uncertainty into the elimination action. Some roles provide an elimination power, which can be helpful to the “villager” side but might actually cloud the situation and make it more difficult to assess who the “werewolves” are because players don’t know which team eliminated which players. There’s much more to be said about the various types of roles possible in these kinds of games, which is beyond the scope of this work. However, one
 
-![[page_306.png]]
-
 ## Page 307
 
 role is critical to consider: the role of the moderator. In many social deduction games, the need to hide substantial aspects of the game state from a shifting set of audiences makes these games inherently fragile and subject to inadvertent revealing of information or even tolerance for some mild cheating. Because these games also have unstructured conversation phases, driving the game toward a conclusion can sometimes be difficult. That’s why many of these games call for a moderator who does not play the game, at least in the sense that the moderator can neither win nor lose, but simply administrates the game, and especially enforces time limits, whether formal and agreed upon or informal and socially accepted. Since the moderator is the only person who knows the complete game state, playing as the moderator can be quite appealing to players who enjoy spectating and people-watching. The moderator role can also be performed with theatricality and has an element of role-playing that sits in its own layer of game-engagement that is separate from the core game engine. And of course, like any refereeing role, the moderator can have both unintentional and intentional impacts on the course of the game through their manipulation of soft power, like when to call a discussion to a close and insist on a vote. Perhaps for these reasons, the moderator role has been eliminated in many modern designs. In One Night Ultimate Werewolf, a prerecorded voice, run by an app, takes players through the paces of each round, such that a moderator is not required. In Dracula’s Feast, both the moderator and the idea of player elimination are removed, and players have asymmetric win conditions, some of which are not tied to discovering other players but to being accused of inhabiting certain roles. These differences put the game firmly into the competing roles category rather than the social deduction category. In order to get around the problem of sharing information secretly, players each have a “Yes” and “No” card that they can show to the one player asking them a question. These games can often have multiple players winning by fulfilling different conditions. Two Rooms and a Boom is particularly instructive in this area. Voting-based player elimination is very common in social deduction games, and that mechanism can create negative social consequences. From the perspective of a cultural critic, these games are intended to recreate uncomfortable social and political realities like mob justice, betrayal, and schoolyard cliques. Some games lean into these dynamics, like Secret Hitler, which not only requires that players step into a magic circle where they may have to self-identify as a Nazi, or as Hitler himself, but must also participate
-
-![[page_307.png]]
 
 ## Page 308
 
@@ -3486,8 +3173,6 @@ Two Rooms and a Boom (Gerding and McCoy, 2013)
 Ultimate Werewolf (Alspach, 2010)
 Werewolf (Davidoff and Plotkin, 1986)
 
-![[page_308.png]]
-
 ## Page 309
 
 UNC-05 Roles with Asymmetric Information
@@ -3506,8 +3191,6 @@ In Hidden Roles (UNC-04), we speak of games where the “werewolves” have comp
 
 UNC-05 Roles with Asymmetric Information﻿ as the spy is hidden from the other players. The spy attempts to deduce the location all the players are at, while the other players attempt to figure out who the spy is, through asking and answering questions related in some way to the location. Non-spy players must be careful to ask and answer in a way that signals only to other players that they know the location, without giving it away to the spy. The spy must ask and answer questions in a manner that doesn’t draw suspicion, even though they don’t know where they are! Another example that introduces a third role with Asymmetric Information is A Fake Artist Goes to New York. In this game, the moderator is a player and also wins or loses. The moderator chooses both a category and the secret word within the category and chooses who the fake artist will be by revealing only the category to them but not the secret word. The other players then each begin play, adding one line to a shared drawing on their turn, attempting to signal to other players that they know what the secret word is. Similar to Spyfall, the players don’t want to give away what they’re drawing, since the fake artist wins if they can guess the secret word. The moderator is aligned with the fake artist and is thus incentivized to choose a category and word that will make it easy for the fake artist to correctly guess the word. The moderator is the only player at the table with complete knowledge of the game state. There is a genre of games which leverages this same type of informational asymmetry, but with less emphasis on player roles. For example, games in which cards or tiles are held facing out, like Hanabi and Abracada… What?, don’t put players into different roles, but each player is denied knowledge of only their own hand. Each of these is subtly different: Abracada … What? is closest to Spyfall in that each player faces the tension of acting despite ignorance, but there is no doubt as to the player’s identity or goals in the game from the perspective of the other players. Hanabi is cooperative, and the dramatic irony that the inactive players feel because they can see the active player’s hand as they agonize over the right play is part of what makes that game special. The mass-market game Headbanz, in which one player tries to guess at a word on a card that all the other players can see, leverages this type of hidden information that isolates a single player, whether for the whole game or just for their turn, through sharp informational asymmetry. So does the absurdist Win, Lose, or Banana, where the player who draws the “Win” card tries to guess which player holds the Banana card but is the only player who doesn’t know the disposition of all the cards. What’s notable about these
 
-![[page_310.png]]
-
 ## Page 311
 
 games is that the social dynamic of being the only person not in the know creates enormous pressure, tension, and the possibility for humor—often at one player’s expense. This technique does not have to be used only in competitive games. Cooperative games may put communication restrictions on one or more players, and challenge them to convey information to other players (STR02). Mysterium places one player in the role of a ghost, who needs to get the other players to correctly identify the elements of a mystery (location, person, and weapon), but can only communicate by playing one or more elaborately illustrated cards to the players as a “dream.” Tough hidden information not generated by player actions is everywhere, little of it exists in classic European-style games. Tough we often draw the line between these styles based on whether they employ input randomness or output randomness, the element of having only public information also aligns closely with the European design school.
@@ -3524,8 +3207,6 @@ Nyctophobia (Stippell, 2018)
 Spyfall (Ushan, 2014)
 Werewords (Alspach, 2017)
 Win, Lose, or Banana (Cieslik, 2009)
-
-![[page_311.png]]
 
 ## Page 312
 
@@ -3552,13 +3233,9 @@ Cosmic Encounter (Eberle, Kittredge, Norton, and Olatka, 1977)
 Crazy Karts (Perret, 2016)
 The Game (Benndorf, 2015)
 
-![[page_313.png]]
-
 ## Page 314
 
 UNC-06 Communication Limits﻿ Hanabi (Bauza, 2010) The Mind (Warsch, 2018) Mysterium (Nevskiy and Sidorenko, 2015) Pictionary (Angel, 1985) Show & Tile (Loomis and Shalev, 2018) Specter Ops (Matsuuchi, 2015) Team3 (Cutler and Fantastic, 2019) Witness (Bodin, 2014)
-
-![[page_314.png]]
 
 ## Page 315
 
@@ -3586,8 +3263,6 @@ Karuba (Dorn, 2013)
 King of Tokyo (Garfield, 2011)
 Pandemic (Leacock, 2008)
 
-![[page_316.png]]
-
 ## Page 317
 
 UNC-08 Hidden Information
@@ -3614,8 +3289,6 @@ Clue (Pratt, 1949)
 Kingsburg (Chiarvesio and Iennaco, 2007)
 Love Letter (Kanai, 2012)
 Pikoko (Porter, 2018)
-
-![[page_318.png]]
 
 ## Page 319
 
@@ -3650,8 +3323,6 @@ Puzzle Strike (Sirlin, 2010)
 Sagrada (Andrews, 2017)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_321.png]]
-
 ## Page 322
 
 UNC-10 Variable Setup﻿ UNC-10 Variable Setup
@@ -3685,8 +3356,6 @@ Dominion (Vaccarino, 2008)
 Scythe (Stegmaier, 2016)
 Specter Ops (Matsuuchi, 2015)
 
-![[page_324.png]]
-
 ## Page 325
 
 UNC-11 Hidden Control
@@ -3713,8 +3382,6 @@ Kremlin (Hostettler, 1986)
 Mythology (Peek, 1980)
 Nothing Personal (Avery and Vasel, 2013)
 
-![[page_326.png]]
-
 ## Page 327
 
 UNC-12 Deduction
@@ -3727,13 +3394,9 @@ Reasoning by process of elimination to discover a crucial piece of information.
 
 Deduction is a familiar mechanism from mass-market classics like Clue and Guess Who?, as well as informal games like 20 Questions, Jotto, and Bulls and Cows. In these games, deduction is nearly the whole of the gameplay. Players are racing to solve the puzzle either before their opponents or before their time and resources run out. Deduction games typically fall into one of a few structures. Most deduction games have a central mystery that all players are trying to solve. A few games feature a puzzlemaster, a player who knows the solution, and one or more players who are trying to solve the puzzle. The role of the puzzlemaster may be oppositional, supportive, or neutral. In another approach, each player may be solving their own personal puzzle, and sometimes players are both puzzlemasters trying to prevent others from solving a puzzle they’re charged with defending, while simultaneously racing to solve another puzzle.
 
-![[page_327.png]]
-
 ## Page 328
 
 UNC-12 Deduction﻿ A hallmark of deduction games, and a key consideration in their design, is in the choice of affordances that are provided to the players to track their deduction process. Paper pads are a common approach, as in Sleuth and the aforementioned Clue. Mastermind’s board and pegs system is perhaps the most famous method of tracking guesses. It may therefore come as no surprise that the game was initially published by Invicta Plastics, a plastic toy company that took a chance on Mordecai Meirowitz’s unusual design. While deducing the identity of a murderer or the value of a specific card is common, some games employ a spatial approach. In Tobago, players close in on the location of a treasure located somewhere on an island. Rules cards specify, for example, that the treasure must be on a particular terrain, like the mountains, or in the largest region of type of terrain, or within a few spaces of a feature like an idol. With each rules card played, the possible locations of the treasure shrink. When only a single valid location exists, the treasure may be recovered. Tobago uses deductive reasoning, but because players decide which rules cards to play, they are not deducing where the treasure might be. Rather, they are determining, based on their card choice, where the treasure will be found. Tobago’s approach is quite fun and refreshing, but a later game, Cryptid, uses a very similar engine to drive a more traditional deduction game. In Cryptid, each player holds clues about the location of the eponymous creature. These clues are structured like Tobago’s rules cards. With each turn, a player asks another about a specific board location, and that player responds by placing a disc on the board if they cannot rule that location out, or a cube if they can. The key distinction between the two games is that in Tobago, the location of the treasure is not fixed prior to play. Rather, the rules cards eventually force the treasure to resolve its location to a single valid space. In Cryptid, the monster is in a specific place, and each play of the game is chosen from a very large set of puzzles, with the corresponding deck of clues distributed to players to match. From a design perspective, Cryptid requires creating many puzzles, while Tobago is, in a sense, a means of generating those puzzles. Word-association and image-association games like Mysterium, French Toast, and Codenames share a lot in common with deduction. Players use evidence to narrow their choices, but the evidence is far less definitive than pure logical deduction should provide. Social deduction games, which we cover under their own heading, also introduce uncertainty into the deduction process. Just as adding randomness into a game will tend to lower its
-
-![[page_328.png]]
 
 ## Page 329
 
@@ -3755,8 +3418,6 @@ Sleuth (Sackson, 1971)
 Tobago (Allen, 2009)
 Trapwords (Chvátil, 2018)
 
-![[page_329.png]]
-
 ## Page 330
 
 UNC-13 Induction﻿ UNC-13 Induction 9♠ 4♠ 10♠ 5♠ 7♠ 2♠ 3♠ ♠♠ ...
@@ -3769,8 +3430,6 @@ Players attempt to determine the rules governing a situation. Typically, a game 
 
 Induction is a similar mechanism to Deduction but with distinct differences. The textbook definition of the concepts of “deductive” versus “inductive” reasoning is that deductive starts with facts (or theories) to draw a conclusion. Inductive reasoning starts with observations and then tries to come up with an explanation that ties together those observations. There is a lot of overlap between these approaches, which leads to confusion in their everyday usage. “Induction” as a game mechanism is best understood through an example. Eleusis is played with a standard set of playing cards. The dealer secretly comes up with a rule and lays out a starter card on the table. The other players in turn then play a card and are told whether it fits the rule and can be added to the line of cards on the table (beginning with the starter card) or not. If the card does not fit the rule, it is played next to the main line so players can have a history of both what did and did not work.
 
-![[page_330.png]]
-
 ## Page 331
 
 Examples of simple rules in Eleusis include black and red cards have to alternate, or the value of the card cannot be more than three away from the last card. A more complex rule might be that cards must alternate red and black, but that face cards can only be played after cards that are a perfect square (1, 4, 9). If a player thinks they know the rule, they can declare that they are “the prophet.” Tey take over the roles of declaring whether any card played is right or wrong. So long as they are correct, they continue in this role. If the dealer says they are incorrect, they are no longer the prophet and are penalized. Scoring rules for Eleusis are fairly complex, as they want to reward the dealer for coming up with a complex rule but not so complex that no one figures it out. This is reminiscent of Targeted Clues (RES-17), where a player wants some, but not all, of the other players to guess something. Zendo is another classic example of an induction game. It is based on Eleusis but uses pyramidal blocks of various shapes and colors. The “Master” devises a secret rule. Players then construct a “Koan” from the stackable pyramid pieces on the table and the master marks with a white stone if it meets the rule, or a black stone if it doesn’t (Illustration 6.3). For purposes of games, the distinguishing characteristics of induction games are: • Open-ended rule • Players make guesses. Tey are only told if they fit or don’t fit the rule. Illustration 6.3  Two sample guesses, or “Koans,” in Zendo. The first meets the rule, and the second does not, as indicated by the stone color. The rule might be that there is a yellow piece, but it does not touch the table. Photo by W. Eric Martin.
@@ -3780,8 +3439,6 @@ Examples of simple rules in Eleusis include black and red cards have to alternat
 ## Page 332
 
 UNC-13 Induction﻿ This seems similar to deduction games like Clue. There, players make guesses and are told whether they are right or wrong. But the difference comes from the open-ended nature of the possible answer to the puzzle. In Clue, players know that the solution contains exactly one Suspect, Room, and Weapon. In Eleusis, there is no bounded list of possibilities. Another distinction between induction and deduction games is that in deduction games you are almost always given some information when making a failed guess—being shown a card disproving the accusation in Clue, for example. In Induction, you are merely told “right” or “wrong” and need to come up with your own “experiment” to try to figure out why you were right or wrong, so you can limit the possible rule space. The crux of induction games is the creation of the rule. First-time players are often stymied for ideas on rules, and players also tend to dramatically underestimate the complexity of their rules. There is a small sweet spot of a satisfying rule that players are gradually able to zero in on versus an obscure rule that only leads to a long, frustrating play experience. To help with this, some games come with “starter rules” or some other way to generate rules. However, this undercuts the strength of Induction, as once players know what the possible rules are, it reverts to a deduction game. The public domain game Mao is a metagame activity, where experienced players, who know the rules, play with novices, who do not. When a card is played, the novices are told whether it is a legal play or not. At the end of the game, the winner secretly adds a new rule for the next game. The secret rules usually go beyond the expected mechanisms of a card game. Tey may be tied to what players are wearing, what they might say, which hands they use, or anything else. The knowledge imbalance between the novices and the experienced players encourages the development of a ruleset based on injokes and private group dynamics. A commercial version of Mao, called Quao (pronounced “cow”), jumpstarts this organic rules-growth, by including a small deck of starter rules. One player selects some of these, at random, to start each game. Reviews of the game have noted that if these rule cards have all been seen and begin to be reused, the game loses much of its charm. A vast potential playspace is an important component of Induction games. In addition to how rules are created, the designer also needs to consider how guesses are made. Tey can be bounded, as in Eleusis, where a player must play a card from their hand as a guess, or unbounded, as in Zendo,
-
-![[page_332.png]]
 
 ## Page 333
 
@@ -3796,8 +3453,6 @@ Quao (Rivaldi and Rivaldi, 2007)
 Visitor in Blackwood Grove (Flanagan and Seidman, 2018)
 Zendo (Heath and Looney, 2001)
 
-![[page_333.png]]
-
 ## Page 334
 
 UNC-14 Questions and Answers﻿ UNC-14 Questions and Answers a,b,c? b a c a
@@ -3809,8 +3464,6 @@ Players ask and answer questions in a manner constrained by rules.
 # Discussion
 
 Questions and answers appear in many different game genres. Broadly, we can group these games into a few functional categories. Games can use questions to obtain information and resources useful to winning the game, questions can directly be worth points, and questions can be prompts to encourage player-generated content. Questions for information are broadly covered in Deduction (UNC-12) and Induction (UNC-13). This mechanism can also appear in games, which otherwise do not feature deduction, in the form of special power or ability that allows players to look at another player’s hand or to inquire about a particular piece of hidden information or even future action. These games almost always require closed-ended questions with very clear directions about how questions may be structured and how they must be answered. Ideally, no ambiguity should exist in whether a question can be asked, and what the answer must be. In practice, the more complex or abstract a deduction game becomes, the more players are likely to be confused or to make mistakes about how to answer a question properly. Because it is often impossible for
-
-![[page_334.png]]
 
 ## Page 335
 
@@ -3824,13 +3477,9 @@ Loaded Questions (Poses, 1997)
 Who in the Room (Uncredited, 2018)
 Wits & Wagers (Crapuchettes, 2005)
 
-![[page_335.png]]
-
 ## Page 336
 
 Economics ў ў In one sense, games are about gaining and using assets to achieve victory. Maximizing efficiency, utilization, and value are all important as players strive to win. Many things can be considered “assets” in a game. Tey can be obvious, like money in Monopoly and goods like bricks or grain in Catan. Or they can be capital assets, like properties or buildings that generate other resources, or intangible, like turn order, board position, network efficiency, or hand size. In this text, we will use the generic term “asset” to represent any of these. The term “resource” will refer to money and goods and not structures or intangibles. Economics is the study of the allocation of scarce resources. It is not surprising that many aspects of business and economics are adapted into board game mechanisms. In this chapter, we examine a variety of mechanisms that derive from manipulating resources and other sources of value. DOI:  10.1201/9781003179184-7
-
-![[page_336.png]]
 
 ## Page 337
 
@@ -3863,8 +3512,6 @@ Monopoly (Darrow and Magie, 1933)
 Roads and Boats (Doumen and Wiersinga, 1999)
 Sidereal Confluence (Deichmann, 2017)
 
-![[page_338.png]]
-
 ## Page 339
 
 ECO-02 Trading
@@ -3892,8 +3539,6 @@ Monopoly (Darrow and Magie, 1933)
 Pit (Cayce, Gavitt, and Parker, 1903)
 Sidereal Confluence (Deichmann, 2017)
 Trade on the Tigris (Engelstein and Sturm, 2018)
-
-![[page_340.png]]
 
 ## Page 341
 
@@ -3934,8 +3579,6 @@ Stockpile (Sobol and Orden, 2015)
 Supremacy (Simpson, 1984)
 Wealth of Nations (Carroll, 2008)
 
-![[page_343.png]]
-
 ## Page 344
 
 ECO-04 Delayed Purchase﻿ ECO-04 Delayed Purchase
@@ -3968,8 +3611,6 @@ Star Wars: Rebellion (Konieczka, 2016)
 Time War (Peek, 1979)
 World In Flames (Pinder and Rowland, 1985)
 
-![[page_346.png]]
-
 ## Page 347
 
 ECO-05 Income
@@ -4000,8 +3641,6 @@ Global Mogul (Crenshaw, 2013)
 Le Havre (Rosenberg, 2008)
 Monopoly (Darrow and Magie, 1933)
 Nippon (Sentieiro and Soledade, 2015)
-
-![[page_348.png]]
 
 ## Page 349
 
@@ -4058,8 +3697,6 @@ Railroad Tycoon: The Boardgame (Drover and Wallace, 2005)
 Railways of the World (Drover and Wallace, 2005)
 Wealth of Nations (Carroll, 2008)
 
-![[page_352.png]]
-
 ## Page 353
 
 ECO-08 Always Available Purchases
@@ -4083,8 +3720,6 @@ ECO-08 Always Available Purchases﻿
 Ascension: Deckbuilding Game (Fiorillo and Gary, 2010)
 Dominion (Vaccarino, 2008)
 Star Realms (Dougherty and Kastle, 2014)
-
-![[page_354.png]]
 
 ## Page 355
 
@@ -4111,8 +3746,6 @@ Piece O’ Cake (Allers, 2008)
 San Marco (Moon and Weissblum, 2001)
 Sundae Split (Bivins, 2017)
 
-![[page_356.png]]
-
 ## Page 357
 
 ECO-10 Discounts
@@ -4136,8 +3769,6 @@ ECO-10 Discounts﻿ converted into a new building—it merely allows for its acq
 7 Wonders (Bauza, 2010)
 Civilization (Tresham, 1980)
 Splendor (André, 2014)
-
-![[page_358.png]]
 
 ## Page 359
 
@@ -4170,8 +3801,6 @@ Monopoly (Darrow and Magie, 1933)
 Mystic Vale (Clair, 2016)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 
-![[page_360.png]]
-
 ## Page 361
 
 ECO-12 Random Production
@@ -4200,8 +3829,6 @@ Catan (Teuber, 1995)
 Crude: The Oil Game (St. Laurent, 1974)
 Machi Koro (Suganuma, 2012)
 Space Base (Clair, 2018)
-
-![[page_363.png]]
 
 ## Page 364
 
@@ -4237,8 +3864,6 @@ Get the Goods (Ado and Moon, 1996)
 Shark (Vanaise, 1987)
 Tobago (Allen, 2009)
 Wheedle (Knizia, 2002)
-
-![[page_366.png]]
 
 ## Page 367
 
@@ -4277,8 +3902,6 @@ Le Havre (Rosenberg, 2008)
 Lords of Waterdeep (Lee and Tompson, 2012)
 Rail Baron (Erickson and Erickson, 1977)
 Railway Rivals (Watts, 1984)
-
-![[page_369.png]]
 
 ## Page 370
 
@@ -4337,8 +3960,6 @@ Sheriff of Nottingham (Halaban and Zatz, 2014)
 Tonga Bonga (Dorra, 1998)
 Traders of Genoa (Dorn, 2001)
 
-![[page_373.png]]
-
 ## Page 374
 
 ECO-17 Increase Value of Unchosen Resources﻿ ECO-17 Increase Value of Unchosen Resources
@@ -4371,8 +3992,6 @@ Puerto Rico (Seyfarth, 2002)
 Small World (Keyaerts, 2009)
 Vinci (Keyaerts, 1999)
 
-![[page_376.png]]
-
 ## Page 377
 
 ECO-18 Negotiation
@@ -4401,8 +4020,6 @@ Intrigue (Dorra, 1994)
 Republic of Rome (Berthold, Greenwood, and Haines, 1990)
 The Resistance (Eskrisge, 2009)
 Werewolf (Davidoff and Plotkin, 1986)
-
-![[page_378.png]]
 
 ## Page 379
 
@@ -4433,8 +4050,6 @@ Struggle of Empires (Wallace, 2004)
 Trough the Ages: A Story of Civilization (Chvátil, 1986)
 Werewolf (Davidoff and Plotkin, 1986)
 
-![[page_380.png]]
-
 ## Page 381
 
 ECO-20 Resource Queue
@@ -4446,8 +4061,6 @@ Resources are in an ordered queue and can only be pulled from one end or, rarely
 # Discussion
 
 A pure expression of this mechanism can be found in Walk the Dogs. During the setup, players lay out a long line of dog figures of different breeds. Players play cards that allow them to pull a certain number of dogs from the head or tail of the line, with the objective of forming sets (SET-01 Set Valuation) (Illustration 7.9). Marracash uses multiple resource queues. Players are merchants inside the city and can purchase stalls of different colors. Customer pawns with these same colors are randomly placed in a line outside the city gates (one line per gate), and players may bring a few into the city each turn but must bring the pawns at the head of the line.
-
-![[page_381.png]]
 
 ## Page 382
 
@@ -4470,19 +4083,13 @@ Patchwork (Rosenberg, 2014)
 Retreat to Darkmoor (Loomis and Shalev, 2016)
 Walk the Dogs (Moon, Weissblum 2005)
 
-![[page_383.png]]
-
 ## Page 384
 
 Auctions ў ў A common concern in game design is how to allocate resources fairly among players. One of the most versatile solutions is an auction. Auctions pro-vide for player agency, drama, interaction, strategy, and calculation. Tey are engaging and skill-testing, while providing players the opportunity to acquire whatever they wish, as long as they are able to pay. The branch of mathematics called Game Teory studies auctions extensively, and game designers can draw on a rich trove of auction types with widely varying dynamics. Auctions can help keep a game in balance because players can dynamically adjust their pricing in response to fluctuations in the value of goods in a game. For a time, auction mechanisms were wildly popular, and Reiner Knizia, the master of the auction, dominated the tabletop industry and the awards circuit with a dizzying array of clever and innovative auction games. Other genres, like 18xx, also incorporated auctions, especially on setup. Yet, over time, the auction has waned in popularity, as Worker Placement (Chapter 9) and Drafting Mechanisms (CAR-06) presented alternative methods for allocating actions and resources in games. Why did this shift occur? To some extent, gamer tastes change, like fashion, but designers should be aware of some of the drawbacks of the auction mechanism that contributed to its decline. Auctions depend on players being able to make accurate valuations of the lots up for auction. As players gain experience with a game, these assessments are easier to make, but for many players, the first few plays can be very frustrating. Auctions are also fragile to players who make bidding mistakes, like over-spending early. In many auction games, one bad judgment can cripple a player for the rest of the game. A challenging counterpoint to players being able to accurately judge value is that they should not be able to judge it too accurately. As an example, consider DOI:  10.1201/9781003179184-8
 
-![[page_384.png]]
-
 ## Page 385
 
 how much you would bid for a $10 bill. Any bid other than $10 doesn’t make sense: bid more and you’ll overpay. Bid less, and you’ll be. There needs to be some obscuring of the precise value of the lot up for bid. Some ways to do that include hidden goals, having the values depend on what lots may be available in the future, or a mechanism like set collection (Chapter 12), which makes the same good have different values to different players. Auctions can also slow a game down quite a bit. While this isn’t a problem when auctions are the central mechanism of the game, it can present problems for pacing and playtime when they are a subsystem in a bigger game. Fortunately, there are many auction mechanics that are specifically designed to address this challenge, and we discuss them in this chapter. Multiple-lot auctions, simultaneous or single-bid auctions, and auctions with substantial constraints on bidding amounts all help make auctions work better in the context of tabletop games. As you read this section, you may find that many other mechanisms can be described as a kind of auction or are isomorphic to an auction. We’ll point to examples throughout this section that may be surprising or eye-opening. Keep in mind, however, that the math underlying an auction, or any mechanism, is only one piece of the puzzle. How players experience a mechanism, how it’s presented, and the way it supports the game’s theme and setting are as much a part of the mechanism as the underlying math. Nonetheless, auctions are like the skeletal system of games, even games with no explicitly named auction mechanisms. In many cases, it is their mathematical dynamics and structure that support the rest of the game.
-
-![[page_385.png]]
 
 ## Page 386
 
@@ -4506,8 +4113,6 @@ price. Monopoly does specify that the Banker auctions the property and must sell
 
 Monopoly (Darrow and Magie, 1933)
 
-![[page_387.png]]
-
 ## Page 388
 
 AUC-02 English Auction﻿ AUC-02 English Auction
@@ -4526,8 +4131,6 @@ The English Auction is probably what most people think of when they hear the wor
 
 of the auction, while also bringing the auction to a swift conclusion. The compensation of auctioneers in the real world suggests that these skills are non-trivial and that better auctioneers execute better auctions, which pro-duce higher prices for sellers. For designers, the need for an auctioneer can make English Auctions less appealing, even though the benefits they provide in terms of certainty, fairness, and speed are substantial. Fortunately, designers can turn to a variety of similar auctions that capture those benefits without requiring mediation— including auctions in which the auctioneer may bid. We’ll look at those in the next sections. An overlooked feature of English Auctions is that the price of the auction moves against the preferences of the bidders—that is, it goes up. While that’s what most of us think of when we think of auctions, there are auctions in which the price moves the other way, starting at some high number and then moving down. See Dutch Auction (AUC-08) as an example. English Auctions are dynamic and dramatic, but they share the core of the Open Auction in that they reveal a lot of information to the bidders about one another, and they have a weakly dominant strategy of simply staying in the bidding until your value is reached. There are some other strategies that bidders employ though, whose effects are primarily psychological. Players might make a large jump in bid increment to intimidate other bidders, or they might leave their paddle in the air (aka “lighthouse bidding”) to show they’re in for the long haul. Bidding quickly and crisply is another way to demonstrate an intention to stay in the bidding for a while. These strategies may have the desired effect of driving other players off, but they can also inadvertently raise prices beyond what was necessary to win the auction. Finally, a player may make a bid that is larger than her own value for the lot in order to inflate the final settlement price of the auction. This move can backfire, however, if no other bidder raises the bid further. An important aspect of English Auctions, and auctions with auctioneers more generally, is to whom the closing price is paid. In some auctions, rather than paying the bank, the player who chooses the item up for bid receives payment, unless they are the winner of the item, in which case payment is made to the bank. In practice, the result of this mechanism, which is featured in Modern Art, is that the auctioneer player, the one who put the item up for bid, very rarely purchases it, because effectively, they pay double: the cost of the item and the forgone gains from letting someone else win it and collecting the payment. Tus, effectively, the player who puts the item up for bid plays as the auctioneer, rather than an active bidder, for the duration of that auction.
 
-![[page_389.png]]
-
 ## Page 390
 
 AUC-02 English Auction﻿ The dynamic and engaging nature of English Auctions is exciting, but designers will typically have to turn to another mechanism for implementation at the table in games where the auction is not the centerpiece.
@@ -4536,8 +4139,6 @@ AUC-02 English Auction﻿ The dynamic and engaging nature of English Auctions is
 
 Chicago Express (Wu, 2007)
 Modern Art (Knizia, 1992)
-
-![[page_390.png]]
 
 ## Page 391
 
@@ -4557,8 +4158,6 @@ The benefits of this Turn Order Until Pass mechanism are in its simplicity and h
 
 AUC-03 Turn Order Until Pass Auction﻿ Turn Order Until Pass provides a structure to govern the uncertainties that normally exist in Open and English Auctions. A player may only bid on his or her turn and must exceed or, in some cases, at least match the previous high bid. This ordered and clear structure makes it an excellent choice for board games. Turn Order Until Pass does have some drawbacks. For one, it’s not as dynamic as Open Auctions, as the ordered process of bidding removes some of the energy from the auction process. The imposition of a turn order on bidding also creates a bit of inequity. If the current bid is $10, and it’s not my turn, I can’t bid $11. If $11 is the most I’m willing to pay, but the active player goes ahead and bids $11, there’s nothing I can do. If nobody else bids, that player will win the auction at $11 even though more than one bidder was willing to pay that amount. In an English Auction, a skilled auctioneer will recognize when more than one bidder is stuck on the same bid and will cajole one or the other to raise their bid. Failing that, the auctioneer will recognize the bid of whomever bid first—which may not be perfectly fair either but at least provides all bidders with the theoretical opportunity to bid any number they wish. In a Turn Order Until Pass Auction, by contrast, some players will simply not have the opportunity to bid certain values. Another issue introduced when there is no auctioneer is that an auction can drag if players don’t increment their bids reasonably. In games where players hold a lot of money, players incrementing their bids $1 at a time can be painful. However, incrementing by $1 at a time is theoretically the dominant strategy to avoid overpaying, so it’s tough to put the blame on the players for doing so. It’s the designer’s responsibility to incentivize behavior that leads to a better experience! Turn Order Until Pass remains one of the easiest types of auctions to implement, run, and participate in. The mechanism exists in many different games as a relatively quick way to allocate resources or benefits. However, games that place a central focus on the auction mechanism usually introduce some additional twists. In recent years, Drafting (CAR-06) has overtaken simple bidding as the preferred method for quick allocation of resources— not least because auctions require more precise valuation by players, which can be challenging, especially for new players. This issue is not unique to
 
-![[page_392.png]]
-
 ## Page 393
 
 this specific kind of auction and has been discussed at greater length in the introduction to this section. Re-entry after passing is a variant that allows players to pass but re-enter the bidding when their turn comes around again. Passing is risky, in the sense that if all but one player passes, the auction will close. However, re-entering after passing does create some interesting drama but at a high cost in terms of playtime. When players pass, an auction speeds along since it has fewer participants. When re-entry is allowed, the number of participants in the auction never decreases. Perhaps the main advantage of allowing re-entry is preventing accidental windfalls by allowing a previously passed player to raise the bid on a lot that should sell for more but whose value is languishing for whatever reason.
@@ -4568,8 +4167,6 @@ this specific kind of auction and has been discussed at greater length in the in
 Power Grid (Friese, 2004)
 Raccoon Tycoon (Drover, 2018)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
-
-![[page_393.png]]
 
 ## Page 394
 
@@ -4589,8 +4186,6 @@ Sealed-Bid Auctions, also called Blind-Bid Auctions, compress all the excitement
 
 Sealed-bid systems typically require some type of tiebreaker, since nothing stops players from bidding the same amount. Various tie-breaking methods exist. In the aforementioned A Game of Trones, one of the abilities that players bid on is tie-breaking—an ability one of the player factions starts the game with. Other common tiebreakers include turn order or reverse order of the current score (a kind of catch-up mechanism). Some games feature rebidding by the tied players, like Spartacus: A Game of Blood and Treachery and Container. Fist of Dragonstones breaks ties through a rebid with a special currency that is only used for that purpose. This approach is decisive, but it lengthens the bidding process that sealed bidding is meant to curtail. An ergonomic consideration for sealed bidding is the componentry used for currency. The easiest way to do sealed bidding is by placing currency in a closed fist. Designers should carefully consider the size and material for the currency to ensure that bids fit comfortably in most hands, that tokens are easy to stack and pick up, and that they are at least somewhat resistant to the palm-sweat these auctions engender. Other approaches to sealed bids include using a dial to set a value, as in Dune, setting a die to a value, as in Tiny Epic Kingdoms, or placing bids behind a screen, as in Modern Art. Sealed-Bid Auctions are often used for combat resolution. In both Dune and Tiny Epic Kingdoms, players bid military strength, which might be further modified by other effects, to determine the victor of a military encounter. Scythe offers a similar auction, but players bid a resource to power their mechs rather than bidding actual troops. Sealed bidding, more than any other type of bidding, may require losers to pay their bids (sometimes referred to as an “all-pay” auction). This has stronger thematic consonance when the bids represent a battle, rather than the purchase of goods. The lost bids make sense when they represent battle losses, but they make less sense when the bids are surrendered but no goods are acquired in return. All-pay auctions are used in game theory to model, among other things, elections and political contests, which perhaps makes them more fitting for use in the Game of Trones board game. There is a lot of design space available in all-pay auctions, though players often express strongly negative reactions to these auctions, so proceed with care. Note that variants like loser-pays-half, as in For Sale (which is a turn-order auction, not a blind bid), can help remove some of the stings, while incentivizing higher bids, ironically. Sealed bids are also used in unlimited bidding, which is an unusual mechanism that allows players to bid any amount they wish. For example, in QE, players can write in a bid of any amount, so long as it fits on their bidding placard. Players do not have a store of money of any kind, since they represent sovereign nations
 
-![[page_395.png]]
-
 ## Page 396
 
 AUC-04 Sealed-Bid Auction﻿ that can print any amount of money. Magic Money takes a similar approach, with players in the roles of wizards, who can conjure however much money they desire. In both games, the player who spends the most money, in total, over the course of the game, is eliminated, regardless of how many points they may have earned from winning the lots up for auction throughout the game. The best-known unlimited bidding games use modified sealed bids. In both QE and Magic Money, the opening bid is revealed to all players, but only the auctioneer sees the remaining bids. In Magic Money, that player reveals the winning amount to everyone, but in QE, the auctioneer only reveals the winning bidder, but not the value of their bid. The mix of hidden information and elimination of the player who spent the most money leads unlimited bidding games to feel less like an auction and more like a bluffing game. Auctions generally call for tightly evaluating values and costs, but unlimited auctions reward players who correctly assess when they have won enough lots that they can break off and not pursue an ever-rising spiral of bid prices. Unlimited bidding games appear to be mechanically fragile, and they operate as a social experiment as much as they do as a competitive game. While it is easy to be enamored of their central conceit of unlimited bidding, it may be that the more durable and useful innovation is in dispensing with the final revelation of all the bids. Auctions are excellent at price discovery, but uneven distribution of bidding information is an interesting way to limit that price discovery so that future auctions retain more tension and mystery.
@@ -4609,8 +4204,6 @@ QE (Birnbaum, 2019)
 Scythe (Stegmaier, 2016)
 Spartacus: A Game of Blood and Treachery (Dill, Kovaleski, and Sweigart, 2012)
 Tiny Epic Kingdoms (Almes, 2014)
-
-![[page_396.png]]
 
 ## Page 397
 
@@ -4634,8 +4227,6 @@ AUC-05 Sealed Bid with Cancellation﻿ This counter-intuitive mechanism hasn’t
 
 Hol’s Der Geier (Raj) (Randolph, 1988)
 Sky Runner (Glimne, Karlsson and Sevelin, 1999)
-
-![[page_398.png]]
 
 ## Page 399
 
@@ -4672,8 +4263,6 @@ Ra (Knizia, 1999)
 Stockpile (Sobol and Orden, 2015)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_401.png]]
-
 ## Page 402
 
 AUC-07 Once-Around Auction﻿ AUC-07 Once-Around Auction
@@ -4699,8 +4288,6 @@ Modern Art (Knizia, 1992)
 New Amsterdam (Allers, 2012)
 Tin Goose (Clakins, 2016)
 
-![[page_403.png]]
-
 ## Page 404
 
 AUC-08 Dutch Auction﻿ AUC-08 Dutch Auction
@@ -4725,8 +4312,6 @@ whether that time lag is on hearing the newly announced price or in submitting a
 
 AUC-08 Dutch Auction﻿ by turn order: you can only make a purchase on your turn. Because of different mechanisms for adjusting the market each turn, every player does not have an equal opportunity to pay any price they wish for a given good. In some cases, like Trough the Ages, calculating at what cost a card will become available to you and manipulating that price by purchasing cards that are cheaper and forcing cards to slide down multiple positions is a key strategy. Despite some of these issues, the market row has become a staple of game design and a favorite method for reasonably fair resource allocation. The logic of this mechanism can sometimes find its way into worker placement games. For example, in Agricola, some buildings will accumulate resources if nobody places a worker there. Eventually, the rewards available are so rich that someone claims them. Trough the lens of the Dutch Auction, we’d say that the price per share kept going down until a buyer was willing to purchase the whole lot. This isn’t quite a Dutch Auction, it’s really an auction with a fixed price (one worker, though it could be a monetary price in a different context) but in which the rewards increase. However, note that unlike traditional auctions, this auction shares a primary feature with Dutch Auctions, which is that the value moves in favor of the buyer. Dutch Auctions use price to effectuate this, rather than the size of return, but they are conceptually quite similar. Dutch Auctions as implemented through market rows are quite a robust and durable solution for game designers. Tey typically don’t take up too much board space, they’re ergonomic, decisive, quick, and make for interesting decisions. In some games, like Morels, or Majesty: For the Realm, they can be a bit tedious when it comes to constantly sliding down cards. Vikings uses an ingenious wheel mechanism to address this situation elegantly by placing the prices on the wheel and rotating it to adjust the prices of the tiles laid around its perimeter. Designers will frequently turn to this river-of-lots mechanism when using some non-monetary currency for resource acquisition. The aforementioned Trough the Ages uses an Action Point currency (ACT-01) for card acquisition. Tough Small World themes the cost as monetary, money is worth an equal number of victory points, so the actual cost to acquire a lot is victory points. This mechanism is also quite amenable to variations involving allowing players to reserve a card in the market for purchase later at a lower price or claiming a card so that its eventual acquisition cost is paid directly to the player.
 
-![[page_406.png]]
-
 ## Page 407
 
 # Sample Games
@@ -4740,8 +4325,6 @@ Small World (Keyaerts, 2009)
 Suburbia (Alspach, 2012)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Vikings (Kiesling, 2007)
-
-![[page_407.png]]
 
 ## Page 408
 
@@ -4761,8 +4344,6 @@ In game theory, Second-Bid auctions, also called Second-Price auctions or Vickre
 
 A second-highest auction is the solution to the question of how to make auctions fast and fair for buyers and sellers. In essence, your bid in a SecondPrice auction is not an offer to pay that amount but to pay anything up to that amount. Your bid of $1,000 is really a bid of $999, such that anyone who wants to buy the item must pay $1,000 or more. The dominant strategy in a Second-Price auction is to bid your true value for the lot. If all other players value the lot at a lower price, you’ll pay their valuation, not your higher price. If other players value the lot higher than you, you won’t win, but they’ll never pay less than your true value. Vickrey Auctions are extremely rare in board games. The only example we were able to turn up was Reiner Knizia’s Das letzte Paradies (The Last Paradise), a largely forgotten title. In part, this is because Vickrey Auctions aren’t that different from other auction types when it comes to board games. In any non-blind auction method, a Vickrey settlement method will yield a final price that is roughly the same as the non-Vickrey, or perhaps one-bid increment smaller. That’s a lot of rules overhead for such a small change in price. In blind bidding systems, the Vickrey does impact actual prices more substantially, but in many cases, the game design capitalizes on that inefficiency in the auction. Put another way, the returns to bidding skill are higher in Non-Vickrey Auctions, whereas Vickrey Auctions provide a clear dominant strategy to the bidders. In a sense, the efficiency of Vickrey Auctions may make them less interesting for gameplay. Perhaps another important reason Vickrey Auctions aren’t used is that their game-theoretical impact isn’t patently obvious to players. If you explain the way the auction works, most players don’t intuitively understand that their best bet is to bid their true value. A game that uses Vickrey to try and make auctions more fair and less chaotic may find that players are simply confused by it. Where Vickrey Auctions really shine is in a situation that doesn’t come up in board games very often, which is in allocating a large lot of identical goods. Want to sell 100 tons of cinnamon? A Vickrey Auction is a great way to find the settlement price at which all 100 tons will sell. Once that price is found, even bidders who offered more for some portion of the lot are charged the market-clearing price, not their higher bid. In essence, the buyer is trading away the highest possible returns for speed and the certainty of selling out their whole inventory. An echo of this idea can be found in Harbour, where a player must sell their entire lot of goods when they choose the sell action, but this sale is to the bank. One might imagine that this transaction is the end result of a Vickrey Auction that happened off-screen, so to speak. Vickrey Auctions, though important for the study and for understanding
 
-![[page_409.png]]
-
 ## Page 410
 
 AUC-09 Second-Bid Auction﻿ auction strategies, have relatively few practical applications in board games, at least so far. As board games have moved into digital arenas, Vickrey Auctions may find new applications, especially in asynchronous game modes. When games are player asynchronously, multiple-round bidding structures can slow the game down enormously. In the case of Trough the Ages: A New Story of Civilization, players can bid military strength to claim colonies. Colony auctions occur during the Events phase of each player’s turn, should a colony be drawn from the Events deck. The Events phase is the first part of a player’s turn, and until the auction is fully resolved, the player is frozen and cannot proceed to the main phase of their turn. Instead, a Turn Order Until Pass Auction (AUC-03) to determine the high bidder. The colony is then awarded, the winner spends the necessary military strength, and the active player can then complete their turn. When adapting Trough the Ages for digital play, the designer offered a modification to this system to prevent games from stalling for hours or even days at each auction. Players simply enter one bid, which represents the maximum that they are willing to bid. Once all bids are in, the highest bidder wins and pays one more than the amount bid by the second-highest bidder. In practice, the difference between this auction and the turn-order auction is mainly that, in case of ties, the winner is the player closest to the active player in turn order, and the winner pays the amount of the tied bid, rather than one more. In a turn-order bidding system, ties are not possible. As we’ve noted above, these types of auctions are uncommon in analog games. One reason may be that it is hard to conceal the highest price the top bidder was willing to bid. In a Vickrey Auction, the winner pays the amount bid by the second-highest bidder. The amount that the winner bid is not typically revealed. This information can be quite consequential, especially in a game like Trough the Ages, where players may have hidden resources that they can optionally apply. Revealing a bid that is high enough to require using hidden resources effectively reveals that a player has those resources. In a digital format, the game’s internal logic can determine and declare the winner without revealing the total bid amount. It may not be possible to achieve that same outcome in an unmoderated analog format.
@@ -4772,8 +4353,6 @@ AUC-09 Second-Bid Auction﻿ auction strategies, have relatively few practical a
 Das letzte Paradies (Knizia, 1993)
 Harbour (Almes, 2015)
 Trough the Ages: A New Story of Civilization (Digital) (Chvátil, 2006)
-
-![[page_410.png]]
 
 ## Page 411
 
@@ -4798,8 +4377,6 @@ AUC-10 Selection Order Bid﻿ Another way to think of the pay-half-when-pass var
 Age of Steam (Wallace, 2002)
 Eggs & Empire (Pinchback and Riddle, 2014)
 For Sale (Dorra, 1997)
-
-![[page_412.png]]
 
 ## Page 413
 
@@ -4832,8 +4409,6 @@ Fresh Fish (Friese, 2014)
 Revolution! (duBarry, 2009)
 Shogun/Samurai Swords/Ikusa (Gray, 1986)
 
-![[page_415.png]]
-
 ## Page 416
 
 AUC-12 Closed-Economy Auction﻿ AUC-12 Closed-Economy Auction
@@ -4859,8 +4434,6 @@ Modern Art (Knizia, 1992)
 No Tanks! (Gimmler, 2004)
 Ra (Knizia, 1999)
 
-![[page_417.png]]
-
 ## Page 418
 
 AUC-13 Reverse Auction﻿ AUC-13 Reverse Auction
@@ -4879,8 +4452,6 @@ No Tanks! is a classic example of Reverse Auctions. The structure of the auction
 
 card will no longer count against them, and instead they’ll get only 9 bad points. This twist, which leads to players having sharply different values for a given lot, creates a fascinating auction dynamic. In the world of classic card games, Hearts stands out as the ReverseAuction variant of the familiar trick-taking genre. In Hearts, players play with straightforward trick-taking rules but seek to avoid winning any hearts in the tricks they collect. Hearts are worth bad points … unless a player collects all of them (and the Queen of Spades) to “shoot the moon.” In that case, all the other players collect the bad points for that hand. While trick taking is its own mechanism, and indeed a genre of games unto itself, it has a close relationship with auctions, which is a topic we’ll explore in greater depth in Trick-Taking Games (CAR-01) in Chapter 13. Suffice it to say that trick taking is almost like a Once-Around Bidding Auction with multiple currencies. In most games, the tricks are inherently valuable, but in Hearts, they are only meaningful based on whether they contain hearts or the queen of spades. In High Society, players bid for valuable possessions and title cards via traditional auctions but have Reverse Auctions for Misfortune cards. The claimant of the Misfortune card recovers any money cards they previously bid to avoid taking the lot, but all other players must discard the money cards they bid. In this implementation, the lot up for bid defines the auction procedure. By contrast, Eggs & Empire, a simultaneous-bid multi-lot auction game, provides auctions that have both positive and negative lots mixed into the same auction. The player bidding the lowest will be forced to accept the negatively valued lot. One can think of this auction as a Reverse Auction in which bidders who avoid the negative lot receive an extra reward, or as a traditional all-pay auction in which the lowest bidder receives a penalty. Another similar hybrid auction can be seen in the Game of Trones board game. Players make simultaneous sealed bids of Power tokens to defeat the Wildlings. If the sum of the Power bid by the players is equal to or greater than the Wildlings’ strength, the Wildlings are defeated, and the highest bidder receives the benefit of reclaiming a discarded leader back into their hand. If, however, the sum of Power bid is less than the strength of the Wildlings, all players must remove two points worth of military units from the board. The lowest bidder must remove four points worth of units. As these examples demonstrate, a Reverse Auction is usually implemented within some more complex auction environment. In part, this may be because Reverse Auctions are inherently negative in experience. The “winner” receives a negative effect, and the “losers” all pay money. Everyone’s a loser! Because of this negative experience, designers use Reverse Auctions as a seasoning, a way
 
-![[page_419.png]]
-
 ## Page 420
 
 AUC-13 Reverse Auction﻿ to flavor a game, rather than as its central mechanism. No Tanks! remains the seminal example of a Reverse Auction as the central mechanism of play.
@@ -4892,8 +4463,6 @@ A Game of Trones (Petersen and Wilson, 2003)
 Hearts (Unknown, 1850)
 High Society (Knizia, 1995)
 No Tanks! (Gimmler, 2004)
-
-![[page_420.png]]
 
 ## Page 421
 
@@ -4920,8 +4489,6 @@ Going, Going, GONE! (Nicholson, 2013)
 M.U.L.E. (Berry, 1983)
 Sumer (Favorov, Gunnarrson, Raab, and Suthers, 2017)
 
-![[page_422.png]]
-
 ## Page 423
 
 AUC-15 Fixed-Placement Auction
@@ -4939,8 +4506,6 @@ Multiple-Lot Auctions are fairly common in board games. These auctions introduce
 ## Page 424
 
 AUC-15 Fixed-Placement Auction﻿ How can the game prevent multiple-lot bidding from devolving into a series of one-lot auctions, in which players ignore all but one lot up for bid at a time? Fixed Placement can help solve all of these problems. Visually, FixedPlacement Auctions provide a track on which players can mark the value of their bid using a player pawn. The right to bid can be governed by turn order. In some games, like Amun-Re, turn order is interrupted whenever a player is outbid. That player becomes the active player, who takes the bid marker representing the bid that was just surpassed and makes another valid bid with it, on another lot. The entire auction ends when each player is the top bidder for some lot. In Cyclades, there are more lots than there are players, but each player has only a single bidding token, so each player will win exactly one auction and some lots will go unpurchased each turn. Critically, in both of these games, a player may not immediately rebid on the lot for which they were just outbid. This rule encourages players to bid close to their actual value for a lot, since if they bid lower, they may not have an opportunity to return to rebid on that lot. In theory, this should speed these auctions, though, in practice, new players may evaluate this dynamic incorrectly, leading to frustration and overlong analysis. Both of these games also feature triangular increases in valid bid increments, which prevents the tit-for-That, raise-by-one bidding that can grind an auction to a near-halt (Illustration 8.4). In Vegas Showdown, bids are submitted strictly in turn order. Bidding too low has multiple consequences: not only will a player be outbid but they will have to wait until the next turn to bid. In the meantime, other players will get to place bids, potentially raising the costs of lots the passed player was interested in purchasing. Vegas Showdown does allow immediately rebidding on the same lot, though the value of the next valid bid increases in a delayed triangular pattern (each interval is repeated three times before increasing). Perhaps the greatest strength of Fixed Placement is that it offers an opportunity to integrate bidding with other game actions. Since there is a visible record of current bids, a design can invite players to take unrelated actions, instead of restricting bidding to its own phase. While Vegas Showdown takes advantage of this feature, there remains a lot of design space here.
-
-![[page_424.png]]
 
 ## Page 425
 
@@ -4983,8 +4548,6 @@ Die Speicherstadt (Feld, 2010)
 Jórvík (Feld, 2016)
 Spyrium (Attia, 2013)
 
-![[page_428.png]]
-
 ## Page 429
 
 AUC-17 Bids as Wagers 5! 00:05
@@ -4997,13 +4560,9 @@ Players bid that they can achieve some outcome in the ensuing gameplay phase. Sc
 
 This style of auction is common among classic trick-taking and ladder-climbing games. Many of these are team games, with each team trying to capture a majority of the tricks. In a standard 52-card deck, there are 13 tricks, so bidding is declared as the number of tricks over 6. A bid of one, for example, is a bid of seven total tricks. The auction itself is almost invariably a bid-untilpass auction (AUC-03). The team that wins the auction must now try to win the number of tricks specified by the winning bid, which is sometimes called the contract. Usually, teams can score more points by making a contract than by preventing the other team from making a contract.
 
-![[page_429.png]]
-
 ## Page 430
 
 AUC-17 Bids as Wagers﻿ In free-for-all games, players may make only a single bid. Often, as in Wizard, the last player is not permitted to make a bid of the number of tricks that would make the sum of all bids equal to the number of tricks in the game. This is to ensure that at least one player is unable to make their bid at the end of the round. All players have a contract in this setting, in contrast to the team games discussed above. Games may vary in how they treat over-tricking or collecting more tricks than declared. In some games, over-tricking is rewarded with bonus points. In others, it is penalized, either immediately or after some threshold number of over-tricks are taken. One devilish game, Skull King, requires players to bid simultaneously on how many tricks they’ll take and only awards points for winning exactly that number of tricks. One reason to use bidding like this is to give players agency to respond to the random cards dealt with their hands. Some deals will strongly favor one player or one team. Bidding tricks offer a means for handicapping these uneven deals. Trump suits offer another leveling opportunity. Players bidding for tricks also declare the trump suit if their bid wins and winning the bidding round usually grants the winner the lead in the first trick. Auctions are information-rich environments, and trick auctions are no different. Players each begin with a hand of cards representing one-quarter of the cards in play. With each bid, players reveal more about their hands. Games with trump bidding as well as trick bidding have especially rich auctions. In Western countries, the game of bridge is the grand doyenne of tricktaking bidding games. Because these are team games with communication restrictions, bidding is especially important. Players abide by conventions, or standard rules, about what a bid means about their hand in terms of the highest cards they hold and the overall distribution of cards among suits. Unusually for modern games, conventions in bridge must be agreed upon explicitly by partners prior to play and must be disclosed in full, with all their implications, to the opposing team, too! Modern games differ from traditional trick-taking games in that they typically simplify the auction and reduce the overall number of tricks in the game. Predictive bidding is a complex, high-skill mechanism that is very demanding of players in terms of memory, deduction and induction, and experience with the dynamics of cardplay. This depth and complexity are suitable for a lifestyle game like bridge, which players can play for decades. Modern games seek to distill the essence of the mechanism, while lowering its skill threshold for greater accessibility.
-
-![[page_430.png]]
 
 ## Page 431
 
@@ -5017,8 +4576,6 @@ Skull King (Beck, 2013)
 Sluff Off (Dorra, 2003)
 Wizard (Fisher, 1984)
 
-![[page_431.png]]
-
 ## Page 432
 
 AUC-18 Auction Compensation﻿ AUC-18 Auction Compensation
@@ -5031,13 +4588,9 @@ Losing bidders in an auction receive a lesser award in place of the lot they bid
 
 This is a meta-mechanism that can be overlaid on other mechanisms that determine the structure of bidding. It is most commonly found in all-pay auctions, in which all bidders pay their bids but only the bidder receives a prize. Designers turn to all-pay, single-bid, and multi-lot auctions because they are fast, but these auctions can lead to negative experiences or even gamethreatening imbalances. In serial auctions, the market rebalances with each auction’s resolution, which makes it easier for players to adjust their plans and predict what they will and will not be able to win. Multiple-lot auctions and the like are faster to resolve but are more likely to yield odd outcomes, like players winning no auctions, or winning mismatched lots of goods. Compensation is a tool that can help account for these potentially imbalanced outcomes. In The Artemis Project, players bid on fixed pools of resources using dice. The number on the die corresponds to the number of resources they will receive, but dice are resolved in ascending order and not in order of placement. Tus, the total resource pool can be exhausted after paying out the smaller bids leaving nothing for the larger bids. Any player who receives nothing for
 
-![[page_432.png]]
-
 ## Page 433
 
 their bid gets a consolation prize. The Artemis Project offers a “relief track” that shows the consolation prize. Each time the player is diverted to the relief track, they move up one space on the track. Later spaces on the track feature more valuable rewards, so players who are repeatedly left out of the auction payouts get better relief track rewards. Games with more exotic auctions are amenable to consideration through this lens. For example, Spyrium features players placing workers next to cards in a grid, such that each worker is adjacent to two cards. Following the placement phase, players may purchase a card adjacent to their worker for the base cost listed on the card, plus one pound more for every worker adjacent to the card. Alternatively, they may remove their worker without claiming a card and collect one pound for each worker adjacent to the card. The front half of this auction is akin to a Dutch or declining price auction, with the overall price of the card dropping until a player is willing to pay it. However, the twist of gaining money for removing a worker and reducing the price of the card can be considered compensation for losing the auction. In Furnace, players bid on cards to add to their tableaus. Each card has a permanent ability that can be triggered from its owner’s tableau and an action or resource that is provided to losing bidders just once, at the conclusion of the auction. The auction mechanism is constrained bids, using a set of bid markers valued 1–4. The highest bidder receives the card, while the lower bidders receive the compensation action or resource. The amount of compensation received is equal to the number on their bid marker. At first glance, this may appear straightforward, but in a turn-based auction, the puzzle begins to emerge: when a player bids a “2,” for example, are they bidding on the card or on the compensation? And once a player has bid “4” on a card, the lot is not closed and all other players are welcome to bid any smaller number afterward to collect the compensation. Auction compensation can also be implemented indirectly. In Power Grid, each player must purchase exactly one power plant per round. Once a player purchases a plant, they cannot bid on subsequent auctions in the same round. When all players but one have purchased plants, the last player may purchase any remaining power plant of their choice for the minimum cost of that plant. Tey do not have to pay any auction premium, and this can be thought of as a kind of compensation for having lost the previous auctions. Turn order auction can be seen in this light, with the second-place bidder choosing when to act in the turn order second, and so forth. There is not a lot of conceptual daylight between auction compensation, on one hand, and auctions that order players based on their bids and provide a lesser reward to
-
-![[page_433.png]]
 
 ## Page 434
 
@@ -5051,19 +4604,13 @@ A Game of Trones: The Board Game (Petersen and Wilson, 2003)
 Power Grid (Friese, 2004)
 Spyrium (Attia, 2013)
 
-![[page_434.png]]
-
 ## Page 435
 
 Worker Placement ў ў Worker Placement, a type of Action Drafting (ACT-02), is often credited to designer Richard Breese and his game, Keydom, in 1998. Nonetheless, it was Caylus, by William Attia, that popularized the mechanism and inspired its name. Mechanically, Worker Placement is isomorphic to action drafting. Players select actions in turn order by placing one of their pawns, or workers, into the action space, or building. This is the core mechanical concept and thematic conceit, and the mechanism has proven so durable because of that tight theme-mechanism correspondence. It’s easy to understand why placing the worker in the sawmill will generate wood. Worker Placement can be described as action drafting, or even as a highly specialized type of auction, but while resource allocation mechanisms may share mathematical similarities and incentivize similar player behavior, the experience of these mechanisms can vary a great deal based on how they’re presented. Teir intelligibility to the player will also vary a great deal based on the setting, theme, and logical coherence of the mechanism. For Sale’s auction is readily understood by players, as it is squarely in context. An auction for property is a familiar concept, even if most players haven’t ever bought a house at an auction. The thematic scaffolding, provided by Dungeon Petz, on the other hand, falls short in terms of making its mechanism intelligible. Why is it that the largest group of workers secretly assigned to an action get to take the action first? There’s no strong connection to a real-world dynamic that helps players remember and understand the rule. The Worker Placement metaphor of placing a worker in a production building to generate a good helps players understand the structure and incentives of the underlying game system, which is one reason why it is such a popular core mechanism. DOI:  10.1201/9781003179184-9
 
-![[page_435.png]]
-
 ## Page 436
 
 In this chapter, we’ll talk about other implications and expectations of the mechanism, including blocking, gaining workers, adding buildings, and more, as we delve deeper into this touchstone of modern design. The term “Worker Placement” has lost some of its cohesion, and today, it is often used as a synonym for a Euro-style game, irrespective of the presence of workers or action drafting. Tus, it would not be out-of-place for Terraforming Mars or Roll for the Galaxy to be described as “Worker Placement.” We will restrict our analysis to games which use action drafting, recognize some form of blocking, and conceive thematically of some kind of worker. This narrower definition also excludes quite a few games which employ the worker metaphor but not its underlying mechanism. For example, we exclude cooperative games like Charterstone and Robinson Crusoe: Adventures on the Cursed Island, because these games lack a true drafting or blocking element. Games with workers placed onto private tableaus like Orleans and Trough the Ages: A Story of Civilization or games in which workers represent a currency or bid marker rather than a draft marker, as in Jórvík, Spyrium, and Keyflower, are also outside the scope of our definition. However, our definition is intended only to limit the scope of our analysis and not to stake a claim on how the term should be used by anybody else. Whatever words we use, we believe these elements of drafting, blocking, and thematic coherence are important distinguishers that deserve a term by which to refer to them.
-
-![[page_436.png]]
 
 ## Page 437
 
@@ -5104,8 +4651,6 @@ Terraforming Mars (Fryxelius, 2016)
 Trough the Ages: A Story of Civilization (Chvátil, 1986)
 Tribune: Primus Inter Pares (Schmiel, 2007)
 Tzolk’in: The Mayan Calendar (Luciani and Tascini, 2012)
-
-![[page_438.png]]
 
 ## Page 439
 
@@ -5175,8 +4720,6 @@ Snowdonia (Boydell, 2012)
 Stone Age (Brunnhofer, 2008)
 Village (Brand and Brand, 2011)
 
-![[page_442.png]]
-
 ## Page 443
 
 WPL-04 Workers-As-Dice﻿ WPL-04 Workers-As-Dice
@@ -5223,8 +4766,6 @@ Buildings define available actions in a worker placement game, and how designers
 
 brewery actions in Brew Crafters, which are depicted on each player’s board. The section on Ownership (ECO-14) has more details on this concept. Underlying the difference between these actions is the concept of blocking. Worker placement is a kind of action drafting, and drafting denotes a dwindling set of possible choices. Worker placement depicts claimed actions as a building staffed by a worker, so a building that cannot take an additional worker is considered blocked. The typical worker placement game allows each building to be used by one player each round and is blocked when one worker is in it. Modest exceptions allow for two or three players to use a building—an easy way to scale the actions available in a game as the player count increases. Some games eschew “hard” blocking in favor of “soft” blocking. In Coal Baron, players don’t block buildings by occupying them, but they simply increase the costs of other players accessing them. Carson City, a Westernthemed game, has workers in the same space duel to see who claims its reward. Bumping, another kind of soft blocking, allows an occupied building to be reused, but the worker currently occupying the building is removed, and the owner gains some kind of bonus. In Euphoria, a game which otherwise requires players to spend a turn recalling workers, simply the act of being bumped is beneficial to the player being bumped—an especially elegant combination of mechanisms. Blocking is a player-driven placement restriction, but the game itself may impose placement restrictions as well. Some games require multiple workers to be played in order to activate a space, as in Russian Railroads or Sometimes, players must exceed a particular pip value with one or more dice. Other times, a building calls for a sequential run of dice or a pair or larger linear relationship between buildings, such that once you skip over a closer building to activate one further down the river or road, you can never go back. A more prosaic placement restriction is a cost, like in the case of a resource-conversion or building action, which requires inputting resources to build some finished product or obtain some advanced resource. Kingdom of Solomon offers players bonus action buildings that are substantially more powerful than the standard spaces, but which require assigning all remaining workers. This can be viewed as a declining price auction (AUC-08) for these bonus actions, with the price expressed in terms of workers, that is folded into the larger worker placement structure.
 
-![[page_446.png]]
-
 ## Page 447
 
 WPL-05 Adding and Blocking Buildings﻿
@@ -5244,8 +4785,6 @@ Lords of Waterdeep (Lee and Tompson, 2012)
 The Manhattan Project (Tibbets, 2012)
 Russian Railroads (Ohley and Orgler, 2013)
 Stone Age (Brunnhofer, 2008)
-
-![[page_447.png]]
 
 ## Page 448
 
@@ -5271,8 +4810,6 @@ Fabled Fruit (Friese, 2016)
 The Gallerist (Lacerda, 2015)
 Istanbul (Dorn, 2014)
 Kanban (Lacerda, 2014)
-
-![[page_449.png]]
 
 ## Page 450
 
@@ -5300,8 +4837,6 @@ Fabled Fruit (Friese, 2016)
 Wisdom of Solomon (duBarry, 2018)
 Yedo (Ginste and Plancke, 2012)
 
-![[page_451.png]]
-
 ## Page 452
 
 WPL-08 Turn Order and Resolution Order
@@ -5320,8 +4855,6 @@ Allocation of resources is a foundational concern of nearly every game, and allo
 
 WPL-08 Turn Order and Resolution Order﻿ As discussed in Acquiring and Losing Workers (WPL-03), Last Will has players draft a combination of Turn Order, workers available, and assistant actions in one. Earlier positions in Turn Order have fewer workers and abilities, while later positions have more. An especially unusual mechanism for Turn Order is the master builder token-pull system in Pillars of the Earth. Each player’s master builders are placed in a bag and pulled at random, one at a time. The player whose builder is pulled may choose to pay the current price in gold to take the action or may pass and accept a much later position in Turn Order. The price of the action is then decreased by one gold. If this sounds familiar, it’s because it’s another variation on the Vickrey auction (AUC-08, Dutch Auction). See also Random Turn Order (TRN-11). The randomness of this mechanism drew widespread critique, but it did have a spiritual successor. In Lords of Waterdeep, up to three players can visit Waterdeep Harbor to play an Intrigue card. In addition, once all players have exhausted their available workers, the workers assigned to Waterdeep Harbor can be reassigned to any available actions space. The similarity to the mechanism in Pillars of the Earth is that placing a worker in Waterdeep Harbor offers the reward of playing an Intrigue card, at the cost of having to wait for the remaining workers to be placed before getting another choice at an action with that worker. This implied cost goes down with every succeeding turn, just as the explicit cost of the master builder goes down with each player’s turn. The random aspect of Pillars of the Earth was not reproduced, but the core notion of variable price for placement priority was retained. the following phase set by the previous phase. The player who takes the fewest actions in the first phase goes first in the next phase. Belfort allows players to spend a worker to exchange Turn Order position with another player during the placement phase. However, the game features a strong polarity in the benefits of Turn Order. In the worker placement phase, going early is best, but in the building phase, which features an area majority contest, going last is most advantageous. This phase difference brings up another point of design distinction, which is when worker actions get placed versus when they get resolved. The simplest placement rule is that each player places one worker on their turn (Agricola), which encourages good pace in play. Increasing the complexity, players may be allowed to claim a building, even if it requires more
 
-![[page_453.png]]
-
 ## Page 454
 
 worker or assign all their remaining workers to a group of public action (Belfort). Sometimes, each player places all their workers on their turn (Alien Frontiers). Placement is not synonymous with a resolution, however. Caylus resolved placements and distributed rewards only at the end of the placement phase, when all workers are out. This delay in resolution creates space for the provost mechanism, which may cause buildings too far down the road to fail to activate, even though they are staffed by workers. It also allows players to set up combos, where resources gained earlier along the road can be used by workers further down the road, regardless of the order that those workers were placed in. Similarly, the Tzolk’in escalating rewards case requires resolution to occur when workers are recalled, rather than placed. However, in Tzolk’in, the decision is to either place a worker or return all workers from one building, rather than recalling the whole class of workers from across the board. Belfort workers don’t collect their goods until all players have completed placement, because the player with the most workers gathering in each building will gain a bonus resource. When workers return home is another element of the worker placement mechanism that designers have experimented with. In The Manhattan Project, players resolve their actions on worker placement but must spend a turn retrieving workers. This tends to create a strong blocking dynamic, since players receive benefits up front, and their workers continue to block other players until they are retrieved. Timing your retrievals relative to other players is critical for effective play. In Istanbul, workers can be retrieved for free by moving back through the spaces they were left on or by spending a valuable action recalling all workers to the fountain in the center of the bazaar. Trough careful planning, players can plot efficient courses, recover workers for free, and gain an action advantage over their opponents.
@@ -5334,25 +4867,17 @@ Belfort (Cormier and Lim, 2011)
 Caylus (Attia, 2005)
 Istanbul (Dorn, 2014)
 
-![[page_454.png]]
-
 ## Page 455
 
 WPL-08 Turn Order and Resolution Order﻿ Last Will (Suchy, 2011) Lords of Waterdeep (Lee and Tompson, 2012) The Manhattan Project (Tibbetts, 2012) Pillars of the Earth (Rieneck and Stadler, 2006) Stone Age (Brunnhofer, 2008) Tzolk’in: The Mayan Calendar (Luciani and Tascini, 2012)
-
-![[page_455.png]]
 
 ## Page 456
 
 Movement ў ў Perhaps the most common dynamic in games is movement. In large part, this is because movement is inherent in what games model, whether it’s an armed conflict, a journey, or a race. Movement is an incredibly effective and powerful tool in the designer’s arsenal because of how dense movement can be in terms of information. Moving a single piece changes its relationship to every other piece on the board. And yet, signaling that change, communicating that it has occurred, is as simple as picking up a piece and placing it down again. The most ancient board games we know of, like the Egyptian games Mehen and Senet, have pieces moving around a board. Chess, Checkers, Shogi, Parcheesi, Backgammon, Monopoly, and Candyland all feature movement as a key mechanism. Some of these games feature movement in a single direction, along a fixed path, while others offer greater choice, or even free play within a two-dimensional space. In some games, the pieces on the board are all identical, while in others the power to move is encoded in the pieces themselves. Some games have specific spaces that are more valuable to occupy, while in others, the positional value of any space can change as the board develops Movement is a way of creating dynamic and evolving situations that can force players to change their plans and react to their opponents. Done well, movement rules are easily understood, yet lead to emergent gameplay. But movement rules are hard to get right. Dealing with questions like blocking, line of sight, terrain types, movement along a diagonal, and more can turn what seems like an elegant and simple concept into a tangle of conflicting and confusing rules. Among the innovations of the European design school was an increasing abstraction of movement rules or even total abandonment of movement. DOI:  10.1201/9781003179184-10
 
-![[page_456.png]]
-
 ## Page 457
 
 Despite the challenges, the movement remains a durable feature of many board games. Movement is fun, and it lends itself well to many different kinds of games in a huge variety of implementations and specific mechanisms, while being conceptually familiar and intuitive, no matter what the context.
-
-![[page_457.png]]
 
 ## Page 458
 
@@ -5371,8 +4896,6 @@ There are several ways to subdivide boards, all of which are covered in this sec
 ## Page 459
 
 sometimes even down to one, to create bottlenecks that create challenges for players. This is used to great effect in Ave Caesar and Downforce, where vehicles move a set number of spaces based on cards. Forcing players to waste a good card because they cannot get through a bottleneck is a key strategy. Boards can also be laid out in two dimensions, either with a regular pattern or with irregular shapes. The most common regular patterns are squares (as in Chess) and hexagons, used in many war games, such as PanzerBlitz. Triangles may also be used but are uncommon as they limit options for adjacency and tend to look busy. If squares are used, the designer needs to decide if pieces may move diagonally. From a distance standpoint, a diagonal move is approximately 50% further than an orthogonal move, which needs to be compensated for in games striving for realism. Hexagonal Tessellations do not have this issue, and all natural moves are the same distance. This is why they are commonly used for war games and others require realistic movement. Note that a square grid with each row shifted 50%, making a brick pattern, is isomorphic to a hex grid (and easier to prototype, particularly when creating tiles—even rectangular cards can be used for this purpose). Some games need to model three-dimensional space, typically those that take place in space, in the air, or under the sea. A common approach is a dashboard or log sheet for each vehicle that tracks the altitude. This system is used in Richtofen’s War and Air Force. Some, like Attack Vector: Tactical, have tokens placed next to or beneath pieces to indicate height above or below the playing surface. Others, like Chopper Strike and Sub Search, physically create multiple levels of the play area by vertically stacking boards, separated by supports. These are physically striking and easy for players to interpret but need to limit the number of levels due to cost, the physical size of the board, and ease of reaching in between levels to reach pieces. Irregular patterns are called Area Maps. Diplomacy is an example. There are several design considerations for Area Maps. First, if they regulate movement, the areas should be approximately the same size, or at least “movement equivalent.” For example, a mountainous region may be divided into smaller, more numerous spaces so it takes more moves to traverse. If possible, regions should not touch at a corner, and they should only touch along an edge. Area maps are isomorphic to point-to-point movement, where boxes or circles are connected by lines. Sometimes point-to-point maps can be preferable, as they clearly show connections, and connection information (like
-
-![[page_459.png]]
 
 ## Page 460
 
@@ -5398,13 +4921,9 @@ Chopper Strike (Uncredited, 1976)
 Richtofen’s War (Reed, 1972)
 Sub Search (Uncredited, 1973)
 
-![[page_460.png]]
-
 ## Page 461
 
 Area Diplomacy (Calhamer, 1959) El Grande (Kramer and Ulrich, 1995) Risk (Lamorisse and Levin, 1959) Point-to-Point A House Divided (Chadwick and Emrich, 1981) Pirate and Traveller (Sanderson, 1908) Twilight Struggle (Gupta and Matthews, 2005) Combination Master of the Galaxy (Bokarev and Seleznev, 2018) Trains and Stations (Lang, 2013) World in Flames (Pinder and Rowland, 1985)
-
-![[page_461.png]]
 
 ## Page 462
 
@@ -5433,8 +4952,6 @@ Parcheesi (Unknown, 400)
 Senet (Unknown)
 Snakes & Ladders (Unknown, ∼200 bce)
 Talisman (Harris, 1983)
-
-![[page_463.png]]
 
 ## Page 464
 
@@ -5469,8 +4986,6 @@ The Duke (Holcomb and Mclaughlin, 2013)
 Navia Dratp (Yamazaki, 2004)
 Shogi (Unknown)
 
-![[page_466.png]]
-
 ## Page 467
 
 MOV-04 Movement Points
@@ -5497,8 +5012,6 @@ Formula De (Lavauer and Randall, 1991)
 Melee/Wizard (Jackson, 1977)
 Rise and Decline of the Tird Reich (Greenwood and Prados, 1974)
 Tikal (Kiesling and Kramer, 1999)
-
-![[page_468.png]]
 
 ## Page 469
 
@@ -5622,8 +5135,6 @@ Attack Vector: Tactical (Burnside, Finley, and Valle, 2004)
 Car Wars (Irby and Jackson, 1981)
 Star Fleet Battles (Cole, 1979)
 
-![[page_476.png]]
-
 ## Page 477
 
 MOV-10 Programmed Movement
@@ -5654,8 +5165,6 @@ Robo Rally (Garfield, 1994)
 Space Cadets (Engelstein, Engelstein, and Engelstein, 2012)
 Twin Tin Bots (Keyaerts, 2013)
 Volt: Robot Battle Arena (Matsuuchi, 2014)
-
-![[page_479.png]]
 
 ## Page 480
 
@@ -5691,8 +5200,6 @@ Guillotine (Peterson, 1998)
 Roadkill (Greenwood and Verssen, 1993)
 Up Front (Allen, 1983)
 
-![[page_482.png]]
-
 ## Page 483
 
 MOV-12 Mancala
@@ -5717,8 +5224,6 @@ Downfall of Pompeii (Wrede, 2004)
 Finca (Sentker and zur Linde, 2009)
 Mancala (Unknown, 700)
 Teseus: The Dark Orbit (Oracz, 2013)
-
-![[page_484.png]]
 
 ## Page 485
 
@@ -5785,8 +5290,6 @@ Robo Rally (Garfield, 1994)
 Tutankhamen (Knizia, 1993)
 Yacht Race (Uncredited, 1960)
 
-![[page_489.png]]
-
 ## Page 490
 
 MOV-15 Moving Multiple Units﻿ MOV-15 Moving Multiple Units
@@ -5846,8 +5349,6 @@ The Mushroom Eaters (Hayden, 2013)
 Source of the Nile (Maker and Wesley, 1978)
 Xia: Legends of a Drift System (Miller, 2014)
 
-![[page_493.png]]
-
 ## Page 494
 
 MOV-17 Map Reduction﻿ MOV-17 Map Reduction
@@ -5875,8 +5376,6 @@ Sinking of the Titanic (Uncredited, 1975)
 Survive: Escape from Atlantis (Courtland-Smith, 1982)
 Ticket to Ride (Moon, 2004)
 
-![[page_495.png]]
-
 ## Page 496
 
 MOV-18 Map Deformation﻿ MOV-18 Map Deformation
@@ -5900,8 +5399,6 @@ Dungeon Twister (Boelinger, 2004)
 Stay Alive (Barlow, 1965)
 Wiz-War (Jolly, 1983)
 Yedo (Ginste and Plancke, 2012)
-
-![[page_497.png]]
 
 ## Page 498
 
@@ -5980,8 +5477,6 @@ Hive (Yianni, 2001)
 Maelstrom (Hardy, Jolly, and Petersen, 2001)
 Vortex (Hardy, Jolly, and Petersen, 2001)
 
-![[page_503.png]]
-
 ## Page 504
 
 MOV-22 Multiple Maps﻿ MOV-22 Multiple Maps
@@ -6058,8 +5553,6 @@ This procedure requires that both players be very familiar with the rules and re
 
 MOV-24 Hidden Movement﻿ locations, which reveal their location, as does moving in Line of Sight of a hunter (ARC-08). Ghost Chase does not permit the ghost player to enter the same room twice, gradually reducing their possible options for movement. Another option for giving hints is used in Captain Sonar. In this game, each team announces what direction it is moving in (e.g., North or West). The other team records this information and, since subs cannot move through islands or off the map, can gradually figure out where the opponent is located. The Fury of Dracula gives time-delayed hints to the hunters using an Action Queue system (ACT-06). Dracula plays a card showing the location he is moving to, but that card is added to a queue. Only the last card in the queue may be looked at by the hunters, so they see where Dracula was a few turns ago but not where he currently is. This has the benefit of not requiring any note-taking by the player conducting the Hidden Movement and helps detect rule violations. Hidden movement games can take advantage of recording moves to force players to actually program movement in advance (Programmed Movement: MOV-10). In Mind MGMT, a one-vs-many game (STR-03), the single player begins the game by planning five turns of movement on a personal dry-erase board. Each turn they plan one more turn into the future. This combines future commitment for the hidden player with a “trail” system like The Fury of Dracula. In the two-player Duel in the Dark about the bombing raids on Germany during World War II, the British player plans all of their movement before the raid begins, after targets and weather are determined. This is done by placing a series of “compass cards” in a stack indicating the direction the raid moves. During the raid, the Germans may move freely and try to predict what the British path and target are. In Duel in the Dark, the player using hidden movement has little chance to react to the “visible” movement player, so the need for information hints is minimized. It shifts more into a pure deductive exercise (UNC-12). Pyramid of Pengqueen offers a unique approach to detecting hidden locations. Players place magnetized pieces on either side of a vertical center wall. When two pieces are on the same space, they repel and fall off of the wall. Another way to implement Hidden Movement is what we call the Anchor/ Distance mechanism. In this, the unit that is moving is revealed in a specific location. Ten each turn, or as a result of an action, it moves one further away from that space, increasing the Distance. However, the exact location is not recorded or determined in any way. At some point, the movement is completed or the unit is revealed. At that time, it is placed on the map a number of spaces away from the Anchor space determined by the Distance.
 
-![[page_510.png]]
-
 ## Page 511
 
 This system is used by War of the Ring. The Fellowship hides, and then each time it takes a Move action, the Distance is increased by one on a movement track, but the Fellowship token itself does not yet move, and remains on its last revealed location. The opponent, The Shadow Armies, may try to hunt and reveal the location of the Fellowship, or the Fellowship may declare its position voluntarily. When the Fellowship is revealed, the Free Peoples player moves its token on the map by as many spaces as the Distance shown on the movement track. The Distance is then reset to zero. If the Fellowship selects a path through certain regions, like an enemy-controlled stronghold, consequences like taking increased corruption or damage will follow. On a turn-by-turn basis, the Fellowship’s exact location is undetermined. Interactions with the Fellowship are tied to its last known location, but an interaction which reveals the Fellowship also forces a declaration of its last few turns of movement. One important consequence of this system is that paper tracking of the Fellowship is not required and the experience is far less susceptible to human error. In 4000 ad, fleets move by “warping” from one location to another. This is done by placing them into a plastic tray and recording where it starts. Ten each turn, it is advanced along the distance track, until the player decides to leave the warp. At this point, the fleet may be placed anywhere that is the current distance from the origin.
@@ -6079,13 +5572,9 @@ Specter Ops (Matsuuchi, 2015)
 Stop Tief (Doyle, 1979)
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004)
 
-![[page_511.png]]
-
 ## Page 512
 
 Area Control ў ў War-gaming is a thread that runs through much of board game design, and indeed, modeling conflicts through games remains a popular genre. At the center of games of conflict is the notion of controlling an area. How a game represents this idea is tied to the overall scope of the conflict depicted. Teater-level games that deal with continents and countries tend to be more binary and abstract about control, while individual and squadlevel games may not even define it, though the force projection capabilities of units will nonetheless enforce control over different parts of the board. Area control games are more common in the American design school, but over time, European designers have brought indirect conflict and rapid resolution concepts into the space. The term area majority is sometimes used in place of area control, and another term area influence is also used. There isn’t a reliable definition for any of these terms. But here’s one way to think of them: Area Influence is the highest-level category, which would cover all types of relationships between players, their tokens, and the specific areas they inhabit. Area Majority and Area Control would be two sub-branches of Area Influence. In practice, however, Area Majority and Area Control are the dominant mechanical forms we observe in games, and the distinction between the two is often ignored. Tus, we’ve chosen the name Area Control to stand for all the various mechanisms of control and influence that we’ll discuss. Many of the mechanisms discussed here are a subset of Chapter 10, “Movement.” However, their use is specialized and common enough to warrant a chapter of their own. DOI:  10.1201/9781003179184-11
-
-![[page_512.png]]
 
 ## Page 513
 
@@ -6117,8 +5606,6 @@ Risk (Lamorisse and Levin, 1959)
 Root (Werle, 2018)
 Small World (Keyaerts, 2009)
 
-![[page_514.png]]
-
 ## Page 515
 
 ARC-02 Area Majority/Influence
@@ -6137,8 +5624,6 @@ An elegant example of European design sensibilities applied to Americanstyle con
 
 ARC-02 Area Majority/Influence﻿ In Twilight Struggle, players must not only have a majority of influence in a country in order to obtain control, but they must also have an edge over their opponent equal to the country’s stability number. Stable countries with dependable governments, like Japan, have a stability number of 4, while wartorn, weaker nations who were pawns in the global contest, like Lebanon, have a stability number of 1. Controlling a country grants a few benefits, including doubling the cost of your opponent adding influence to the country through normal operations. However, being on the short end of that influence battle isn’t all bad. As long as you had a presence in the country, you could spread influence to adjacent countries. This is a good example of how different levels of presence and domination of an area can offer different tactical and strategic advantages. The notable distinction of Area Majority games is that troops of opposing factions can co-exist in the same territory. In Inis, not only can opposing clansmen co-exist in the same space, there is even a victory condition which calls for sharing spaces with factions in six different territories. Relatedly, the combat mechanism of Inis allows for players to participate in a round or two of combat and then mutually agree to stop fighting, without withdrawing any troops. Civilization also allows for units from multiple players to co-exist in the same space as long as the total number of tokens does not exceed the food value. If it does, conflict occurs, but there is ample opportunity for peaceful co-occupation. Unlike Twilight Struggle and El Grande, there is no inherent benefit from having more tokens in a space in Civilization, unless combat breaks out. But it can serve as a base from which to expand. While some games allow fluidity to the states of control a territory may exhibit, other games have moments where control must crystallize and resolve in some way. While turn-based approaches are common, in which scoring happens at the end of the round or at the end of some specific rounds, other games tie triggering resolution to the size of the forces present in the territory. In Smash Up, each base has a trigger number. Once the sum of forces played to that base equals or exceeds the trigger number, the base is scored. Similarly, in Retreat to Darkmoor, the legendary hero attacks a line of fleeing villains when the sum of the threat values of the villains breaches the hero’s stability number. In Darkmoor, only those villains surviving the hero’s attack are placed in the haven, whose victory points they will score based on majorities at game-end. For more on this topic, see Chapter 4, “Resolution.” It is worth noting that in a standard Area Majority game, where rewards are granted based on the ownership of a space, ties need to be considered by
 
-![[page_516.png]]
-
 ## Page 517
 
 the designer. Some games use “friendly” ties, where all players tied for first, for example, receive first-place points. Other use “unfriendly” ties, where players tied for first are awarded second-place points. Other tie-breaking mechanisms (RES-18) are possible, such as priority tokens or simply not allowing players to create a tie.
@@ -6153,8 +5638,6 @@ Retreat to Darkmoor (Loomis and Shalev, 2016)
 Reversi (Mollet and Waterman, 1883)
 Smash Up (Peterson, 2012)
 Twilight Struggle (Gupta and Matthews, 2005)
-
-![[page_517.png]]
 
 ## Page 518
 
@@ -6195,8 +5678,6 @@ Star Wars: Rebellion (Konieczka, 2016)
 Titan (McAllister and Trampier, 1980)
 Triassic Terror (Hawes, 2013)
 Twilight Imperium (Petersen, 1997)
-
-![[page_520.png]]
 
 ## Page 521
 
@@ -6266,8 +5747,6 @@ King of Tokyo (Garfield, 2011)
 Memoir ’44 (Borg, 2004)
 Nexus Ops (Cantino and Kimball, 2005)
 
-![[page_525.png]]
-
 ## Page 526
 
 ARC-06 Force Projection﻿ ARC-06 Force Projection
@@ -6296,8 +5775,6 @@ Hive (Yianni, 2001)
 Onitama (Sato, 2014)
 Photosynthesis (Hach, 2017)
 
-![[page_527.png]]
-
 ## Page 528
 
 ARC-07 Zone of Control﻿ ARC-07 Zone of Control
@@ -6321,8 +5798,6 @@ Some games only assign ZOCs to certain types of units, such as Cavalry or Skirmi
 Blitzkrieg (Pinsky and Shaw, 1965)
 Gettysburg (Roberts, 1958)
 The Russian Campaign (Edwards, 1974)
-
-![[page_529.png]]
 
 ## Page 530
 
@@ -6364,19 +5839,13 @@ Unmatched (Daviau and Jacobson, 2019)
 Warhammer Age of Sigmar (Uncredited, 2015)
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003)
 
-![[page_533.png]]
-
 ## Page 534
 
 Set Collection ў ў Humans are pattern-seeking creatures, which perhaps explains why so many games incorporate some version of set collection. There’s a nearly endless variety of types of sets to collect. Some sets are thematic, like Noah’s pairs of animals, or the Tree Little Pigs. Some are abstract, like Poker hands or melds in Gin Rummy, and some sets are arbitrary, like the compass, tablet, and gear science cards in 7 Wonders. Even game concepts like contracts or tickets can be considered types of set. But no matter their variety and under-lying commonality, all sets are built on the idea of synergy: the value or power of the set is greater than the sum of its parts. The result of this characteristic of sets is that as players collect the components of a set, they will naturally diverge in their valuation of the remaining components. Picking up the fifth dumpling in Sushi Go! means much more than the first tempura—but for another player, that tempura completes their set and scores five points, while the first dumpling is worth only a single point. This value difference means that inter-player competition is no longer zerosum. Players can set and achieve goals that are not in diametric opposition to their opponents, and the indirect conflicts that result engender a less aggressive dynamic that can appeal to players who may shy away from direct conflict. Set collection can readily support multiple dimensions, and this is common to all but the simplest of games. Number-based sets can be collected in numerical order or in multiples of a single number. Add in colors or suits for yet another dimension. These orthogonal dimensions create choices and tension, as players consider which types of suits to collect based on their value, distribution of their components, and what their opponents might be trying to collect. The rich math behind the set collection makes it a great tool for designers, but just as important for its popularity is the thematic consonance and DOI:  10.1201/9781003179184-12
 
-![[page_534.png]]
-
 ## Page 535
 
 intuitiveness of the set collection. In Ticket to Ride, there’s no imaginable reason why, at least from a simulation perspective, a set of four blue train cards can connect Chicago to Omaha, and also Helena to Winnipeg but not Winnipeg to Duluth, or Dallas to El Paso. Surely, the actual inputs of labor, capital, and raw materials are similar, and it’s hard to think why, in practice, the blue tracks are any different from the green ones. And yet, through the set collection, these issues present no challenge to players, their understanding of the game, and their willingness to accept its conceits. Some tracks are green, and some are blue. Game on. That’s the real magic of the set collection. It is an incredibly versatile mechanism for abstracting a whole host of possible game activities. Sometimes, these sets feel richly thematic and representative of the activities being simulated, and other times, the sets are merely a veneer. But our human love for patterns and combinations means we’ll accept quite a bit of abstraction in our set collection. Coupling this activity with clever scoring and collection dynamics, you have one of the fundamental building blocks of board game design. While set collection can be implemented with many different kinds of components, by far the most common components are cards and tiles. For the sake of simplicity, we will refer to set elements generically as cards, unless referring to a specific game that uses some other component.
-
-![[page_535.png]]
 
 ## Page 536
 
@@ -6395,8 +5864,6 @@ To paraphrase Jerry Seinfeld, it’s one thing to collect the set, but something
 ## Page 537
 
 increase in value in a linear fashion. However, there are many shapes that the value curve can take, and each of these shapes will incentivize different behaviors. The simplest valuation is that set elements are worth nothing on their own, but the set, when completed, has a value. Ticket to Ride, and its traditional forebear, Rummy, value sets in this fashion. A card may fit into more than one set, but on its own, it has only potential value—and often, it may be a wasting asset too. In Ticket to Ride, routes will get claimed over time, and cards of matching colors therefore decline in their utility. In Rummy, cards left in your hand at game-end typically count against your score or contribute to your opponent’s score, depending on the specific variant. This scoring system creates something of a push-your-luck dynamic as to when to cash in a set for a reward and when to hold cards to attempt to increase the set size and payout. A less-punishing valuation provides that singleton cards have some basic value of their own. Cards may also have unequal values so that there are more valuable and less valuable cards. Sushi Go! has some cards that are worth points on their own but are worth more in a set, like the nigiri cards that have a point value that can be tripled when paired with a wasabi card. Another aspect of Set Valuation is termination. Some games define sets strictly as some number of elements, after which the set terminates. Catan defines sets in this fashion: you need one wood and one clay to build a road. No further cards fit into the set in any way, though another set of wood and clay can build another road segment. Other games offer escalating sets that terminate so they have a minimum and maximum valid size, with different payouts based on the size of the set. A similar mechanism is found In Ethnos, where bands—sets of the same creatures—are awarded points and allow markers to be placed on the board for area control (Chapter 11). Bands of six or more all score the same amount, no matter how large they get, but larger bands still gain their full on-board placement benefits. In 7 Wonders, there is no maximum set size or set score for science cards of the same type beyond the maximum number of science icons of the same type in the deck (Illustration 12.1). When sets have a maximum size and/or score, players are incentivized to diversify and collect multiple types of sets. When sets are not limited, players are wiser to specialize. However, these base dynamics can be influenced both by the specific valuation curve and the existence of orthogonal sets. 7 Wonders science scoring is a great example. In 7 Wonders, there are three types of science cards: tablets, compasses, and gears. Cards of the same type
-
-![[page_537.png]]
 
 ## Page 538
 
@@ -6418,8 +5885,6 @@ Ethnos (Mori, 2017)
 Rummy (Unknown, ∼1850)
 Sushi Go! (Walker-Harding, 2013)
 Ticket to Ride (Moon, 2004)
-
-![[page_539.png]]
 
 ## Page 540
 
@@ -6460,8 +5925,6 @@ Rome: City of Marble (Myers, 2015)
 Suburbia (Alspach, 2012)
 Völuspá (Caputo, 2012)
 
-![[page_542.png]]
-
 ## Page 543
 
 SET-03 Grid Coverage
@@ -6501,8 +5964,6 @@ The Princes of Florence (Kramer, Ulrich, and Ulrich, 2000)
 Ubongo (Rejchtman, 2003)
 You Need Drew’s Truck (Young, 2003)
 
-![[page_545.png]]
-
 ## Page 546
 
 SET-04 Network Building﻿ SET-04 Network Building
@@ -6526,8 +5987,6 @@ routes permanent and allow those routes to be reused as part of other sets or to
 ## Page 548
 
 SET-04 Network Building﻿ Placement, and Existing Network. In a Point-to-Point system, the map is a regular grid of dots or connections, and players may connect any two adjacent dots. Examples of this are Empire Builder, where the connections are drawn with markers on a dry-erase surface, and Transamerica, where players place wooden sticks to connect dots, similar to roads in Catan. Point-to-Point connections can either be owned by a particular player (Empire Builder, Catan) or be neutral and usable by all (TransAmerica). In Tile Placement systems, players place (typically) square or hexagonal tiles onto a grid to form connections. Streetcar and Tsuro use square tiles, while Age of Steam and 1830 use hexagons. The requirement to form connections as tiles are placed can act as constraints on which tiles may be placed, as in Tile-Laying (SET-02), as edges need to match up. Tile Placement games allow for more complex tiles, including connections that go under or over each other, or branch off. It also allows for Upgrade systems (ECO-11), where tiles are replaced with more complex or valuable tiles. This is particularly used in rail games like 1830. The boards in Existing Network systems have the routes already printed on them. Players need to claim, construct, or activate them in some way. For example, in Ticket To Ride, all the possible rail lines are on the map but need to be claimed by players through the playing of sets of cars. In Rail Baron and Power Grid, players pay to control connections. Point-to-Point systems work well when there are a lot of possible connections players may want to make. The random cities that need to be connected in TransAmerica or the wide variety of pick-up-and-deliver locations in Empire Builder make them well suited to give players ultimate flexibility on how to build their network. However, if there are stereotypical connections that are always made, an Existing Network system may work better. In Power Grid’s original incarnation as Funkenshlag, players drew power lines on the board with markers. However, build patterns were pretty standard, so when the game was released again, the switch was made to an Existing Network system, which earned a much better reception by players. Network-Building mechanisms tend to dominate gameplay. Most games that use them do so as a centerpiece of the design. However, there are some games where the network construction is a sideshow in the main game. One example is the investigative game Android, where players may make connections between entities on a separate Conspiracy board which can give bonuses and impact victory points. Because of the tactile nature of building networks, a variety of other physical media have been used besides those mentioned. Some examples
-
-![[page_548.png]]
 
 ## Page 549
 
@@ -6553,8 +6012,6 @@ Power Grid (Friese, 2004)
 Rail Baron (Erickson and Erickson, 1977)
 Ticket to Ride (Moon, 2004)
 
-![[page_549.png]]
-
 ## Page 550
 
 SET-05 Combo Abilities﻿ SET-05 Combo Abilities
@@ -6577,25 +6034,17 @@ Combos exist in many games, perhaps most famously in Magic: The Gathering. Howev
 
 The 7th Continent (Roudy and Sautter, 2017)
 
-![[page_551.png]]
-
 ## Page 552
 
 SET-05 Combo Abilities﻿ Coloretto (Schacht, 2003) Glory to Rome (Chudyk, 2005) Kemet (Bariot and Montiage, 2012) Magic: The Gathering (Garfield, 1993) Mottainai (Chudyk, 2015) Orléans (Stockhausen, 2014) Race for the Galaxy (Lehmann, 2007) Seasons (Bonnessée, 2012) Steampunk Rally (Bishop, 2015)
-
-![[page_552.png]]
 
 ## Page 553
 
 Card Mechanisms ў ў Card games go back to the first millennium CE, possibly as early as the 800s in China, and by 1400, variations on the now-familiar 4-suit, 52-card deck are attested to in Persia, the Middle East, and Europe. All of this is to say that card games and their attendant mechanisms have been around for a long, long time. Core concepts in card games include a face-down draw deck from which players can draw cards privately into a hand; the public table where all players can see and interact with cards; the tableau, a private, but visible play area; and the discard pile, which has varying rules for interaction. The various types of runs and sets, predicated on the ranks and suits of cards, have different implications for different games, as does the existence of “joker” or wild cards in a variety of flavors. Overall goals of card games might include shedding cards from a hand, capturing or avoiding specific cards, collecting a larger number of cards than the opponent, winning a specified number of hands, defeating attacks from other players, and aligning outcomes to bids. Card games have rules about hand limits, how cards may be acquired, used, and discarded, how turn order may be manipulated, and what the specific composition of cards in the deck must be. Broadly, we can speak of trick-taking games, shedding games, and handcomparison games, though there is substantial hybridization. Trick-taking games focus on card comparison in card-by-card and turn-by-turn play, often tied to some contract or bid that players seek to make. Shedding games are games in which players seek to get rid of their cards first, as in Rummystyle games. Ladder-Climbing games, a hybrid type, are a combination of trick-taking games and shedding games that are especially popular. Players shed their hands by laying down a valid set, as in Rummy, but compete for DOI:  10.1201/9781003179184-13
 
-![[page_553.png]]
-
 ## Page 554
 
 the right to lead a new ladder by playing the highest-ranked cards of that set. Hand-comparison games often involve betting, like Poker and Blackjack, where players compare hands based on some standard ranking of hands. The action in these games is in acquiring the set, rather than grouping an existing hand into a few sets and playing them out. Modern card games sometimes follow these models fairly closely. There are many Rummy, trick-taking, climbing, and even Poker variants, from the Mystery Rummy series to Tichu to Pyramid Poker. However, there is a new school of modern card games that shares basic ideas about decks and hands with classic card games, but little about the nature and meaning of the cards themselves. It will take a better work of history to properly trace the evolution of card games and to disentangle the influence of collectible card games from the emergence of card-based versions of middleweight European-style board games. However, the modern design embraces cards as flexible game elements that function almost as rulebook additions. Cards carry a small payload of additional rules that define how they may be used, while possibly also sharing broader characteristics like suits, costs, prerequisites, bindings to other game elements, and more. We cover many mechanisms throughout this book that are often implemented with cards, and there’s probably no truly satisfying definition for the category of card games. Nonetheless, in this section, we’ll explore some of the major concepts and mechanisms that feature regularly in card games and games played mostly with cards, which we haven’t already addressed elsewhere in this volume.
-
-![[page_554.png]]
 
 ## Page 555
 
@@ -6615,8 +6064,6 @@ Trick-Taking games are about 1,000 years old, and as such, there are many games,
 
 Sticheln, players do not have to follow the lead suit, and unlike most games, where off-suit cards are disregarded when determining the winner of the trick, here, they are considered trump! In The Bottle Imp, trump isn’t tied to suit at all. Instead, only a single card may be trump at any given time: the card closest to, but not exceeding, the value of the bottle, which begins at 19. As lower numbers are played, the bottle takes on the value of those cards. A related approach is featured in Little Devils, where the second card played to the trick will set the rule for the trick: if the card is lower, all proceeding players must play lower, and if it is higher, they must play higher. The game also features the variation that winning tricks is a negative outcome. Going back to Sticheln, players want to win tricks, but every round, all players choose a “pain” suit whose cards will count against them and try to win tricks while avoiding taking cards from their pain suit. Betting can also feature variations. In Bridge, for example, the bid for a contract includes the right to determine which suit will be trump. Only the team that wins the bidding can score points for making its contract. Trick-Taking games are often played in partnership, and the bidding phase will typically have players taking turns bidding, alternating between the two teams. In some games, like Wizard, the sum total of tricks that players bid cannot equal the number of tricks in the hand. This guarantees that at least one player or partnership will miss their bid. Another common variant is the impact of “overbooking” or “over-tricking,” which is collecting more tricks than the contract called for. Whether over-booking is more valuable, equal in value, or less valuable than the tricks contracted for varies from game to game. In “exact bid” games like Sluff Off, over-tricking may even be penalized. Trick-Taking games share many features and dynamics with both OnceAround Auction (AUC-07) and Sealed-Bid Auction (AUC-04), as unintuitive as that may sound. Readers curious about this should study Trick of the Rails, a card game that models 18xx-style games and uses Trick-Taking in place of auctions. A Trick-Taking game is similar to an auction in that players hold a hand of currency and bid that currency to win the trick. The currency is not consistent in relative value, because the exact same trick might be won by different cards depending on which card was led and what suit is trump. In addition, the lot up for bid—the cards of the trick—is also what’s being used to bid. This kind of dynamic is how a wager usually works; you commit money to the pot, hoping to win the pot, which is composed of all the bids. Trick-Taking games may be described as highly specialized auctions, at least mathematically speaking. From a game-design perspective, however, TrickTaking games typically emphasize hand-management and planning skills,
 
-![[page_556.png]]
-
 ## Page 557
 
 CAR-01 Trick-Taking﻿ rather than valuation skills, and the experiential difference between a series of auctions and a hand of tricks is substantial as well.
@@ -6633,8 +6080,6 @@ Spades (Unknown)
 Sticheln (Palesch, 1993)
 Trick of the Rails (Hayashi, 2011)
 Wizard (Fisher, 1984)
-
-![[page_557.png]]
 
 ## Page 558
 
@@ -6661,8 +6106,6 @@ The Great Dalmuti (Garfield, 1995)
 Haggis (Ross, 2010)
 President (Unknown)
 Tichu (Hostettler, 1991)
-
-![[page_559.png]]
 
 ## Page 560
 
@@ -6694,8 +6137,6 @@ Mahjong (Unknown, ∼1850)
 Rummy (Unknown, ∼1850)
 Rummikub (Hertzano, 1977)
 
-![[page_561.png]]
-
 ## Page 562
 
 CAR-04 Card Draw, Limits, and Deck Exhaustion
@@ -6714,8 +6155,6 @@ Hand Limits are a critical part of the superstructure of a game. Cards represent
 
 CAR-04 Card Draw, Limits, and Deck Exhaustion﻿ discards. In Memoir ’44, scenario-specific rules set the draws, discards, and hand limits for each faction, which allows the designer to model military concepts like surprise, supply lines, and operational capacity. Individual cards, like “Recon,” allow players to draw additional cards, at the cost of taking a less powerful action on the map. In Evolution: The Beginning, players always receive the same number of cards each turn, but they may play as many or as few cards as they wish and carry over all their cards from turn to turn. Intentionally or not, this evokes the idea of punctuated equilibrium, in which long periods of limited speciation are punctuated by moments of great activity, evolutionarily speaking. Ticket to Ride similarly doesn’t encumber players with a hand limit but imposes a draw limit of two (one if you draw a face-up wild train from the display). Players may lay down melds of any size though, so long as a matching route in size and color is available on the board. Tus, player hand-size fluctuates throughout the game, and skilled players will consider the potential moves their opponents can make based on the number of cards in their hands. Bohnanza requires players to draw, and either plant or trade, a fixed number of cards from the deck each turn. These cards can then be supplemented by any number of cards in hand. Some games treat Card Draw as similar to any other resource. In Deus, players choose to either play a card or discard some number of cards. Players may discard any number of cards, but one discarded card, and its suit, determines which discard ability is triggered. The discard abilities include gaining money, resources, buildings, or additional card draws. In Race for the Galaxy, players must explicitly choose whether to convert goods, represented by cards, into victory points or additional card draws. At the other end of the spectrum, from this more permissive approach to card economies is Trough the Ages, which sorely restricts card movement from the market row into the hand. Players must spend precious actions to acquire cards from the market row and may never exceed their hand limit—unlike many other games that allow players to temporarily exceed hand limits and then discard down at the end of the phase or turn. In fact, Trough the Ages: A Story of Civilization has no player-triggered discard mechanism at all, and taking a card into hand comes with an enormous opportunity cost. The hand limit is itself determined by a civilization’s government type, and more advanced governments increase the player’s hand size and thus, fairly directly, the power and possibilities of that player’s civilization.
 
-![[page_563.png]]
-
 ## Page 564
 
 # Sample Games
@@ -6731,8 +6170,6 @@ Mystery Rummy: Jack the Ripper (Fitzgerald, 1998)
 Race for the Galaxy (Lehmann, 2007)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Ticket to Ride (Moon, 2004)
-
-![[page_564.png]]
 
 ## Page 565
 
@@ -6752,8 +6189,6 @@ Deck Building isn’t a single mechanism, and throughout this book, we discuss m
 
 later deck builders like Ascension: Deckbuilding Game and Star Realms offer players a market row that is replenished from a randomized deck. Acquisition methods are a good place to evoke a theme, while also addressing the inherent variability of laying out cards for purchase at random. Valley of the Kings has a pyramidal market that allows players to buy only the three cards at the base, after which higher-level cards will drop down into lower levels as the pyramid crumbles. This mechanism gives players foresight, and a bit of control, over which cards will be available to their opponents. In Eminent Domain, basic cards are acquired at no cost from a central display, but powerful tech cards are acquired by being able to play the requisite number of technology icons. Tough there are no dependencies and prerequisites as in an actual Tech Tree (ACT-16), the effect of making players show a greater number of technology icons for the more powerful cards offers a similar scaling effect. The synergies of certain combinations of cards create more viable and powerful branches through this tiered collection of technologies. For readers interested in fully exploring Deck-Building mechanisms, Dominion’s expansions are an instructive journey. Intrigue introduces negative player interactions like forced discards. Alchemy introduces a second currency type, and cards which can only be purchased with that currency. Seaside introduces the ability to carry over cards from turn to turn. Prosperity adds treasures, a new kind of resource that can be spent to trigger abilities without using up actions. Dark Ages focuses on interactions with the discard pile, while Adventures adds persistent cards that can be played in a future hand. Cornucopia rewards players for collecting varieties of cards, while Guilds introduces persistent money and reasons to spend it. Dominion represents one approach to Deck Building, which is part of a larger category called pool building, which includes pools built from items other than cards. This can be entirely isomorphic to Deck Building, as in Puzzle Strike, in which cards are replaced with custom Poker chips that are drawn from a bag. The Poker chip component is easier to shuffle as often as deck builders require and is more durable when subjected to frequent shuffling. Orléans, on the other hand, has players drawing workers out of a bag, who can then be assigned to a variety of actions on a player’s board. Andy Parks, the designer of the deck builder Core Worlds, describes the distinction between these games as being between drafting verbs, that is, actions, as in most deck builders, and drafting nouns, as in Orléans. In a deck builder like Dominion, most cards represent an action that players can take simply by playing the card, which is what Parks means by drafting verbs. In Orléans, players pull workers out of a bag and assign them to different
 
-![[page_566.png]]
-
 ## Page 567
 
 CAR-05 Deck Building﻿ actions. However, actions require some specific combination of worker types in order to trigger—a kind of Set Collection (Chapter 12)—rather than each worker type having a specific type of action associated with it. Parks refers to this as drafting nouns. His own Assault of the Giants game features drafting adjectives—modifiers that provide bonuses and additional abilities, but that must attach to existing cards and characters—out of the pool, presenting yet another possible way to construct a pool builder. Pools work well as resolution mechanisms, where they’re called chit-pull systems. There are also games that don’t have true pool-building mechanisms but come very close. In Machi Koro, players purchase numbered cards whose abilities are triggered based on die rolls. Players can buy cards, representing the pool, and they can buy cards that trigger on the same numbers, to increase the payouts of specific numbers. However, players have a limited impact on the over-all probability of numbers being rolled. Tey can choose to roll one die or two dice, but that’s all. In a deck builder, players can assure themselves of a zero probability of not drawing certain cards, simply by not acquiring them. Machi Koro doesn’t provide quite that level of control to players. Going farther out on this mechanical limb, we can consider the placement of settlements in Catan as a pool-building-adjacent mechanism. Even the selection of runners in Can’t Stop shares something of this flavor. In Roll for the Galaxy, players acquire worker dice that have different faces and different values as goods. Players may shape their overall pool both based on which dice they acquire and which dice they place back into their pool each turn. As deck builders and collectible card games show, there is an enormous amount of design space outlined by cards and some tokens. In addition to the games discussed above, cooperative deck builders like Shadowrun: Crossfire, Gloomhaven, and Pathfinder Adventure Card Game continue to blur the line between card, board, and role-playing games. There are also variants like no-shuffle deck builders like Aeon’s End and build-the-enemy’s deck games like Tiny Epic Defender.
@@ -6767,13 +6202,9 @@ Can’t Stop (Sackson, 1980)
 Catan (Teuber, 1995)
 Core Worlds (Parks, 2011)
 
-![[page_567.png]]
-
 ## Page 568
 
 Dominion (Vaccarino, 2008) Dominion and Expansions (Vaccarino, 2008) Eminent Domain (Jaffee, 2011) Gloomhaven (Childres, 2017) Intrigue (Dorra, 1994) Machi Koro (Suganuma, 2012) Orléans (Stockhausen, 2014) Pathfinder Adventure Card Game (Selinker, Brown, O’Connor, Peterson, and Weidling, 2013) Puzzle Strike (Sirlin, 2010) Roll for the Galaxy (Huang and Lehmann, 2014) Shadowrun: Crossfire (Elliot, Heinsoo, Lin, Marques, McCarthy, Schneider, and Watkins, 2014) Star Realms (Dougherty and Kastle, 2014) Valley of the Kings (Cleaver, 2014)
-
-![[page_568.png]]
 
 ## Page 569
 
@@ -6793,19 +6224,13 @@ Many games can be described as a process of acquiring, manipulating, and spendin
 
 Drafting cards is closely related to Action, Drafting (ACT-02), and Worker Placement (Chapter 9). The core concept is the same in all of these: players select, in turn order, something for their exclusive use. What makes card Drafting different is the variety of design options afforded by the physicality of the card. The draft variant most similar to worker placement is the Rochester draft, as exemplified in The Networks. All available cards are laid on the table, and players each take one card on their turns. Play continues until all the cards have been taken or all players pass their turn. Like a worker placement game, Rochester drafts make all options visible and available at the same time. This can be overwhelming for players and can lead to analysis paralysis, just like in a worker placement game. By physically removing cards from the display, Rochester drafts simplify visually as the draft continues. Consequently, each card is also exclusive to the player who selects it, though designers can include multiple copies of a card if they wish for an action to be available to multiple players. In addition, for games in which cards are taken in hand and played in a later phase, Rochester drafts test the players’ ability to recall what cards their opponents took. In a worker placement game, the players’ pawns encode that information visually, and everyone can see where each pawn was played. Another simple draft mechanism is pick-and-pass. In Lords of Waterdeep, a game effect calls for the active player to draw a hand of cards equal to the number of players at the table, select one to keep, and pass the rest. Each player does this in turn, until the last player is left with the last card. Some games call for drawing one more card than the number of players, so the last player also has a choice. This mechanism is tightly coupled to turn order. Lords of Waterdeep leverages this coupling to provide the greatest return to the player who triggered the effect, but designers should take care not to overly advantage players based on turn order when using this mechanism. To mitigate turn-order imbalances, designers can implement a snake draft, in which the order of Drafting in round 1 is inverted in round 2, so that the last player in the first round becomes the first player in the last round. Snake Drafting mitigates but does not resolve turn-order imbalance. Assuming a level drop-off in the values of cards, the value of the first choice in round 1 and the last choice in round 2 is greater than the value of the last choice in round 1 and the first choice in round 2. In cases where values don’t drop off in a level fashion, the problem remains: some positions are superior to others. Games where the difference in value is negligible, or in which different selections have different values for each player, may be the best place to implement
 
-![[page_570.png]]
-
 ## Page 571
 
 CAR-06 Drafting﻿ snake drafts. Most games will use a snake draft as part of some larger system, or in setup, as in Catan’s placement of initial settlements. One game to cleverly address this issue is Kingdomino, in which players draft dominoes with two terrain squares on them and add them to their kingdom. Some squares feature crowns, which make all connected squares of the same terrain worth one point per crown in the combined region. The tiles are numbered, with the lowest-numbered tiles being the least valuable. To draft the tiles, they are laid out in numbered order in a vertical display. The player who chooses the most valuable tiles, the bottom tile in the display, will claim that tile, but will go last in the following turn. Conversely, the player selecting the least-valuable top tile will go first in the next round. While the tiles have some absolute value, they will differ in relative value to each player based on the exact terrains featured on them and what is in each player’s tableau already. In some cases, a player will gladly take a weaker tile, and its better place in turn order, because of how well the tile fits in his or her own board. Another approach to balancing the turn-order issue of Drafting is to have parallel pick-and-pass drafts happening simultaneously. This method, featured in 7 Wonders, Sushi Go!, and Among the Stars, is executed by dealing each player a hand with a number of cards equal to or greater than the number of players playing. Each player picks a card from his or her hand to keep, then passes the hand to the left, and receives a hand from the player to the right. Play continues until all cards are selected. This kind of draft accelerates gameplay because all players are choosing at the same time. However, unlike a Rochester draft, where all choices are visible at all times and where players have nearly equal access to every card, in a parallel draft, each player will only see some fraction of the cards—as few as half in a 7-player game of 7 Wonders—and will simply not ever have the option of taking those cards. Another consideration is if one player is particularly slow, he or she can create a bottleneck, which often leads to confusion about which player is up to which round of Drafting. As mentioned earlier, Drafting, in nearly all its formats, presents two questions. The first is what does the player value most. Many players will stop their analysis here and select the card they like best. But, more skilled players will ask whether they need to take that card right away or when turn order wheels back around to them, that card will still be there. This technique, called “wheeling,” adds tension and skill to Drafting. Wheeling is particularly important to booster drafts of Magic: The Gathering and other Collectible Card Games (CCG). What’s unique about
 
-![[page_571.png]]
-
 ## Page 572
 
 these styles of the draft is that the pool of cards in the draft is unknown to any player, since they come out of sealed booster packs. Moreover, in many CCGs, card synergies are tightly coupled such that once you begin drafting toward some strategy or deck type, other cards drop to little or even negative value. The extremes in valuation for cards between players make wheeling much more likely to succeed, since the card that one player values the most may have little use to the other players. When that disparity is large enough, it might make sense to take a card that’s useless to you, simply to deny it to other players, a move called hate-drafting. Wheeling and hate-drafting are not mechanisms, but they are behaviors that emerge from the Drafting mechanism and the underlying card distributions and overall game system. Tey are part of what makes the Drafting mechanism so engaging, and designers should evaluate their prototypes with these behaviors in mind. A few other variants on the parallel Drafting structure include whether cards are played immediately after Drafting, as in Best Treehouse Ever, or in turn order during a play phase, for example, in Medieval Academy. Sometimes, not all cards drafted are played, as in Fairy Tale, where only three of the five cards drafted each round are played and the other two are discarded. Another variant is to allow players to mix their hand with the hand of cards being passed. In this kind of setup, players may take as many cards as they wish from the new hand, as long as they pass the correct number of cards to the next player. Having players play a card immediately after drafting can also help keep the draft on schedule and avoids bottlenecking and confusion by forcing all players to play at roughly the same cadence. Drafting games can sometimes be played at 2 players, as in Seasons, but they tend to be a little flat. Tides of Madness is a drafting game limited to 2 players only, and among its innovations is that players can be forced to collect cards with madness symbols on them and can even lose the game if they collect too many. 7 Wonders Duel is a 2-player drafting game with quite a few mechanical twists to ratchet up the tension. Players can only draft cards on the bottom-most revealed level of a structure, but by taking a card, they can reveal face-down cards higher in the structure that become available for drafting. Cards can be used for multiple purposes, including selling off for money, which incentivizes hate-drafting. In addition, there are three possible win conditions, including two in-game sudden-death wins. One win condition is tied to a tug-of-war contest that requires both players to take enough military cards to prevent being overrun by the other player. Another instant-win
-
-![[page_572.png]]
 
 ## Page 573
 
@@ -6828,8 +6253,6 @@ Seasons (Bonnessée, 2012)
 Sushi Go! (Walker-Harding, 2013)
 Tides of Madness (Čurla, 2016)
 
-![[page_573.png]]
-
 ## Page 574
 
 CAR-07 Deck Construction
@@ -6848,13 +6271,9 @@ Deck construction is a retronym, a term that is only required because of the eme
 
 CAR-07 Deck Construction﻿ The most familiar implementation of deck construction is common in trading card games (TCG), from competitive dueling games like Magic: The Gathering to cooperative ones like Arkham Horror: The Card Game. Players sit down with a pool of cards and build a deck to suit their play style and objectives, within the rules set forth by the game. Perhaps the most important rule of all in deck construction is defining the pool of cards available to players. In competitive TCGs, there might be many sanctioned play formats, each with its own rules about available cards. Official tournaments might be limited to cards from a specific cycle or set of expansions, and within that pool, there may be cards that are banned entirely or limited to fewer copies than the normal limit. In collectible games, another key limit is which cards players own and thus have access to. Even in non-collectible formats, such as the Living Card Game® format introduced by Fantasy Flight Games, players may not have as many copies of a card as they wish and may need to acquire multiple sets to construct a deck to their exact specifications. Other types of limits include limiting players to selecting cards of a particular faction and to selecting cards with a total cost that falls under some budgeted amount. These limits are frequently found in miniatures and skirmish games. Both present useful opportunities for designers. Faction identities emerge from the abilities assigned to their cards, and players might prefer factions that support their desired play style. Buying a deck or army within some point limit ensures that players have roughly balanced sides, even as they select units from large and varied pools. Rules about deck construction are critical to ensuring playability, balance, and limitation on exploits. In games where deck exhaustion is a loss condition, the maximum number of cards in the deck determines how appealing and successful a “milling” strategy, which forces opponents to discard from their decks, might be. A required minimum number of cards in the deck, coupled with limits on copies of cards, sets the variability range for a deck. Without those rules, a deck might contain one particular combo of a couple of cards over and over again, ensuring the combo is present in every hand. This might be quite efficient, but it undermines the conceit of the genre, in which players seed effective combinations into a deck that is large enough to output variable draws. While deck construction is usually a mechanism intended to give players a lot of agency, choice, and self-expression within a game system, it can also be a barrier to entry. Building a deck in advance of a game takes time, and
 
-![[page_575.png]]
-
 ## Page 576
 
 building an effective deck takes experience. Many games offer preconstructed starter decks that let players jump into the game and only later engage in the deck-construction elements. In cooperative and solo games, decks will typically have to be rebuilt to optimize deck contents for each scenario, making the meta-game activity of deck construction a key aspect of engagement with the game. An alternative to pregame deck construction is a draft format. CAR-06 goes into detail about draft options. Rather than having rules about deck size, numbers of copies of a single card allowed, and other restrictions, drafting naturally constrains players by only allowing them to select from the pool of available cards, a pool which is shared by all players. At the other end of the spectrum of agency and engagement lies Smash Up. Smash Up invites players to select two different faction decks and shuffle them together to produce one integrated deck. These faction decks are all preconstructed and so players are not selecting individual cards at all. This is the most extreme version of the limitations of deck contents, and it completely removes the barriers of deck construction, though at a high cost to the player agency in the design of the deck. Deck construction is part of a larger design pattern in which players choose the kinds of power-ups, abilities, and characteristics they want to play with. One axis of differentiation is whether the choices happen in the meta-game, as in a TCG, or in a pregame selection format. While Smash Up does technically have rules for drafting the available factions, players often simply just decide to play with some pair of factions without formally engaging in that process. In Seasons, on the other hand, players use a pick-and-pass drafting format (CAR-06) that is very much the first stage of the game itself, precisely because players are responding to each other’s choices as they move through the selection process. Notable marginal examples straddle a broad range. In Baseball Highlights 2045, players begin with preconstructed decks and draft new cards in between rounds. This is a kind of midpoint between deck construction, deck building, and preconstructed decks. In the solo scenario-based game Israeli Air Force Leader, players choose a squadron of pilots for each mission. One might even see Galaxy Trucker as an example of deck construction, albeit as loosely construed as possible. These examples demonstrate the wealth of possibilities available to designers in designing a meta-game selection experience for players.
-
-![[page_576.png]]
 
 ## Page 577
 
@@ -6870,8 +6289,6 @@ Magic: The Gathering (Garfield, 1993)
 Seasons (Bonnessée, 2012)
 Smash Up (Peterson, 2012)
 
-![[page_577.png]]
-
 ## Page 578
 
 CAR-08 Multi-Use Cards ? Definition Multiple actions are shown on a card, but only one can be used.
@@ -6879,8 +6296,6 @@ CAR-08 Multi-Use Cards ? Definition Multiple actions are shown on a card, but on
 # Discussion
 
 In this mechanism, the cards are typically broken up into clearly defined areas, each of which presents the player with a different option. Note: We use “cards” throughout this entry, as that is the most common implementation. Tiles may also be used, although this mechanism can also be used on tiles or other components. However, it does require a certain amount of real estate to make the choices clear, so cards tend to be the component of choice. This mechanism presents the players with two or more choices, and they can select only one to perform. For example, in La Granja, each card has four different abilities that can be used, each of which is arranged on the edge of a card. The clever player mat allows for cards to be tucked under any of its four edges, so only the operative section of the card is showing. Once
-
-![[page_578.png]]
 
 ## Page 579
 
@@ -6909,8 +6324,6 @@ Glory to Rome (Chudyk, 2005)
 La Granja (Keller and Odendahl, 2014)
 We the People (Herman, 1993)
 
-![[page_581.png]]
-
 ## Page 582
 
 CAR-09 Tags
@@ -6923,19 +6336,13 @@ Game objects, typically cards, have icons or other identifiers that identify the
 
 Tags sit quite close to the boundary between a mechanism and a graphical representation, and they are among the most common and useful approaches to creating interconnections between game elements and categories. A card or similar game element is a collection of parameters. Some parameters have specific game meaning, such as the speed or strength of a unit, or the color of a pawn. Other parameters may have no game meaning at all, as is often the case with the size of a pawn or marker. Some
 
-![[page_582.png]]
-
 ## Page 583
 
 CAR-09 Tags ﻿ parameters have a variable meaning based on other cards, game conditions, scenario rules, and more. Tags indicate that a card has additional implications and parameters. Suits of cards in traditional card games are a kind of tag that puts cards into one of four categories. This is an Ur-mechanism that one can find in an enormous number of games. Viewed in this way, card colors, suits, and types can all be considered tags. There is not a substantial distinction between using a card color, icon, or keyword to differentiate cards from one another, and the choice of which visual representation to use is largely a matter of usability. Color is a favorite primary method of distinguishing card categories, but as the number of parameters a card needs to store increases, tags are a handy solution. Tags are also somewhat more amenable to storing multiple values. While it is possible for a card to belong to several colors, it can be a strain to represent this clearly. Multiple tags on a card are more legible when representing a handful of parameters. Tags are useful for a few different purposes: as an additional fixed dimension of categorization of a card, creating a variable that can be defined differently in different scenarios. Tags as an additional fixed dimension are familiar features of many card-driven games. Costs for playing a card from hand are often represented with icons, as in 7 Wonders. These could be viewed as a kind of tag. Terraforming Mars builds on this idea by presenting category tags, such as Space, Plants, and Science. Some tags, like Space and Building tags, allow players to pay the cost of the associated card with an alternate resource, like titanium and steel. These are fixed attributes of these tags, which apply to all players at all times. Tags are also used in Terraforming Mars in a contingent way. Space tags have no fixed meaning on their own. However, in some games, they may contribute towards achieving certain milestones, they may be themselves the subject of a majority competition, playing a card with a Space tag may trigger some effect, and some cards may require a certain number of Space tags to be in a player’s tableau as a prerequisite. The various other tags in the game operate similarly using this consistent pattern as a language for the game’s mechanisms. This consistency in functional relationships makes it easier to grasp the rules as a system, while the sheer variety of tags and possible effects provides a large toolbox of possible effects. The combination of tag types, mechanisms that key off of the tags, and the effects themselves create a highly expressive system that
 
-![[page_583.png]]
-
 ## Page 584
 
 can describe many different kinds of projects, from hurling asteroids at a planet to nurturing plants under a dome to searching for microbial life in the red dust of Mars. Scenario-based games often use tags to create a similar variability from scenario to scenario. In Horrified, the symbol “!” is used to indicate that a monster’s special ability should be triggered. Each game is played with a selection of different monsters, each with its own special ability. The trigger simply says to trigger a monster’s special effect. The effect that occurs depends on the specific monsters that happen to be in the game. This type of modularity is part of the toolkit of object-oriented programming, which seeks to uncouple inputs, mechanisms, and outputs in order to create many little machines that accept a defined input, perform some basic function, and produce a defined output. The machines, or modules, can then be strung together in different ways to produce complex interactions. The game design leverages these ideas, but in many cases, the goal of the designer is to retain certain couplings and to create interesting decisions based on those couplings. The examples above demonstrate how the same method, tagging, can be used for either coupling or uncoupling. The first method, of adding parameters to a given entity, couples that new parameter with all the pre-vious parameters, uses, and values of the entity. It is one more element to consider in how to use that element to the best advantage. The last example shows how to uncouple triggers and effects, so that the designer can include greater variety and content, within a smaller set of rules and components. The second example is a masterful use of tagging for both coupling and uncoupling and demonstrates the enormous power and flexibility of the mechanism. Magic: The Gathering makes extensive use of tags. There are several varieties. “Evergreen” keywords are abilities that are common and players are expected to know, like Flying and First Strike. These typically do not include explanations of what they do on the cards. “Set” keywords are new keywords introduced with new sets, such as the Morph ability that was introduced in the Onslaught block. Set keywords are explained on each card. The keywords in this case are a shorthand for players who are familiar with them. Finally, “Reminder” tags are keywords that are generally consistent in when they trigger, but the precise effect varies from card to card. Morbid, introduced in Innistrad, is an example of this (Illustration 13.2).
-
-![[page_584.png]]
 
 ## Page 585
 
@@ -6955,160 +6362,112 @@ Illustration 13.2  Abomination of Gudul card from Magic: The Gathering. In add
 
 Game Index ў ў Note: This Game Index shows what mechanisms used a particular game as an example. It is not intended to be a full cross-reference of all mechanisms that each of these games includes. …and then, we held hands, Chircop and Massa, 2015: ACT-20 Layering, CAR-03 Melding 10 Days in the USA, Moon and Weissblum, 2003: VIC-21 Ordering 20 Questions, Unknown: UNC-13 Induction 25 Words or Less, Sterten, 1996: AUC-17 Bids as Wagers 6 Nimmt, Kramer, 1994: RES-22 Kill Steal The 7th Continent, Roudy and Sautter, 2017: MOV-16 Map Addition, SET-05 Combo Abilities, STR-08 Scenario/ Mission/Campaign Games 7 Wonders, Bauza, 2010: ACT-02 Action Drafting, CAR-06 Drafting, CAR-09 Tags, ECO-10 Discounts, RES-26 Neighbor Scope, SET-01 Set Valuation 7 Wonders Duel, Bauza and Cathala, 2015: ACT-20 Layering, CAR-06 Drafting, VIC-15 Circuit Breaker/Sudden Death, VIC-19 Tug of War 13th Age, Heinsoo and Tweet, 2013: RES-19 Dice Selection 1830, Tresham, 1986: ACT-15 Gating and Unlocking, ECO-03 Market, ECO11 Upgrades, ECO-14 Ownership, SET-04 Network Building, VIC-04 Victory Points as Resource, VIC-10 Exhausting Resources 1960: The Making of the President, Leonhard and Matthews, 2007: ACT-04 Action/ Event, ARC-04 Territories and Regions 4000 ad, Doherty, 1972: MOV-24 Hidden Movement, RES-01 High Number Abalone, Lalet and Levi, 1987: ACT-21 Slide/ Push, RES-11 Static Capture Above and Below, Laukat, 2015: ACT-18 Narrative Choice Abracada…What?, Kim, 2014: UNC-05 Roles with Asymmetric Information Ace of Aces, Leonardi, 1980: MOV-11 Relative Position Acquire, Sackson, 1964: ECO-03 Markets, ECO13 Investment, ECO-14 Ownership, STR-01 Competitive Games Action Castle, Soren 2009: ACT-18 Narrative Choice Advanced Squad Leader, Greenwood, 1985: ARC-08 Line of Sight, RES-03 Critical Hits and Failures, STR-08 Scenario/Mission/Campaign Games The Adventurers: The Temple of Chac, Blossier and Henry, 2009: MOV-14 Bias Aeon’s End, Riley, 2016: CAR-05 Deck Building, ECO-20 Resource Queue Age of Empires III: The Age of Discovery, Drover, 2007: TRN-05 Claim Turn Order Age of Mythology: The Board Game, Drover, 2003: RES-07 Rock, Paper, Scissors Age of Steam, Wallace, 2002: AUC-10 Selection Order Bid, ECO-07 Loans, SET-04 Network Building, STR-08 Scenario/ Mission/Campaign Games, TRN-03 Bid Turn Order, VIC-04 Victory Points as a Resource, VIC-18 Catch the Leader Agricola, Rosenberg, 2007: ACT-02 Action Drafting, ACT-15 Gating and Unlocking, ECO-08 Always Available Purchase, ECO-17 Increase Value of Unchosen Resources, TRN-05 Claim Turn Order, VIC-01 Victory Points from Game State, WPL-01 Standard Worker Placement, WPL03 Acquiring and Losing Workers, WPL-05 Adding and Blocking Buildings, WPL-07 Building Actions and Rewards, WPL-08 Turn Order and Resolution Order Airlines, Moon, 1990: ECO-13 Investment, VIC01 Victory Points from Game State, VIC-12 Fixed Number of Events Alcatraz: The Scapegoat, Cywicki, Cywicki, and Hanusz, 2011: STR-06 Single Loser Games
 
-![[page_586.png]]
-
 ## Page 587
 
 Game Index﻿ Alhambra, Henn, 2003: SET-02 Tile-Laying, UNC-09 Probability Management Alien Frontiers, Niemann, 2010: WPL-04 Workers-As-Dice, WPL-05 Adding and Blocking Buildings Ambush!, Butterfield and Smith, 1983: STR-04 Solo Games Among the Stars, Bagiartakis, 2012: CAR-06 Drafting Amun-Re, Knizia, 2003: AUC-06 Constrained Bidding, AUC-15 Fixed Placement Auction Anachrony, Amann, Peter, and Turczi, 2017: STR-04 Solo Games Android, Clark and Wilson, 2008: SET04 Network Building, VIC-14 Connections Android Netrunner, Garfield and Litzsinger, 2012: ACT-01 Action Points Andean Abyss, Ruhnke, 2012: CAR-08 Multi-Use Cards Animals On Board, Sentker and zur Linde, 2016: SET-01 Set Valuation Animal Upon Animal, Miltenberger, 2005, RES05 Physical Action, RES-25 Stacking and Balancing Antike, Gerdts, 2005: ACT-10 Rondel Apples to Apples, Kirby and Osterhaus, 1999: RES-16 Player Judge Archipelago, Boelinger, 2012: STR-05 Semi-Cooperative Games The Ares Project, Engelstein and Engelstein, 2011: CAR-08 Multi-Use Cards, RES-20 Action Speed, VIC-17 King of the Hill Arkham Horror, Krank, Launius, Petersen, and Willis, 1987: STR-02 Cooperative Games, STR-05 Semi-Cooperative Games Arkham Horror: The Card Game, French and Newman, 2016: CAR-07 Deck Construction, STR-04 Solo Games The Artemis Project, Chow and Rocchi, 2019: AUC-18 Auction Compensation, WPL-04 Workers-As-Dice Article 27: The UN Security Council Game, Baden, 2012: RES-15 Voting Ascending Empires, Cooper, 2011: RES-10 Physical Action, RES-24 Flicking Ascension: Deckbuilding Game, Fiorillo and Gary, 2010: CAR-05 Deck Building, ECO08 Always Available Purchase Asgard, Zizzi, 2012: WPL-03 Acquiring and Losing Workers Assault of the Giants, Parks, 2017: ACT03 Action Retrieval, UNC-09 Probability Management Atmosfear, Tanner, 1991: VIC-13 Elapsed Real Time Attack Vector: Tactical, Burnside, Finley, and Valle, 2004: MOV-01 Tessellation, MOV-05 Resource to Move, MOV-09 Impulse Attika, Merkle, 2003: ECO-11 Upgrades AuZtralia, Wallace, 2018: TRN-13 Time Track Ave Caesar, Riedesser, 1989: VIC-07 Race, MOV-01 Tessellation Axis & Allies, Harris, Jr., 1981: ARC-01 Absolute Control, ARC-03 Troop Types, RES02 Stat Check, RES-13 Minimap, STR-03 Team-Based Games Aye, Dark Overlord, Bonifacio, Crosa, Enrico, Ferlito, and Uren, 2005: STR-06 Single Loser Games Azul, Kiesling, 2017: VIC-01 Victory Points from State, VIC-05 Hidden and Exposed Victory Points, VIC-09 Fixed Number of Rounds, VIC-11 Completing Targets B-17: Queen of the Skies, Frank and Shelley, 1981: RES-04 Ratio/Combat Results Table, STR-04 Solo Games Backgammon, Unknown, 3000 bce: MOV-02 Roll and MoveBANG!, Sciarra, 2002: UNC-04 Hidden Roles, VIC-08 Player Elimination Barbarossa, Teuber, 1988: RES-17 Targeted Clues Bärenpark, Walker-Harding, 2017: SET-03 Grid Coverage Baseball Highlights: 2045, Fitzgerald, 2015: CAR-07 Deck Construction, STR04 Solo Games Battle Cry, Borg, 2000: ACT-05 Command Cards Battle Masters, Baker, 1992: TRN-11 Random Turn Order Battleball, Baker, 2003: MOV-07 Different Dice, RES-01 High Number BattleLore, Borg, 2006: ACT-05 Command Cards Battles of Westeros, Kouba, 2010: ACT-13 OncePer-Game Abilities Battlestar Galactica: The Board Game, Konieczka, 2008: ACT-13 Once-Per-Game Abilities, RES-15 Voting, STR-03 Team-Based Games, STR-07 Traitor Games, UNC-04 Hidden Roles, UNC-10 Variable Setup BattleTech, Brown, Leeper, and Weisman, 1985: MOV-04 Movement Points
-
-![[page_587.png]]
 
 ## Page 588
 
 Game Index﻿ Bausack, Zock, 1987: RES-10 Physical Action, RES-25 Stacking and Balancing Beasts of Balance, Buckenham and Fleetwood, 2016: RES-25 Stacking and Balancing Bed, Wed, Dead: A Game of Dirty Decisions, Murray, 2016: UNC-14 Questions and Answers Belfort, Cormier and Lim, 2011: ECO-14 Ownership, WPL-01 Standard Worker Placement, WPL-02 Workers of Differing Types Ben Hur, du Poel, 1987: MOV-05 Resource to Move Best Treehouse Ever, Almes, 2015: CAR-06 Drafting Betrayal at House on the Hill, Daviau, Glassco, McQuilian, Selinker, and Woodruff, 2004: STR-07 Traitor Games Between Two Cities, O’Malley, Pedersen, and Rosset, 2015: RES-26 Neighbor Scope, SET-02 Tile-Laying, STR-04 Solo Games, VIC-20 Highest Lowest Between Two Castles of Mad King Ludwig, O’Malley and Rosset, 2018: RES-26 Neighbor Scope The Big Idea, Ernest, 2000: RES-16 Player Judge Bingo, Unknown: ACT-19 Bingo Bismarck, Roberts and Shaw, 1962: RES-13 Minimap Black Angel, Dujardin, Georges, and Orban, 2019: ACT-21 Slide/Push Blitzkrieg, Pinsky and Shaw, 1965: ARC07 Zone of Control, MOV-01 Tessellation Blockhead!, D’Arcey, 1952: RES-25 Stacking and Balancing Blokus, Tavitian, 2000: SET-03 Grid Coverage Blue Lagoon, Knizia, 2018: MOV-13 Chaining, STR-09 Score and Reset Games Bohnanza, Rosenberg, 1997: CAR-04 Card Draw, Limits, and Deck Exhaustion, ECO-20 Resource Queue Bonfire, Feld, 2020: ACT-11 Action Selection Restrictions BONK, Harvey, 2017: STR-09 Score and Reset Games The Bottle Imp, Cornett, 1995: CAR-01 Trick Taking Brass, Wallace, 2007: ECO-05 Income, ECO-07 Loans, ECO-11 Upgrades, SET-04 Network Building Brawl, Ernest, 1999: TRN-07 Real-Time Break the Safe, Uncredited, 2003: VIC-13 Elapsed Real Time Breakout: Normandy, Greenwood and Stahler, 1992: ACT-14 Advantage Token Brew Crafters, Rosset, 2013: WPL-05 Adding and Blocking Buildings Bridge, Vanderbilt, 1908: AUC-17 Bids as Wagers, CAR-01 Trick Taking, TRN-05 Claim Turn Order Brikks, Warsch, 2018: SET-03 Grid Coverage Buck Rogers: Battle for the 25th Century, Grubb, 1988: MOV-22 Multiple Maps, RES13 Minimap C&C Ancients, Napoleonics, etc., Borg, 2006– 2018: ACT-05 Command Cards Cable Car, Henn, 2009: VIC-14 Connections, VIC-16 Finale Cacao, Walker-Harding, 2015: SET-01 Set Valuation Calimala, Lopiano, 2017: ACT-11 Action Selection Restrictions Camel Up, Bogen, 2014: MOV-02 Roll and Move, UNC-01 Betting and Bluffing Camelot, Jolly, 2005: TRN-14 Passed Action Token Can’t Stop, Sackson, 1980: UNC-02 PushYour-Luck, UNC-09 Probability Management Candyland, Abbot, 1949: TRN-01 Fixed Turn Order Captain Sonar, Fraga and Lemonnier, 2016: MOV-24 Hidden Movement, STR03 Team-Based Games, TRN-08 Punctuated Real-Time Car Wars, Irby and Jackson, 1981: MOV-09 Impulse Carcassonne, Wrede, 2000: ACT-22 Matching, ARC-05 Area Parameters, SET-02 Tile-Laying, UNC-07 Unknown Information, VIC-02 Victory Points from Player Actions Cards Against Humanity, Dillon, Dranove, Halpern, Hantoot, Munk, Pinsof, Temkin, and Weinstein, 2009: RES16 Player Judge Careers, Brown, 1955: MOV-01 Tessellation Carson City, Georges, 2009: WPL-05 Adding and Blocking Buildings Cartographers, Aden, 2019: ACT-19 Bingo Castle Dice, Peterschmidt, 2013: ECO-01 Exchanging Castle Panic, De Witt, 2009: STR-05 Semi-Cooperative Games
 
-![[page_588.png]]
-
 ## Page 589
 
 Game Index﻿ Castles of Burgundy, Feld, 2011: VIC-09 Fixed Number of Rounds Catacombs, Amos, Kelsey, and West, 2010: RES10 Physical Action, RES-24 Flicking Catan, Teuber, 1995: CAR-06 Drafting, ECO01 Exchanging, ECO-02 Trading, ECO-05 Income, ECO-11 Upgrades, ECO-12 Random Production, SET01 Set Valuation, SET-04 Network Building, UNC-10 Variable Setup, VIC-03 Temporary and Permanent Victory Points, VIC-07 Race Catch Phrase!, Williamson, 1994: RES-23 Hot Potato, TRN-14 Passed Action Token Catch the Moon, Riffaud and Rodriguez, 2017: RES-25 Stacking and Balancing The Cave of Time, Packard, 1979: ACT-18 Narrative Choice Cave Troll, Jolley, 2002: ARC-03 Troop Types Caveman Curling, Quodbach, 2010: STR-03 Team-Based Games Caverna: The Cave Farmers, Rosenberg, 2013: WPL-03 Acquiring and Losing Workers Caylus, Attia, 2005: ECO-14 Ownership, TRN06 Pass Order, WPL-01 Standard Worker Placement, WPL-05 Adding and Blocking Buildings, WPL-07 Building Actions and Rewards, WPL-08 Turn Order and Resolution Order Celebrity, Unknown: STR-03 Team-Based Games Century: Spice Road, Matsuuchi, 2017: ACT03 Action Retrieval, ECO-01 Exchanging, ECO-15 Contracts, ECO-17 Increase Value of Unchosen Resources, TRN-01 Fixed Turn Order Ceylon, Zinsli and Zinsli, 2018: ACT-08 Follow, CAR-08 Multi-Use Cards Chainsaw Warrior, Hand, 1987: MOV-19 Move Trough Deck Champions of Hara, Barber, VanNest, and Zimmerman, 2018: ACT-03 Action Retrieval Champions of Midgard, Steiness, 2015: UNC08 Hidden Information, WPL-04 Workers-As-Dice Charades, Unknown, early nineteenth century: UNC-06 Communication Limits Charterstone, Stegmaier, 2017: STR-10 Legacy Games Cheat, Unknown: UNC-01 Betting and Bluffing Checkers, Unknown: ARC-06 Force Projection, MOV-01 Tessellation, MOV-03 Pattern Movement, RES-11 Static Capture Chess, Unknown, ∼1200: ARC-06 Force Projection, ECO-11 Upgrades, MOV-01 Tessellation, MOV-03 Pattern Movement, RES-11 Static Capture, STR-01 Competitive Games Chicago Express, Wu, 2007: AUC-02 English Auction, ECO-03 Market, ECO-13 Investment Chinatown, Hartwig, 1999: ECO-02 Trading Chinese Checkers, Monks, 1892: MOV-03 Pattern Movement Choose Your Own Adventure: House of Danger, (Uncredited, 2018): ACT-18 Narrative Choice Chopper Strike, Uncredited, 1976: MOV-01 Tessellation Churchill, Herman, 2015: VIC-19 Tug of War Chutes and Ladders, See Snakes & Ladders Circle the Wagons, Aramini, Devine, and Kluka, 2017: ACT-20 Layering, CAR-03 Melding Citadels, Faidutti, 2000: ACT-02 Action Drafting, TRN-10 Role Order Civilization, Tresham, 1980: ACT-16 Tech Trees/Tech Tracks/Tech Bonuses, ARC-02 Area Majority/Influence, ECO-02 Trading, ECO-06 Automatic Resource Growth, ECO10 Discounts, RES-09 Alternate Removal, RES-23 Hot Potato, TRN02 Stat Turn Order Clash of Cultures, Marcussen, 2012: ACT-16 Tech Trees/Tech Tracks/Tech Bonuses Cleopatra and the Society of Architects, Cathala and Maublanc, 2006: RES-23 Hot Potato, VIC-08 Player Elimination Climb!, Michaud, 2008: RES-10 Physical Action Clue, Pratt, 1949: MOV-23 Shortcuts, UNC03 Memory, UNC-08 Hidden Information, UNC-12 Deduction Cluzzle, Hamilton, 2004: RES-17 Targeted Clues CO2, Lacerda, 2012: STR-05 Semi-Cooperative Games Coal Baron, Kiesling and Kramer, 2013: WPL05 Adding and Blocking Buildings Coaster Park, Almes, 2017: RES-25 Stacking and Balancing
-
-![[page_589.png]]
 
 ## Page 590
 
 Game Index﻿ Cockroach Poker, Zeimet, 2004: STR-06 Single Loser Games, UNC-01 Betting and Bluffing Cockroach Salad, Zeimet, 2007: ACT-22 Matching Codenames, Chvátil, 2015: VIC-02 Victory Points from Player Actions, UNC-12 Deduction Coimbra, Brasini and Gigli, 2018: ACT-02 Action Drafting Coloretto, Schacht, 2003: SET-05 Combo Abilities Colossal Arena, Knizia, 1997: UNC-11 Hidden Control Colt Express, Raimbault, 2014: ACT-06 Action Queue Combat Commander: Europe, Jensen, 2006: ACT-05 Command Cards, CAR-08 Multi-Use Cards Command & Colors, Borg, 2006: ARC-03 Troop Types, RES-05 Die Icons Conan, Henry, Bauza, Bernard, Cathala, Croc, Maublanc, and Pouchain, 2016: STR-03 Team-Based Games Concept, Beaujannot and Rivoliet, 2013: ACT-23 Drawing Concordia, Gerdts, 2013: ACT-03 Action Retrieval, ACT-10 Rondel, ECO-01 Exchanging, ECO-03 Markets, SET04 Network Building, VIC-06 EndGame Bonuses, VIC-11 Completing Targets Conquest of the Empire, Harris, Jr., 1984: ARC05 Area Parameters Conspiracy, Solomon, 1973: UNC-11 Hidden Control Container, Delonge and Ewert, 2007: ECO-05 Income, ECO-07 Loans Copycat, Friese, 2012: WPL-01 Standard Worker Placement Core Worlds, Parks, 2011: ECO-04 Delayed Purchase, UNC-09 Probability Management Core Worlds: Galactic Orders, Parks, 2012: ACT17 Events Cosmic Encounter, Eberle, Kittredge, Norton, and Olatka, 1977: ACT-12 Variable Player Powers, ECO-18 Negotiation, ECO-19 Alliances, RES-01 High Number, RES-08 Prisoner’s Dilemma, UNC-06 Communication Limits Cosmic Kaboom, Loomis, 2016: RES-24 Flicking Cosmic Wimpout, Swilling, 1975: RES-21 Rerolling and Locking Cottage Garden, Rosenberg, 2016: SET-03 Grid Coverage Coup, Tahta, 2012: UNC-01 Betting and Bluffing, UNC-04 Hidden Roles, VIC-08 Player Elimination Crazy Eights, Unknown: ACT-22 Matching Crazy Karts, Perret, 2016: UNC-06 Communication Limits Critical Mass, Chang, 2018: RES-20 Action Speed Crokinole, Unknown, before 1876: AUC-14 Dexterity Auction, RES-24 Flicking Crossbows & Catapults, Frigard and Sala, 1983: RES-24 Flicking Crude: The Oil Game, St. Laurent, 1974: ECO-03 Market, ECO-12 Random Production, RES-26 Neighbor Scope Cry Havoc, Rodiek, Oracz, and Walczak, 2016: RES-14 Force Commitment Cryptic, Duncan and Veevers, 2018: UNC-12 Deduction Custom Heroes, Clair, 2017: CAR-02 Ladder Climbing Cutthroat Caverns, Covert, 2007: RES-22 Kill Steal Cyclades, Cathala and Maublanc, 2009: AUC-06 Constrained Bidding, AUC-15 Fixed Placement Dai Senso!, Emrich, Powell, and Vasta, 2011: ARC-03 Troop Types Dark Moon, Derrick, 2011: UNC-04: Hidden Roles Darkover, Eberle, Kittredge, and Olatka, 1979: RES-07 Rock, Paper, Scissors Dart Wars, Reymond, 2006: RES-10 Physical Action Darter, Byrne and Conkey, 2004: MOV-14 Bias Das Letzte Paradies, Knizia, 1993: AUC-09 Second-Bid Auction Das Regeln Wir Schon, Schmiel, 1994: RES-15 Voting Daytona 500, Kramer, 1990: MOV-15 Move Multiple Units Dead Last, Grosso and Patton, 2016: RES-07 Prisoner’s Dilemma Dead of Winter: A Crossroads Game, Gilmour and Vega, 2014: ACT-18 Narrative Choice, STR-07 Traitor Games, STR-08 Scenario/Mission/Campaign Games, TRN-04 Progressive Turn Order
 
-![[page_590.png]]
-
 ## Page 591
 
 Game Index﻿ Deckscape, Chiachierra and Sorrentino, 2017: STR-08 Scenario/Mission/Campaign Games Decrypto, Dagenais-Lesperance, 2018: RES-17 Targeted Clues, UNC-12 Deduction Defenders of the Realm, Launius, 2010: STR-05 Semi-Cooperative Games Democrazy, Faidutti, 2000: RES-15 Voting Demon’s Run, Matheny, 1981: MOV-14 Bias Descent: Journeys in the Dark, (Second Edition) (Clark, Konieczka, Sadler, and Wilson, 2012) Descent: Journeys in the Dark, Wilson, 2005: MOV-16 Map Addition, RES-01 High Number, RES-05 Die Icons, STR-03 Team-Based Games Detroit-Cleveland Grand Prix, Kramer, 1996: MOV-15 Moving Multiple Units Deus, Dujardin, 2014: CAR-04 Card Draw, Limits and Deck Exhaustion Diamonds, Fitzgerald, 2014: CAR-01 Trick Taking, CAR-04 Card Draw, Limits, and Deck Exhaustion Die Macher, Schmiel, 1986: VIC-09 Fixed Number of Rounds Die Speicherstadt, Feld, 2010: AUC-16 Dutch Priority Auction Dimension, Luchau, 2014: VIC-06 End Game Bonuses Diner, O’Malley, 2014: TRN-14 Passed Action Token Diplomacy, Calhamer, 1959: ARC-01 Absolute Control, ECO-18 Negotiation, MOV-01 Tessellation, RES-08 Prisoner’s Dilemma, TRN-09 Simultaneous Action Selection Diskwars, Gelle, Hardy, Jolly, and Petersen, 1999: MOV-20 Movement Template, RES-10 Physical Action Divine Right, Rahman and Rahman, 1979: ARC-01 Absolute Control Dixit, Roubira, 2008: RES-17 Targeted Clues Dominant Species, Jensen, 2010: ARC-03 Troop Types Dominion, Vaccarino, 2008: ECO-04 Delayed Purchase, ECO-08 Always Available Purchase, UNC-09 Probability Management, UNC-10 Variable Setup, VIC-10 Exhausting Resources Dominion and Expansions, Vaccarino, 2008: CAR-05 Deck Building Dominoes, Unknown: ACT-22 Matching Don’t Break the Ice, Uncredited, 1965: RES-10 Physical Action Don’t Tip the Waiter, Collicott, 2014: RES-25 Stacking and Balancing Down with the King, Rahman and Rahman, 1981: RES-04 Ratio/Combat Results Table Downfall of Pompeii, Wrede, 2004: MOV-12 Mancala Downforce, Daviau, Jacobson, and Kramer, 2017: MOV-01 Tessellation, MOV-15 Moving Multiple Units Dracula’s Feast, Hayward, 2017: UNC-04 Hidden Roles The Dragon & Flagon, Engelstein, Engelstein, and Engelstein, 2016: ACT06 Action Queue, MOV-10 Programmed Movement, TRN-13 Time Track Dragon Castle, Hach, Ricci, and Silva, 2017: ACT-20 Layering Dragon Dice, Smith, 1995: RES-05 Die Icons Dragon Island, Fitzgerald, 2017: MOV-16 Map Addition Dragon’s Gold, Faidutti, 2001: ECO-13 Investment Drakon, Jolly, 2001: ACT-13 Once-Per-Game Abilities Draughts, See Checkers Dream Factory, Knizia, 2000: AUC-12 Closed Economy Auction, ECO-05 Income Dropzone Commander, Lewis, 2012: MOV-06 Measurement duck! duck! Go!, Nunn, 2008: MOV-10 Programmed Movement Duel in the Dark, de Pedro, 2007: MOV-24 Hidden Movement The Duke, Holcomb and Mclaughlin, 2013: MOV-03 Pattern Movement Dune, Eberle, Kittredge, and Olatka, 1979: ACT-12 Variable Player Powers, AUC-04 Sealed-Bid Auction, ECO-19 Alliances, MOV-18 Map Deformation, RES-14 Force Commitment, STR-03 Team-Based Games, UNC-01 Betting and Bluffing, VIC-11 Completing Targets Dungeon Fighter, Buonfino, Silva, and Sorrentino, 2011: RES-10 Physical Action Dungeon Lords, Chvátil, 2008: ACT-02 Action Drafting Dungeon Petz, Chvátil, 2011 Dungeon Run, Bistro, 2011: RES-22 Kill Steal Dungeon Twister, Boelinger, 2004: MOV-18 Map Deformation
-
-![[page_591.png]]
 
 ## Page 592
 
 Game Index﻿ Dungeons & Dragons, Arneson and Gygax, 1977 ACT-18 Narrative Choice, RES-02 Stat Check, RES-03 Critical Hits and Failures Dungeoneer, Denmark, 2003: MOV-23 Shortcuts Duplicate Bridge, Vanderbilt, 1908: ACT-19 Bingo Dystopian Wars, Fawcett, Flack, Glover, Padfield, Sammarco, and Sinclair, 2010: RES03 Critical Hits and Failures Eclipse, Tahkokallio, 2011: ACT-16 Tech Trees/ Tech Tracks/Tech Bonuses, ECO-05 Income, MOV-16 Map Addition, RES-05 Die Icons, STR-03 TeamBased Games, UNC-07 Unknown Information, VIC-02 Victory Points from Player Actions Eclipse (rule variant), Tahkokallio, 2011: TRN14 Passed Action Token Games Eggs & Empire, Pinchback and Riddle, 2014: AUC-10 Selection Order Bid, AUC13 Reverse Auction Egizia, Acchittocca, Brasini, Gigli, Luperto, and Tinto, 2009: WPL-05 Adding and Blocking Buildings Eight-Minute Empire: Legends, Laukat, 2013: ARC-04 Territories and Regions El Grande, Kramer and Ulrich, 1995: ARC-02 Area Majority/Influence, ARC-05 Area Parameters, AUC-11 Multiple Lot Auction, MOV-01 Tessellation, TRN-03 Bid Turn Order, UNC-03 Memory, VIC-01 Victory Points from Game State Elfenland, Moon, 1998: MOV-05 Resource to Move Elementos, Katz, 2015: ARC-06 Force Projection Eleusis, Abbott, 1956: UNC-13 Induction Eminent Domain, Jaffee, 2011: ACT-08 Follow, CAR-05 Deck Building Empire Builder, Bromley and Fawcett, 1982: ACT-17 Events, ECO-14 Ownership, ECO-15 Contracts, MOV-04 Movement Points, SET-04 Network Building, VIC-04 Victory Points as Resource, VIC-07 Race, VIC-14 Connections Empires in Arms, Pinder and Rowland, 1983: ECO-19 Alliances Empires of the Void II, Laukat, 2018: ACT-04 Action/Event Escape from Colditz, Brechin, Degas, and Reid, 1973: VIC-13 Elapsed Real Time Escape: The Curse of the Temple, Ostby, 2012: MOV-16 Map Addition, RES-21 Rerolling and Locking, TRN-07 Real-Time, VIC-13 Elapsed Real Time Ethnos, Mori, 2017: SET-01 Set Valuation, VIC01 Victory Points from Game State Euphoria: Build A Better Dystopia, Stegmaier and Stone, 2013: WPL-02 Workers of Differing Types, WPL-03 Acquiring and Losing Workers, WPL-05 Adding and Blocking Buildings Europe Engulfed, Evans and Young, 2003: RES02 Stat Check Evo, Keyaerts, 2001: ACT-17 Events Evolution: The Beginning, Crapuchetts, 2016: CAR-04 Card Draw, Limits, and Deck Exhaustion Exit: The Game, Brand and Brand, 2016: STR02 Cooperative Games, STR-08 Scenario/Mission/Campaign Games, VIC-13 Elapsed Real Time The Expanse Board Game, Engelstein, 2017: ACT-04 Action/Event, ACT-15 Gating and Unlocking, TRN-01 Fixed Turn Order, VIC-04 Victory Points as a Resource, VIC-12 Fixed Number of Events, VIC-18 Catch the Leader Expedition, Kramer, 1996: MOV-13 Chaining, RES-11 Static Capture Exploding Kittens, Inman, Lee, and Small, 2015: RES-23 Hot Potato Fabled Fruit, Friese, 2016: STR-10 Legacy Games, WPL-06 Single Workers, WPL-07 Building Actions and Rewards Factory Fun, van Moorsel, 2006: ECO-01 Exchanging Fairy Tale, Nakamura, 2004: CAR-06 Drafting A Fake Artist Goes To New York, Sasaki, 2012: ACT-23 Drawing, UNC-05 Roles with Asymmetric Information Falling, Ernest, 1998: RES-23 Hot Potato, TRN-07 Real-Time Fantasy Business, Boelinger, 2002: RES-08 Prisoner’s Dilemma Fantasy Sports Auctions, Unknown: AUC-03 Turn Order Until Pass Auction Favor of the Pharaoh, Lehmann, 2015: UNC-02 Push-Your-Luck A Feast for Odin, Rosenberg, 2016: SET-03 Grid Coverage
 
-![[page_592.png]]
-
 ## Page 593
 
 Game Index﻿ Feudum, Swanson, 2018: ACT-01 Action Points Fiji, Friese, 2006: AUC-04 Sealed-Bid Auction Finca, Sentker and zur Linde, 2009: ACT-10 Rondel, ACT-13 Once-Per-Game Abilities, MOV-12 Mancala Order First Class: All Aboard the Orient Express, Ohley, 2016: TRN-05 Claim Turn Order Fische Fluppen Frikadellen, Friese, 2002: MOV22 Multiple Maps Fist of Dragonstones, Faidutti and Schacht, 2002: AUC-04 Sealed-Bid Auction FITS, Knizia, 2009: ACT-19 Bingo, SET-03 Grid Coverage Flash Point: Fire Rescue, Lanzig, 2011: STR-04 Solo Games Movement Flick ‘em Up, Beaujannot and Monpertuis, 2015: RES-10 Physical Action, RES-24 Flicking Flip City, Chen, 2014: ECO-11 Upgrades Flip Ships, Klenko, 2017: RES-10 Physical Action, RES-24 Flicking The Fog of War, Engelstein, 2016: ACT-14 Advantage Token, VIC-15 Circuit Breaker/Sudden Death Fold-it, Goh, 2016: ACT-20 Layering For Sale, Dorra, 1997: AUC-10 Selection Order Bid Forbidden Island, Leacock, 2010: ACT-01 Action Points, CAR-04 Card Draw, Limits, and Deck Exhaustion Forbidden Stars, Bailey, Kniffen, and Konieczka, 2015: ACT-09 Order Counters Formula De, Lavauer and Randall, 1991: MOV04 Movement Points, MOV-07 Different Dice, UNC-02 Push-YourLuck, VIC-07 Race Formula Motor Racing, Knizia, 1995: MOV-11 Relative Position Fortress America, Uncredited, 1986: RES-02 Stat Check Forum Trajanum, Feld, 2018: ACT-11 Action Selection Restrictions France 1944: The Allied Crusade in Europe, Herman, 1986: RES-04 Ratio/ Combat Results Table Counters, TRN-06 Pass Order, WPL-05 Adding and Blocking Buildings, WPL-08 Turn Order and Resolution Order Frank’s Zoo, Matthäus and Nestel, 1999: RES07 Rock, Paper, Scissors French Toast, Hayward, 2021: UNC-12 Deduction Fresh Fish, Friese, 2014: AUC-11 Multiple-Lot Auction Friday, Friese, 2011: STR-04 Solo Games Furnace, Lashin, 2021: AUC-18 Auction Compensation, RES-24 Flicking The Fury of Dracula, Hand, 1987: MOV-24 Hidden Movement FUSE, Klenko, 2015: STR-02 Cooperative, VIC-13 Elapsed Real Time Galactic Destiny, Mauro, O’Maoileoin, Pulis, and Pulis, 2007: RES-15 Voting Galaxy Trucker, Chvátil, 2007: CAR-07 Deck Construction, MOV-11 Relative Position, SET-02 Tile-Laying, VIC01 Victory Points from Game State The Game, Benndorf, 2015: UNC-06 Communication Limits The Gallerist, Lacerda, 2015: WPL-06 Single Workers The Game, Benndorf, 2015: ACT-22 Matching A Game of Trones, Petersen and Wilson, 2003: ACT-09 Order Counters, ACT-14 Advantage Token, AUC04 Sealed Bid Auction, AUC-13 Reverse Auction, AUC-18 Auction Compensation, ECO-18 Negotiation, RES-18 Tie-Breakers, TRN-03 Bid Turn Order, TRN-09 Simultaneous Action Selection Ganz schön clever, Warsch, 2018: STR-04 Solo Games Geography, Unknown: ACT-22 Matching Get Bit!, Chalker, 2007: MOV-11 Relative Position Get the Goods, Ado and Moon, 1996: ECO-13 Investment, VIC-12 Fixed Number of Events Gettysburg, Roberts, 1958: ARC-07 Zone of Control, RES-04 Ratio/Combat Results Table Ghost Chase, Haferkamp, 2001: MOV-24 Hidden Movement Ghost Fightin’ Treasure Hunters, Yu, 2013: VIC10 Exhausting Resources Gizmos, Walker-Harding, 2018: ECO-01 Exchanging Glass Road, Rosenberg, 2013: ECO-01 Exchanging Glen More, Cramer, 2010: TRN-13 Time Track
-
-![[page_593.png]]
 
 ## Page 594
 
 Game Index﻿ Glenn Drover’s Empires: Galactic Rebellion, Drover, 2016: ARC-03 Troop Types, WPL-02 Workers of Differing Types Global Mogul, Crenshaw, 2013: ECO-05 Income Gloom, Baker, 2005: ACT-20 Layering Gloomhaven, Childres, 2017: ACT-03 Action Retrieval, CAR-05 Deck Building, CAR-08 Multi-Use Cards Glory to Rome, Chudyk, 2005: ACT-08 Follow, CAR-08 Multi-Use Cards, SET-05 Combo Abilities Go, Unknown, 2200 bce: MOV-01 Tessellation, RES-12 Enclosure, TRN-01 Fixed Turn Order, VIC-01 Victory Points from Game State, VIC-02 Victory Points from Player Actions Go Fish, Unknown: CAR-03 Melding, UNC-14 Questions and Answers Goa, Dorn, 2004: ACT-11 Action Selection Restrictions, ECO-15 Contracts Going, Going, GONE!, Nicholson, 2013: AUC14 Dexterity Auction Gravwell: Escape from the 9th Dimension, Young, 2013: MOV-14 Bias The Great Dalmuti, Garfield, 1995: CAR-02 Ladder Climbing Greed Incorporated, Doumen and Wiersinga, 2009: ECO-03 Market, ECO-14 Ownership Guardians, Flores, 2018: VIC-19 Tug of War Guess Who?, Coster and Coster, 1979: UNC-12 Deduction Guilds of London, Boydell, 2016: VIC-09 Fixed Number of Rounds Gulo Gulo, Granau, Kramer, and Raggan, 2003: RES-10 Physical Action Guillotine, Peterson, 1998: ECO-20 Resource Queue, MOV-11 Relative Position The Guns of August, Beyma and Davis, 1981: RES-04 Ratio/Combat Results Table Gunslinger, Hamblen, 1982: ACT-06 Action Queue Haggis, Ross, 2010: CAR-02 Ladder Climbing Hanabi, Bauza, 2010: STR-02 Cooperative Games, UNC-03 Memory, UNC-06 Communication Limits, UNC-12 Deduction, VIC-21 Ordering Hannibal, Bauza, 2010: RES-06 Card Play Hannibal: Rome vs Carthage, Simonitch, 1996: ACT-04 Action/Event Hansa Teutonica, Steding, 2009: SET-04 Network Building Harbour, Almes, 2015: AUC-09 Second-Bid Auction Hare & Tortoise, Parlett, 1973: MOV-05 Resource to Move, VIC-07 Race Harry Potter: Hogwarts Battle, Forrest-Pruzan Creative, Mandell, and Wolf, 2016: STR-10 Legacy Games Headbanz, Glimne and Strandberg, 1991: UNC-05 Roles with Asymmetric Information Hearthstone, Donais and Sakomoto, 2014: ECO08 Always Available Purchase Hearts, Unknown, 1850: AUC-13 Reverse Auction, TRN-05 Claim Turn Order, VIC-15 Circuit Breaker/ Sudden Death Hecatomb, Elliott and Tweet, 2005: ACT-20 Layering Heroes of Land, Air & Sea, Almes, 2018: ARC05 Area Parameters Hey, That’s My Fish!, Cornett and Jakeliunas, 2003: MOV-17 Map Reduction High Rise, Hova, 2019: TRN-13 Time Track High Society, Knizia, 1995: AUC-06 Constrained Bid, AUC-13 Reverse Auction, RES23 Hot Potato, TRN-05 Claim Turn Order, VIC-08 Player Elimination, VIC-12 Fixed Number of Events Hive, Yianni, 2001: ARC-06 Force Projection, MOV-21 Pieces as Map, STR-09 Score-and-Reset Games Hoax, Eberle, Horn Jr., Kittredge, and Olatka, 1981: RES-15 Voting Hoity Toity, Teuber, 1991: RES-07 Rock, Paper, Scissors; RES-08 Prisoner’s Dilemma Hol’s Der Geier (Raj), Randolph, 1988: AUC-05 Sealed Bid with Cancellation Honey Buzz, Salomon, 2020: ACT-11 Action Selection Restrictions Honshu, Malmioja, 2016: CAR-03 Melding Horrified, Uncredited, 2019: CAR-09 Tags Hostage Negotiator, Porfirio, 2015: STR-04 Solo Games Hot Potato, Unknown, 1800’s: TRN-14 Passed Action Token A House Divided, Chadwick and Emrich, 1981: MOV-01 Tessellation The Hunger Games: District 12 Strategy Game, Guild, Kinsella, and Parks, 2012: VIC-08 Player Elimination Hunt for the Ring, Maggi, Mari, and Nepitello, 2017: STR-03 Team-Based Games, UNC-12 Deduction
 
-![[page_594.png]]
-
 ## Page 595
 
 Game Index﻿ I’m the Boss, Sackson, 1994: ECO-18 Negotiation ICECOOL, Gomez, 2016: RES-24 Flicking Imagine, Fujita, Nakashima, Ohki, Oikawa, 2015: ACT-23 Drawing Imperial, Gerdts, 2006: ACT-10 Rondel, ECO14 Ownership Impulse, Chudyk, 2013: ACT-07 Shared Action Queue Incan Gold, Faidutti and Moon, 2005: MOV19 Move Trough Deck, RES-08 Prisoner’s Dilemma, STR-09 Score- and-Reset Games, TRN-09 Simultaneous Action Selection, UNC-02 Push-Your-Luck, VIC-01 Victory Points from Game State Infinity, Rodriguez, 2005: MOV-06 Measurement, RES-02 Stat Check Ingenious, Knizia, 2004: VIC-20 Highest Lowest Inis, Martinez, 2016: ARC-02 Area Majority/ Influence, RES-09 Alternate Removal Innovation, Chudyk, 2010: CAR-03 Melding Insider, Kwaji, Okano, Shinma, and Itoh, 2016: UNC-05 Roles with Asymmetric Information Intrigue, Dorra, 1994: ECO-16 Bribery, ECO-18 Negotiation Iron Dragon, Bromley and Wham, 1994: MOV22 Multiple Maps Isle of Skye: From Chieftain to King, Pelikan and Pfister, 2015: SET-02 Tile-Laying Isolation, Kienitz, 1972: MOV-17 Map Reduction Israeli Air Force Leader, Verssen and Verssen, 2017: CAR-07 Deck Construction Istanbul, Dorn, 2014: WPL-06 Single Workers, WPL-08 Turn Order and Resolution Order Jenga, Scott, 1983: RES-10 Physical Action, RES-25 Stacking and Balancing, STR-06 Single Loser Games Jórvík, Feld, 2016: AUC-16 Dutch Priority Jungle Speed, Vuarchex and Yakovenko, 1997: ACT-22 Matching, RES-10 Physical Action Junk Art, Cormier and Lim, 2016: RES-10 Physical Action, RES-25 Stacking and Balancing Junta, Goldberg, Grossman, Marsh, Marsh, Tsao, and Vrtis, 1978: RES-15 Voting Kabuto Sumo, Miller, 2021: ACT-21 Slide / Push Kamasutra, Faidutti, 2000: RES-10 Physical Action Kanban, Lacerda, 2014: WPL-06 Single Workers Kapitän Wackelpudding, McGuire and McGuire, 1994: RES-25 Stacking and Balancing Karuba, Dorn, 2013: UNC-07 Unknown Information Kemet, Bariot and Montiage, 2012: ACT-01 Action Points, ACT-11 Action Selection Restrictions, ACT-16 Tech Trees/Tech Tracks/Tech Bonuses, ARC-03 Troop Types, RES-06 Card Play, UNC-01 Betting and Bluffing, VIC-02 Victory Points from Actions, VIC-03 Temporary and Permanent Victory Points, VIC-07 Race Games Kepler, Bariot and Montiage, 2012: TRN-04 Progressive Turn Order Ker-Plunk, Goldfarb and Soriano, 1967: RES-10 Physical Games Keydom, Breese, 1998: Worker Placement Introduction Keyflower, Breese, 2012: Worker Placement Introduction Keyforge: Call of the Archons, Garfield, 2018: ACT-11 Action Selection Restrictions Khronos, Urbon and Vialla, 2006: MOV-22 Multiple Maps Killer Bunnies and the Quest for the Magic Carrot, Bellinger, 2002: ACT-06 Action Queue, VIC-16 Finale King of Tokyo, Garfield, 2011: ARC-05 Area Parameters, RES-21 Rerolling and Locking, UNC-02 Push-Your-Luck, UNC-07 Unknown Information, VIC-01 Victory Points from Game State, VIC-17 King of the Hill Kingdom of Solomon, duBarry, 2012: WPL-05 Adding and Blocking Buildings, WPL-07 Building Actions and Rewards Kingdomino, Cathala, 2016: CAR-06 Drafting, SET-02 Tile-Laying Kingsburg, Chiarvesio and Iennaco, 2007: STR‑05 Semi-Cooperative Games, UNC-08 Hidden Information, UNC-09 Probability Management, WPL-04 Workers-As-Dice KLASK, Bertelsen, 2014: STR-09 Score-andReset Games Klondike Solitaire, Unknown, 1783: ACT-20 Layering, VIC-21 Ordering
-
-![[page_595.png]]
 
 ## Page 596
 
 Game Index﻿ Kodama Forest, Iglesias and Riley, 2020: RES-26 Neighbor Scope Kolejka, Madaj, 2011: ECO-20 Resource Queue Kraftwagen, Cramer, 2015: ACT-07 Shared Action Queue Kremlin, Hostettler, 1986: UNC-11 Hidden Control La Granja, Keller and Odendahl, 2014: ACT-02 Action Drafting, CAR-08 Multi-Use Cards Last Will, Suchy, 2011: WPL-03 Acquiring and Losing Workers, WPL-08 Turn Order and Resolution Order Latice, Vincent, 2015: SET-02 Tile-Laying Lazer Ryderz, Amato and Kline, 2017: MOV-13 Chaining, MOV-20 Movement Template Le Havre, Rosenberg, 2008: ECO-14 Ownership Legacy of Dragonholt, Valens, Clark, Flanders, Mitsoda, and Spyridis 2017: ACT-18 Narrative Choice, STR-10 Legacy Games Legendary Encounters family of deck-building games, Cichoski and Mandel, 2014: STR-05 Semi-Cooperative Games Leonardo Da Vinci, Acchittocca, Brasini, Gigli, Luperto, and Tinto, 2006: WPL-02 Workers of Differing Types Level 7 [Omega Protocol], Schoonover, 2014: STR-03 Team-Based Games Leverage, Slimp, 1977: RES-25 Stacking and Balancing Liar’s Dice, Unknown, ∼1800: VIC-08 Player Elimination Libertalia, Mori, 2012: RES-18 Tie Breakers, RES-20 Action Speed, TRN-09 Simultaneous Action Selection Liberté, Wallace, 2001: VIC-15 Circuit Breaker/ Sudden Death Light Speed, Ernest and Jolly, 2003: TRN-07 Real-Time, VIC-10 Exhausting Resources Little Devils, Feldkotter, 2012: CAR-01 Trick Taking The Little Prince: Make Me a Planet, Bauza and Cathala, 2013: TRN-04 Progressive Turn Order Loaded Questions, Poses, 1997: UNC-14 Questions and Answers Long Shot, Handy, 2009: MOV-02 Roll and Move, MOV-15 Move Multiple Units Lord of the Rings, Knizia, 2000: STR-02 Cooperative Games, VIC-07 Race Lord of the Rings: The Card Game, French, 2011: STR-04 Solo Games Lord of the Rings: The Confrontation, Knizia, 2002: UNC-03 Memory, UNC-12 Deduction Lords of Creation, Wallace, 1993: MOV-01 Tessellation Lords of Waterdeep, Lee and Tompson, 2012: ACT-15 Gating and Unlocking, CAR-06 Drafting, ECO-14 Ownership, VIC-02 Victory Points from Player Actions, WPL-01 Standard Worker Placement, WPL03 Acquiring and Losing Workers, WPL-05 Adding and Blocking Buildings, WPL-08 Turn Order and Resolution Order Lotus, Goddard and Goddard, 2016: ACT-20 Layering, CAR-03 Melding Love Letter, Kanai, 2012: UNC-08 Hidden Information, VIC-08 Player Elimination M.U.L.E., Berry, 1983: AUC-14 Dexterity Auction Machi Koro, Suganuma, 2012: ECO-12 Random Production, UNC-09 Probability Management Maelstrom, Hardy, Jolly, and Petersen, 2001: MOV-21 Pieces as Map Mage Knight Board Game, Chvátil, 2011: STR04 Solo Games Magic: The Gathering, Garfield, 1993: CAR‑06 Drafting, CAR-07 Deck Construction, CAR-09 Tags, RES‑01 High Number, RES-06 Card Play, RES-20 Action Speed, SET-05 Combo Abilities, TRN-17 Interrupts The Magic Labyrinth, Baumann, 2009: UNC-03 Memory Magic Maze, Lapp, 2017: STR-02 Cooperative Games Magic Money, Hiwiller, 2020: AUC-04 Sealed Bid Auction Mahjong, Unknown, ~1850: CAR-03 Melding Maiden’s Quest, Shannon, 2018: ECO-11 Upgrades, MOV-19 Move Trough Deck Majesty: For the Realm, Andre, 2017: AUC-08 Dutch Auction Major General: Duel of Time, Liu, Moorman, Yeong, and Zhao, 2017: ACT-07 Shared Action Queue
 
-![[page_596.png]]
-
 ## Page 597
 
 Game Index﻿ Malifaux, Caroland, Johns, and Weber, 2009: RES-03 Critical Hits and Failures Mancala, Unknown, 700: MOV-12 Mancala The Manhattan Project, Tibbetts, 2012: WPL01 Standard Worker Placement, WPL-02 Workers of Differing Types, WPL-05 Adding and Blocking Buildings, WPL-08 Turn Order and Resolution Order Manila, Delonge, 2005: UNC-01 Betting and Bluffing Manitoba, Conzadori and Pranzo, 2018: ACT-11 Action Selection Restrictions Mansions of Madness, Koneisczka, 2011: STR-02 Cooperative Games, STR-03 TeamBased Games Mao, Unknown: UNC-13 Induction Marracash, Dorra, 1996: ECO-20 Resource Queue Mars Open: Tabletop Golf, Hoyle, 2018: RES-24 Flicking Mascarade, Faidutti, 2013: UNC-04 Hidden Roles Master of Renaissance: Lorenzo il Magnifico – The Card Game, Luciano and Mangone, 2019: ACT-21 Slide / Push Master of the Galaxy, Bokarev and Seleznev, 2018: MOV-01 Tessellation Mastermind, Meirowitz, 1971: UNC-12 Deduction Mechs vs. Minions, Cantrell, Ernst, Librande, Saraswat, and Tiras, 2016: ACT-06 Action Queue, ACT-15 Gating and Unlocking, STR-02 Cooperative Games, STR-08 Scenario/Mission/ Campaign Games Medici, Knizia, 1995: AUC-07 Once-Arond Auction Medieval Academy, Poncin, 2014: CAR-06 Drafting Meeple Circus, Millet, 2017: RES-10 Physical Action Melee/Wizard, Jackson, 1977: MOV-04 Movement Points MegaCity Oceania, Draper and Fox, 2019: RES25 Stacking and Balancing Memoarrr!, Bortolini, 2017: UNC-03 Memory Memoir ’44, Borg, 2004: ACT-05 Command Cards, ARC-05 Area Parameters, CAR-04 Card Draw, Limits, and Deck Exhaustion, RES-05 Die Icons, STR-08 Scenario/Mission/Campaign Games Memory, Unknown, 1959: UNC-03 Memory Menara, Richtberg, 2018: RES-25 Stacking and Balancing Merchants of Amsterdam, Knizia, 2000: AUC-08 Dutch Auction, TRN-08 Punctuated Real-Time Mice and Mystics, Hawthorne, 2012: STR-02 Cooperative Games Mille Bornes, Dujardin, 1954: TRN-17 Interrupts The Mind, Warsch, 2018: UNC-01 Betting and Bluffing, UNC-06 Communication Limits, VIC-21 Ordering Mind MGMT: The Psychic Espionage “Game”, Cormier and Lim, 2021: MOV-24 Hidden Movement Mint Works, Blaske, 2017: WPL-01 Standard Worker Placement Mississippi Queen, Hodel, 1997: MOV-05 Resource to Move, MOV-16 Map Addition Modern Art, Knizia, 1992: AUC-02 English Auction, AUC-07 Once-Around Auction Monopoly, Darrow and Magie, 1933: ACT-17 Events, AUC-01 Open Auction, ECO-05 Income, ECO-07 Loans, ECO-11 Upgrades, MOV-01 Tessellation, MOV-02 Roll and Move, STR-01 Competitive Games, TRN-01 Fixed Turn Order, TRN16 Lose a Turn, VIC-08 Player Elimination Monsters Menace America, Connors and Knight, 2005: VIC-16 Finale Morels, Povis, 2012: AUC-08 Dutch Auction Mottainai, Chudyk, 2015: ACT-07 Shared Action Queue, ACT-08 Follow, SET05 Combo Abilities Mow Money, Saunders, 2016: ECO-15 Contracts Mu, Matthäus and Nestel, 1995: ECO-19 Alliances Mush, Moon, 1994: MOV-05 Resource to Move, MOV-07 Different Dice Mush! Mush!: Snow Tails 2, Lamont and Lamont, 2013: MOV-08 Drift, VIC-07 Race The Mushroom Eaters, Hayden, 2013: MOV-16 Map Addition Mysterium, Nevskiy and Sidorenko, 2015: UNC-05 Roles with Asymmetric Information, UNC-06 Communication Limits, UNC-12 Deduction
-
-![[page_597.png]]
 
 ## Page 598
 
 Game Index﻿ Mystery Rummy: Jack the Ripper, Fitzgerald, 1998: CAR-04 Card Draw, Limits, and Deck Exhaustion Mystic Vale, Clair, 2016: ACT-20 Layering, ECO-11 Upgrades, UNC-02 Push-Your-Luck Mythology, Peek, 1980: UNC-11 Hidden Control Navegador, Gerdts, 2010: ACT-10 Rondel Navia Dratp, Yamazaki, 2004: MOV-03 Pattern Movement Near and Far, Laukat, 2017: STR-08 Scenario/ Mission/Campaign Games The Networks, Hova, 2016: CAR-06 Drafting, TRN-06 Pass Order New Amsterdam, Allers, 2012: AUC-07 OnceAround Auction New York Slice, Allers, 2017: ECO-09 I Cut, You Choose Nexus Ops, Cantino and Kimball, 2005: ARC03 Troop Types, ARC-05 Area Parameters, RES-02 Stat Check Mechanism, VIC-02 Victory Points from Actions, VIC-17 King of the Hill Niagara, Liesching, 2004: ACT-21 Slide / Push, MOV-14 Bias Nightfall, Gregg, 2011: ACT-22 Matching Nippon, Sentieiro and Soledade, 2015: ECO-05 Income NMBR9, Wichman, 2017: SET-03 Grid Coverage No Tanks!, Gimmler, 2004: AUC-12 Closed Economy, AUC-13 Reverse Auction Nobody But Us Chickens, Nunn, 2003: RES-07 Rock, Paper, Scissors Noria, Wagner, 2017: ACT-11 Action Selection Restrictions The Normandy Campaign, Chadwick, 1983: MOV-24 Hidden Movement Nothing Personal, Avery and Vasel, 2013: UNC11 Hidden Control Nuclear War, Malewicki, 1965: ACT-06 Action Queue, VIC-08 Player Elimination Number 9, Wichman, 2017: SET-03 Grid Coverage Nuns on the Run, Moyersoen, 2010: ARC-08 Line of Sight Nur Peanuts!, Meister, 2001: MOV-02 Roll and Move Nyctophobia, Stippell, 2018: UNC-05 Roles with Asymmetric Information Oh My Goods!, Pfister, 2015: STR-02 Cooperative Games, UNC-02 Push-Your-Luck Old Maid, Unknown, ∼1700: RES-23 Hot Potato, STR-06 Single Loser Games The Omega Virus, Gray, 1992: MOV-17 Map Reduction, STR-05 Semi-Cooperative Games, VIC-13 Elapsed Real Time One Deck Dungeon, Cieslik, 2016: MOV-19 Move Trough Deck, STR-04 Solo Games One Night Ultimate Werewolf, Alspach and Okui, 2014: UNC-04 Hidden Roles Onirim, Torbey, 2010: STR-04 Solo Games Onitama, Sato, 2014: ARC-06 Force Projection, RES-11 Static Capture Ora et Labora, Rosenberg, 2011: ECO-15 Contracts Orléans, Stockhausen, 2014: ACT-16 Tech Trees/Tech Tracks/Tech Bonuses, SET-05 Combo Abilities, STR02 Cooperative Games, TRN-15 Interleaved vs. Sequential Phases, UNC-09 Probability Management Pack & Stack, Eisenstein, 2008: SET-03 Grid Coverage Pairs, Ernest, Glumpler, and Peterson, 2014: STR-06 Single Loser Games Panamax, d’Orey, Sentieiro, and Soledade, 2014: ACT-21 Slide / Push, MOV-15 Moving Multiple Units Pandemic, Leacock, 2008: ACT-01 Action Points, UNC-07 Unknown Information, VIC-10 Exhausting Resources, VIC-11 Completing Targets, VIC-12 Fixed Number of Events Pandemic family of games, Leacock, 2008: STR02 Cooperative Games, STR-08 Scenario/Mission/Campaign Games Pandemic Legacy: Season 1, Daviau and Leacock, 2015: STR-10 Legacy Games Pantone: The Game, Rogers, 2018: ACT-23 Drawing PanzerBlitz, Dunnigan, 1970: ARC-08 Line of Sight, MOV-01 Tessellation Paperclip Railways, Boydell, 2011: SET-04 Network Building Parcheesi, Unknown, 400: MOV-02 Roll and Move, TRN-01 Fixed Turn Order, VIC-07 Race
 
-![[page_598.png]]
-
 ## Page 599
 
 Game Index﻿ Patchistory, Jung and Kim, 2013, ACT-20 Layering Patchwork, Rosenberg, 2014: ECO-20 Resource Queue, SET-03 Grid Coverage Pathfinder Adventure Card Game, Selinker, Brown, O’Connor, Peterson, and Weidling, 2013: CAR-05 Deck Building, STR-08 Scenario/Mission/ Campaign Games Pax Britannica, Costikyan, 1985: ARC-01 Absolute Control Pax Pamir Second Edition, Wehrle, 2019: AUC08 Dutch Auction The Peloponnesian War, Herman, 1991: STR-04 Solo Games Photosynthesis, Hach, 2017: ARC-06 Force Projection Pick-A-Polar Bear, Landsvogt, 2013: TRN-07 Real-Time Pictionary, Angel, 1985: ACT-23 Drawing, UNC-06 Communication Limits Pick-Up Sticks, Unknown, ~1850: RES-25 Stacking and Balancing Pictomania, Chvátil, 2011: ACT-23 Drawing Pie Face, Uncredited, 1964: RES-10 Physical Action Piece O’ Cake, Allers, 2008: ECO-09 I Cut, You Choose Pikoko, Porter, 2018: UNC-08 Hidden Information Pillars of the Earth, Rieneck and Stadler, 2006: TRN-11 Random Turn Order, WPL08 Turn Order and Resolution Order Pirate and Traveller, Sanderson, 1908: MOV-01 Tessellation Pit, Cayce, Gavitt, and Parker, 1903: ECO02 Trading, TRN-08 Punctuated Real-Time Pit Crew, Engelstein, 2017: TRN-07 Real-Time PitchCar, du Poël, 1995: RES-24 Flicking, STR‑03 Team-Based Games Power Grid, Friese, 2004: AUC-03 Turn Order Until Pass Auction, AUC-18 Auction Compensation, ECO03 Market, SET-04 Network Building, TRN-02 Stat Turn Order, TRN-15 Interleaved vs. Sequential Phases, VIC-04 Victory Points as Resource, VIC-18 Catch the Leader Power Grid: Factory Manager, Friese, 2009: WPL-03 Acquiring and Losing Workers Praetor, Novac, 2014: WPL-02 Workers of Differing Types, WPL-03 Acquiring and Losing Workers President, Unknown: CAR-02 Ladder Climbing Primordial Soup, Matthäus and Nestel, 1997: MOV-14 Bias, VIC-01 Victory Points from Game State The Princes of Florence, Kramer, Ulrich, and Ulrich, 2000: SET-03 Grid Coverage Puerto Rico, Seyfarth, 2002: ACT-02 Action Drafting, ACT-08 Follow Games, ACT-16 Tech Trees/Tech Tracks/ Tech Bonuses, ECO-17 Increase Value of Unchosen Resources, TRN04 Progressive Turn Order Puzzle Strike, Sirlin, 2010: UNC-09 Probability Management Pyramid of Pengqueen, Merkle, 2008: MOV-24 Hidden Movement Pyramid Solitaire, Unknown: ACT-20 Layering QE, Birnbaum, 2019: AUC-04 Sealed-Bid Auction Quadropolis, Gandon, 2016: SET-02 TileLaying, TRN-04 Progressive Turn Order Quao, Rivaldi and Rivaldi, 2007: UNC-13 Induction Quarriors!, Elliott and Lang, 2011: RES-05 Die Icons Quartermaster General, Brody, 2014: MOV-13 Chaining Qwirkle, Ross, 2006: SET-02 Tile-Laying Ra, Knizia, 1999: AUC-06 Constrained Bidding, AUC-12 Closed Economy Auction, UNC-02 Push-Your-Luck Race for the Galaxy, Lehmann, 2007: ACT-02 Action Drafting, CAR-04 Card Draw, Limits and Deck Exhaustion, SET-05 Combo Abilities, TRN10 Role Order, UNC-01 Betting and Bluffing, VIC-06 End-Game Bonuses, VIC-10 Exhausting Resources, VIC-11 Completing Targets Rack-O, Uncredited, 1956: VIC-21 Ordering Raccoon Tycoon (Drover, 2018): AUC-03 Rail Baron, Erickson and Erickson, 1977: ECO14 Ownership, SET-04 Network Building Rail Pass, Green, 2019: VIC-21 Ordering Railroad Ink, Hatch and Silva, 2018: ACT-19 Bingo
-
-![[page_599.png]]
 
 ## Page 600
 
 Game Index﻿ Railroad Tycoon: The Boardgame, Drover and Wallace, 2005: ECO-07 Loans Railway Rivals, Watts, 1984: ECO-14 Ownership Railways of the World, Drover and Wallace, 2005: ECO-07 Loans Ravenous River, Shalev, 2016: STR-09 Scoreand-Reset Games, UNC-04 Hidden Roles The Really Nasty Horse Racing Game, Knock, 1987: MOV-15 Move Multiple Units Red7, Chudyk and Cieslik, 2014: STR-09 Score‑and-Reset Games Redcap Ruckus, Ude, 2021: ACT-21 Slide/Push The Resistance, Eskrisge, 2009: ECO-18 Negotiation, ECO-19 Alliances, RES-15 Voting The Resistance: Avalon, Eskrisge, 2012: UNC-04 Hidden Roles The Republic of Rome, Berthold, Greenwood, and Haines, 1990: ECO-18 Negotiation, RES-15 Voting, STR-05 Semi-Cooperative Games Retreat to Darkmoor, Loomis and Shalev, 2016: ARC-02 Area Majority/Influence, ECO-20 Resource Queue Reversi, Mollet and Waterman, 1883: ARC-02 Area Majority/Influence, RES-12 Enclosure Revolution!, duBarry, 2009: AUC-11 MultipleLot Acution Rex: Final Days of an Empire, Eberle, Goodenoungh, Kitteredge, Konieczka, Olatka, and Petersen, 2012: RES-14 Force Commitment Rhino Hero, Frisco and Strumph, 2011: RES-25 Stacking and Balancing, STR-06 Single-Loser Games, STR-09 Scoreand-Reset Games Richtofen’s War, Reed, 1972: MOV-01 Tessellation Riff-Raff, Cantzler, 2012: RES-25 Stacking and Balancing Rise and Decline of the Tird Reich, Greenwood and Prados, 1974: MOV-04 Movement Points, TRN-02 Stat Turn Order, VIC-15 Circuit Breaker/ Sudden Death Rise of Augustus, Mori, 2013: ACT-19 Bingo Rising Sun, Lang, 2018: RES-14 Force Commitment, RES-18 Tie-Breakers Risk, Lamorisse and Levin, 1959: ARC01 Absolute Control, ARC-04 Territories and Regions, MOV-01 Tessellation, RES-01 High Number, RES-18 Tie-Breakers, STR-01 Competitive Games, VIC-08 Player Elimination Risk Legacy, Daviau and Dupuis, 2011: ACT18 Narrative Choice, ARC-04 Territories and Regions, STR-10 Legacy Games Risk: Star Wars Edition, D’Aloisio, Rucker, and Van Ness, 2015: ACT-05 Command Cards Roadkill, Greenwood and Verssen, 1993: MOV11 Relative Position Roads and Boats, Doumen and Wiersinga, 1999: ECO-01 Exchanging Robinson Crusoe: Adventures on the Cursed Island, Trzewiczek, 2012: ACT-17 Events, STR-04 Solo Games Robo Rally, Garfield, 1994: ACT-06 Action Queue, MOV-10 Programmed Movement, MOV-14 Bias, TRN-09 Simultaneous Action Selection Rock Me Archimedes, Buchanan, 2012: RES-25 Stacking and Balancing Rococo, Cramer, Malz, and Malz, 2013: ECO-03 Market, WPL-01 Standard Worker Placement Roll for the Galaxy, Huang and Lehmann, 2014: UNC-09 Probability Management Roll Trough the Ages: The Iron Age, Lehmann, 2014: UNC-02 Push-Your-Luck Rome: City of Marble, Myers, 2015: SET-02 Tile-Laying Root, Wehrle, 2018: ACT-06 Action Queue, ACT-12 Variable Player Powers, RES19 Dice Selection Rummy, Unknown, ∼1850: CAR-03 Melding, SET-01 Set Valuation Rummikub, Hertzano, 1977: CAR-03 Melding The Russian Campaign, Edwards, 1974: ARC-07 Zone of Control, TRN-15 Interleaved vs. Sequential Phases, VIC-15 Circuit Breaker/Sudden Death Russian Railroads, Ohley and Orgler, 2013: ACT‑16 Tech Trees/Tech Tracks/Tech Bonuses, WPL-03 Acquiring and Losing Workers, WPL-05 Adding and Blocking Buildings
 
-![[page_600.png]]
-
 ## Page 601
 
 Game Index﻿ Saboteur, Moyersoen, 2004: STR-07 Traitor GamesSagrada, Andrews, 2017: UNC-09 Probability Management Salem 1692, Hancock, 2015: UNC-04 Hidden Roles Samurai, Knizia, 1998: RES-12 Enclosure San Marco, Moon and Weissblum, 2001: ECO09 I Cut, You Choose Santa Fe, Moon, 1992: VIC-14 Connections Santiago, Heley and Pelek, 2003: ECO-16 Bribery Say Anything, Crapuchettes and Pillalamarri, 2008: RES-16 Player Judge Scan, Glass, 1970: RES-10 Physical Action Schoko & Co., Hirschfield and Monnet, 1987: ECO-15 Contracts Scotland Yard, Burggraf, Garrels, Hoermann, Ifland, Scheerer, and Schlegel, 1983: MOV-05 Resource to Move, MOV24 Hidden Movement Scythe, Stegmaier, 2016: AUC-04 SealedBid Auction, RES-14 Force Commitment, STR-04 Solo Games, UNC-10 Variable Setup SEAL Team Flix, Ruth and Tomas, 2018: RES-24 Flicking, RES-10 Physical Action Seasons, Bonnessée, 2012: CAR-06 Drafting, CAR-07 Deck Construction Secret Hitler, Boxleiter, Maranges, and Temkin, 2016: UNC-04 Hidden Roles Secret Labyrinth, Kobbert, 1998: RES-07 Rock, Paper, Scissors Sekigahara: The Unification of Japan, Clakins, 2011: UNC-03 Memory Senet, Unknown, ~2600 BCE: MOV-02 Roll and Move, STR-01 Competitive Games Sentient, Kevern, 2017: TRN-06 Pass Order Sentinels of the Multiverse, Badell, Bender, and Rebottaro, 2011: ACT-12 Variable Player Powers, STR-02 Cooperative Games SET, Falco, 1988: Set Collection Chapter Shadow Hunters, Ikeda, 2005: UNC-04 Hidden Roles Shadowrun: Crossfire, Elliot, Heinsoo, Lin, Marques, McCarthy, Schneider, and Watkins, 2014: CAR-05 Deck Building Shadows over Camelot, Cathala and Laget, 2005: STR-07 Traitor Games Shark, Vanaise, 1987: ECO-03 Market, ECO-13 Investment Sheriff of Nottingham, Halaban and Zatz, 2014: ECO-16 Bribery Sherlock Holmes Consulting Detective: The Tames Murders & Other Cases, Edwards, Goldberg, and Grady, 1981: STR-02 Cooperative Games Shogi, Unknown: MOV-03 Pattern Movement, RES-11 Static Capture Shogun/Samurai Swords/Ikusa, Gray, 1986: AUC11 Multiple Lot Auction Show & Tile, Loomis and Shalev, 2018: ACT23 Drawing, TRN-07 Real-Time, UNC-06 Communication Limits Sidereal Confluence, Deichmann, 2017: ECO-01 Exchanging, ECO-02 Trading Sidereal Confluence: Trading and Negotiation in the Elysian Quadrant, Deichmann, 2017: ACT-12 Variable Player Powers Sinking of the Titanic, Uncredited, 1975: MOV17 Map Reduction Skull and Roses, Marly, 2011: UNC-01 Betting and Bluffing Skull King, Beck, 2013: AUC-17 Bids as Wagers Sky Runner, Glimne, Karlsson and Sevelin, 1999: AUC-05 Sealed Bid with Cancellation, VIC-07 Race Sleuth, Sackson, 1971: UNC-12 Deduction Sluff Off, Dorra, 2003: AUC-17 Bids as Wagers, CAR-01 Trick Taking Small World, Keyaerts, 2009: ARC-01 Absolute Control, ECO-17 Increase Value of Unchosen Resources, VIC-04 Victory Points as Resource, VIC-05 Hidden and Exposed Victory Points, VIC-09 Fixed Number of Rounds Smart Phone, Inc, Lashin, 2018: ACT-20 Layering Smash Up, Peterson, 2012: ARC-02 Area Majority/Influence, CAR-07 Deck Construction Snakes & Ladders, Unknown, ∼200 bce: MOV01 Tessellation, MOV-02 Roll and Move, TRN-01 Fixed Turn Order, VIC-07 Race Snorta!, Childs and Richardson, 2011: ACT-22 Matching Snow Tails, Lamont and Lamont, 2008: MOV08 Drift Snowdonia, Boydell, 2012: WPL-03 Acquiring and Losing Workers Sorry!, Haskell, Jr. and Storey, 1929: MOV-01 Tessellation, RES-11 Static Capture, TRN-16 Lose a Turn, VIC07 Race
-
-![[page_601.png]]
 
 ## Page 602
 
 Game Index﻿ Source of the Nile, Maker and Wesley, 1978: MOV-16 Map Addition Space Alert, Chvátil, 2008: ACT-06 Action Queue, STR-02 Cooperative Games, TRN-07 Real-Time, VIC-13 Elapsed Real Time Space Base, Clair, 2018: ECO-12 Random Production, VIC-15 Circuit Breaker/ Sudden Death Space Cadets, Engelstein, Engelstein, and Engelstein, 2012: MOV-10 Programmed Movement, RES-10 Physical Action, STR-02 Cooperative Games, TRN-14 Passed Action Token Space Cadets: Dice Duel, Engelstein and Engelstein, 2013: STR-03 TeamBased Games, TRN-08 Punctuated Real-Time Space Dealer, Stapelfeldt, 2006: TRN-12 Action Timer Space Freaks, Jantunen and Wikström, 2017: RES-22 Kill Steal Space Sheep, Rubbo, 2013: VIC-21 Ordering SpaceCorp: 2025-2300 AD, Butterfield, 2018: ACT-15 Gating and Unlocking Spades, Unknown: CAR-01 Trick Taking Spartacus: A Game of Blood and Treachery, Dill, Kovaleski, and Sweigart, 2012: AUC04 Sealed-Bid Auction Specter Ops, Matsuuchi, 2015: MOV-24 Hidden Movement, STR-03 Team-Based Games, UNC-06 Communication Limits, UNC-10 Variable Setup The Speicherstadt, Feld, 2010: VIC-09 Fixed Number of Rounds Spirit Island, Reuss, 2017: ACT-03 Action Retrieval, ACT-12 Variable Player Powers, STR-02 Cooperative Games Spit, Unknown: TRN-07 Real-Time Splendor, André, 2014: ECO-10 Discounts, TRN-01 Fixed Turn Order, VIC-02 Victory Points from Player Actions SPQF, Rodiek, 2018: ACT-08 Follow Spyfall, Ushan, 2014: UNC-05 Roles with Asymmetric Information Spyrium, Attia, 2013: AUC-16 Dutch Priority Auction, AUC-18 Auction Compensation Squad Leader, Hill, 1977: MOV-01 Tessellation, RES-04 Ratio/Combat Results Table, TRN-17 Interrupts Squint, Boss, 2002: ACT-23 Drawing Star Fleet Battles, Cole, 1979: MOV-09 Impulse Star Realms, Dougherty and Kastle, 2014: CAR05 Deck Building, ECO-08 Always Available Purchase Star Wars: Imperial Assault, Kemppainen, Konieczka, and Ying, 2014: STR-02 Cooperative Games, STR-03 TeamBased Games Star Wars: Rebellion, Konieczka, 2016: ARC-03 Troop Types, ECO-04 Delayed Purchase Star Wars: X-Wing Miniatures Game, Little, 2012: MOV-20 Movement Template Starcraft: The Board Game, Konieczka and Petersen, 2007: ACT-09 Order Counters, RES-06 Card Play Starship Samurai, Vega, 2018: ACT-01 Action Points, VIC-19 Tug of War Stay Alive, Barlow, 1965: MOV-18 Map Deformation Steampunk Rally, Bishop, 2015: SET-05 Combo Abilities Stellar Conquest, Tompson, 1975: ACT-16 Tech Trees / Tech Tracks / Track Bonuses Sticheln, Palesch, 1993: CAR-01 Trick Taking Stockpile, Sobol and Orden, 2015: AUC-06 Constrained Bid, ECO-03 Market Stone Age, Brunnhofer, 2008: TRN-04 Progressive Turn Order, TRN05 Claim Turn Order, WPL-03 Acquiring and Losing Workers, WPL-05 Adding and Blocking Buildings, WPL-08 Turn Order and Resolution Order Storm Over Arnhem, Allen, 1981: ACT-14 Advantage Token Stop Tief, Doyle, 1979: MOV-24 Hidden Movement Stratego, Mogendorff, 1946: RES-07 Rock, Paper, Scissors; UNC-03 Memory Streetcar, Dorra, 1995: SET-04 Network Building String Railway, Hayashi, 2009: SET-04 Network Building Stroop, Chaffer, 2017: ACT-22 Matching Struggle of Empires, Wallace, 2004: ECO-19 Alliances Sub Search, Uncredited, 1973: MOV-01 Tessellation Suburbia, Alspach, 2012: AUC-08 Dutch Auction, SET-02 Tile-Laying, VIC05 Hidden and Exposed Victory Points, VIC-06 End-Game Bonuses Sumer, Favorov, Gunnarrson, Raab, and Suthers, 2017: AUC-14 Dexterity Auction
 
-![[page_602.png]]
-
 ## Page 603
 
 Game Index﻿ Sundae Split, Bivins, 2017: ECO-09 I Cut, You Choose Super Skill Pinball 4-cade, Engelstein, 2020: ACT-19 Bingo Supremacy, Simpson, 1984: ECO-03 Market Survive: Escape From Atlantis, Courtland-Smith, 1982: MOV-17 Map Reduction, STR-05 Semi-Cooperative Games Sushi Go!, Walker-Harding, 2013: CAR-06 Drafting, SET-01 Set Valuation Suspend, Uncredited, 2012: RES-25 Stacking and Balancing Action Queue T.I.M.E Stories, Chassenet and Rozoy, 2015: STR-02 Cooperative Games, STR-08 Scenario/Mission/Campaign Games Taboo, Hersch, 1989: STR-03 Team-Based Games Take It Easy, Burley, 1983: ACT-19 Bingo Tales of the Arabian Nights, Freeman, Goldberg, Kaufman, Maroney, and Rolston, 1985: ACT-18 Narrative Choice Talisman, Harris, 1983: MOV-02 Roll and Move TAMSK, Burm, 1998: TRN-12 Action Timer Tannhäuser, Grosselin and Poli, 2007: ARC-08 Line of Sight Tash-Kalar: Arena of Legends, Chvátil, 2013: RES-11 Static Capture Team3, Cutler and Fantastic, 2019: UNC-06 Communication Limits Telephone, Unknown: RES-26 Neighbor Scope Telestrations, Uncredited, 2009: ACT-23 Drawing, RES-26 Neighbor Scope Terra Mystica, Drögemüller and Ostertag, 2012: ACT-17 Events Terraforming Mars, Fryxelius, 2016: CAR-09 Tags, STR-04 Solo Games, TRN-04 Progressive Turn Order, VIC-06 End-Game Bonuses Terror in Meeple City, Bauza nd Maublanc, 2013: RES-25 Stacking and Balancing Texas Hold’Em, Unknown: TRN-04 Progressive Turn Order Tebes, Prinz, 2007: TRN-13 Time Track Teseus: The Dark Orbit, Oracz, 2013: MOV-12 Mancala Trough the Ages: A Story of Civilization, Chvátil, 2006 and Trough the Ages: A New Story of Civiliation (tabletop and digital formats), Chvátil, 2015: ACT-01 Action Points, ACT-15 Gating and Unlocking, ACT-16 Tech Trees/Tech Tracks/Tech Bonuses, ACT-17 Events, AUC-03 Turn Order Until Pass Auction, AUC-08 Dutch Auction, AUC-09 SecondBid Auction, CAR-04 Card Draw, Limits, and Deck Exhaustion, ECO11 Upgrades, TRN-01 Fixed, TRN15 Interleaved vs. Sequential Phases, VIC-10 Exhausting Resources Trough the Desert, Knizia, 1998: RES-11 Static Capture, RES-12 Enclosure, MOV13 Chaining Tunder Alley, Horger and Horger, 2014: MOV15 Move Multiple Units Tichu, Hostettler, 1991: CAR-02 Ladder Climbing, UNC-01 Betting and Bluffing Ticket to Ride, Moon, 2004: CAR-04 Card Draw, Limits, and Deck Exhaustion, MOV-17 Map Reduction,SET-01 Set Valuation, SET-04 Network Building, STR-08 Scenario/Mission/ Campaign Games, VIC-02 Victory Points from Player Actions, VIC06 End-Game Bonuses, VIC-10 Exhausting Resources Tides of Madness, Čurla, 2016: CAR-06 Drafting Tigris & Euphrates, Knizia, 1997: VIC-05 Hidden and Exposed Victory Points, VIC-20 Highest Lowest Tikal, Kiesling and Kramer, 1999: ACT-01 Action Points, MOV-04 Movement Points Time ‘n’ Space, Stapelfeldt, 2013: TRN-12 Action Timer Games Time War, Peek, 1979: ECO-04 Delayed Purchase Tin Goose, Clakins, 2016: AUC-07 OnceAround Auction Tiny Epic Galaxies, Almes, 2015: ACT-08 Follow Tiny Epic Kingdoms, Almes, 2014: AUC-04 Sealed-Bid Auction, UNC-01 Betting and Bluffing Titan, McAllister and Trampier, 1980: ACT16 Tech Trees/Tech Tracks/Tech Bonuses, ARC-03 Troop Types, RES-02 Stat Check, RES-13 Minimap, RES-20 Action Speed Tobago, Allen, 2009: ECO-13 Investment, UNC-12 Deduction Tokaido, Bauza, 2012: TRN-13 Time Track Tokyo Highway, Shimamoto and Tomioka, 2016: RES-25 Stacking and Balancing Tonga Bonga, Dorra, 1998: ECO-16 Bribery
-
-![[page_603.png]]
 
 ## Page 604
 
 Game Index﻿ Topple, Tibault, 1983: RES-25 Stacking and Balancing Trade on the Tigris, Engelstein and Sturm, 2018: ECO-02 Trading, RES-18 Tie-Breakers Traders of Genoa, Dorn, 2001: ECO-16 Bribery Trains and Stations, Lang, 2013: MOV-01 Tessellation Trajan, Fled, 2011: MOV-12 Mancala TransAmerica, Delonge, 2001: VIC-14 Connections, SET-04 Network Building Trapwords, Chvátil, 2018: UNC-12 Deduction Triassic Terror, Hawes, 2013: ARC-03 Troop Types Tribune: Primus Inter Pares, Schmiel, 2007: WPL-01 Standard Worker Placement Trick of the Rails, Hayashi, 2011: CAR-01 Trick Taking Trouble, Kohner, Kohner, and Kroll, 1965: RES11 Static Capture, TRN-16 Lose a Turn Tsuro, McMurchie, 2004: SET-04 Network Building Tumblin’ Dice, Grayson, 2004: RES-24 Flicking Tutankhamen, Knizia, 1993: MOV-14 Bias Twilight Imperium, Petersen, 1997: ACT-16 Tech Trees/Tech Tracks/Tech Bonuses, ARC-03 Troop Types, TRN-05 Claim Turn Order Twilight Struggle, Gupta and Matthews, 2005: ACT-04 Action/Event, ACT-14 Advantage Token, ARC-02 Area Majority/Influence, ARC-04 Territories and Regions, MOV-01 Tessellation, UNC-09 Probability Management, VIC-01 Victory Points from State, VIC-09 Fixed Number of Rounds, VIC-15 Circuit Breaker/ Sudden Death, VIC-19 Tug of War Twin Tin Bots, Keyaerts, 2013: ACT-06 Action Queue, MOV-10 Programmed Movement Twixt, Randolph, 1962: SET-04 Network Building, VIC-14 Connections Two Rooms and a Boom, Gerding and McCoy, 2013: UNC-04 Hidden Roles Tzolk’in: The Mayan Calendar, Luciani and Tascini, 2012: ACT-11 Action Selection Restrictions, WPL-01 Standard Worker Placement, WPL02 Workers of Differing Types, WPL-08 Turn Order and Resolution Order Ubongo, Rejchtman, 2003: SET-03 Grid Coverage Ulm, Burkhardt, 2016: ACT-21 Slide / Push Ultimate Werewolf, Alspach, 2010 UNC04:Hidden Roles Uncharted Seas, Fawcett and Sims, 2008: RES03 Critical Hits and Failures Undermining, Tolman, 2011: ECO-15 Contracts Unlock! series, Various, 2017: STR-02 Cooperative Games, STR-08 Scenario/Mission/Campaign Games, TRN-07 Real-Time Unmatched, Daviau and Jacobson, 2019: ARC08 Line of Sight Uno, Robbins, 1971: ACT-22 Matching, TRN16 Lose a Turn Up Front, Allen, 1983: MOV-11 Relative Positon Valley of the Kings, Cleaver, 2014: CAR-05 Deck Building Valparaiso, Malz and Malz, 2018: ACT-06 Action Queue, RES-22 Kill Steal Vegas Showdown, Stern, 2005: AUC-15 FixedPlacement Auction Via Appia, Feldkötter, 2013: ACT-21 Slide / Push Victorian Masterminds, Bauza and Lang, 2019: ACT-09 Order Counters A Victory Lost: Crisis in Ukraine 1942–1943, Nakamura, 2006: TRN-11 Random Turn Order Vikings, Kiesling, 2007: AUC-08 Dutch Auction Villa Paletti, Payne, 2001: RES-10 Physical Action Village, Brand and Brand, 2011: WPL-02 Workers of Differing Types, WPL-03 Acquiring and Losing Workers Vinci, Keyaerts, 1999: ECO-17 Increase Value of Unchosen Resources, VIC-05 Hidden and Exposed Victory Points Visitor in Blackwood Grove, Flanagan and Seidman: UNC-13 Induction Viticulture, Stegmaier and Stone, 2013: TRN-04 Progressive Turn Order Volt: Robot Battle Arena, Matsuuchi, 2014: MOV-10 Programmed Movement Völuspá, Caputo, 2012: SET-02 Tile-Laying Vortex, Hardy, Jolly, and Petersen, 2001: MOV21 Pieces as Map Walk the Dogs, Moon and Weissblum, 2005: ECO-20 Resource Queue Walk the Plank!, Steely and Tinney, 2013: TRN04 Progressive Turn Order
 
-![[page_604.png]]
-
 ## Page 605
 
 Game Index﻿ Wallenstein, Henn, 2002: RES-10 Physical Action War, Unknown: RES-01 High Number War of the Ring, Di Meglio, Maggi, and Nepitello, 2004: ACT-02 Action Drafting, ARC-04 Territories and Regions, MOV-24 Hidden Movement, RES-06 Card Play, STR-03 Team-Based Games, VIC-11 Completing Targets Warhammer 40,000, Chambers, Johnson, Priestly, and Torpe, 1993: ACT-17 Events Warhammer Age of Sigmar, Uncredited, 2015: ARC-08 Line of Sight, MOV-06 Measurement, RES-02 Stat Check Warmachine/Hordes, McVey, Snoddy, and Wilson, 2003: ACT-13 Once-PerGame Abilities, RES-03 Criticals Warpgate, Nichipurov, 2018: ACT-11 Action Selection Restrictions Warrior Knights, Carver, Clequin, Faidutti, and Konieczka, 2006: TRN-11 Random Wartime: The Battle of Valyance Vale, Guild, Lackey, Parks, and Tempkin, 2017: TRN-12 Action Timer We the People, Herman, 1993: ACT-04 Action/Event, ACT-22 Matching, CAR-08 Multi-Use Cards, RES-06 Card Play Wealth of Nations, Carroll, 2008: ECO-03 Market, ECO-07 Loans Welcome to Centerville, Jensen, 2017: VIC-20 Highest Lowest Wendake, Sabia, 2017: VIC-20 Highest Lowest Werewolf, Davidoff and Plotkin, 1986: ECO-18 Negotiation, ECO-19 Alliances, RES-15 Voting, STR-07 Traitor, UNC-04 Hidden Roles, VIC-08 Player Elimination Werewords, Alspach, 2017: UNC-05 Roles with Asymmetric Information Wheedle, Knizia, 2002: ECO-13 Investment Who in the Room, Uncredited, 2018: UNC-14 Questions and Answers Wildlands, Wallace, 2018: RES-22 Kill Steal Win, Lose, or Banana, Cieslik, 2009: UNC-05 Roles with Asymmetric Information Wings of War, Angiolini and Paglia, 2004: MOV20 Movement Template Wisdom of Solomon, duBarry, 2018: WPL-07 Building Actions and Rewards Witness, Bodin, 2014: UNC-06 Communication Limits Wits & Wagers, Crapuchettes, 2003: UNC01 Betting and Bluffing, UNC-14 Questions and Answers Wiz-War, Jolly, 1983: MOV-18 Map Deformation Wizard, Fisher, 1984: AUC-17 Bids as Wagers, CAR-01 Trick Taking Wok Star, Fowers, 2010: TRN-12 Action Timer Games World in Flames, Pinder and Rowland, 1985: ECO-04 Delayed Purchase, MOV-01 Tessellation, MOV-22 Multiple Maps World War II: Barbarossa to Berlin, Raicer, 2002: ACT-04 Action/Event Xia: Legends of a Drift System, Miller, 2014: MOV-16 Map Addition Yacht Race, Uncredited, 1960: MOV-14 Bias Yahtzee, Lowe, 1956: RES-21 Rerolling and Locking, UNC-02 Push-Your-Luck Yedo, Ginste and Plancke, 2012: MOV-18 Map Deformation, WPL-07 Building Actions and Rewards You Need Drew’s Truck, Young, 2003: SET-03 Grid Coverage Yspahan, Pauchon, 2006: ACT-02 Action Drafting Yura Yura Penguin, Ryoko, 2019: RES-25 Stacking and Balancing Zendo, Heath and Looney, 2001: UNC-13 Induction Zombie Dice, Jackson, 2010: RES-21 Rerolling and Locking Zombie in my Pocket, Lee, 2010: RES-08 Prisoner’s Dilemma Zombie Teenz Evolution, Lobet, 2020: STR-10 Legacy Games
-
-![[page_605.png]]
 
 ## Page 606
 
 Index ў ў Absolute Control, 486–487 Acquiring and Losing Workers, 413–414 Action Drafting game, 43 Action Drafting system, 81–83 Action/Event system, 87–89 Action Points, 78–80 Action Queue, 92–94 Action Retrieval, 84–86 Action Retrieval system, 73 Actions, 51, 77 Action Drafting system, 81–83 Action/Event, 87–89 Action Points, 78–80 Action Queue, 92–94 Action Retrieval, 84–86 Action Selection Restrictions, 104–105 Advantage Token, 110–111 Bingo, 123–124 Command Cards, 90–91 Drawing, 137–139 Events, 118–119 Follow mechanism, 97–98 Gating and Unlocking, 112–114 Layering, 125–129 Matching, 134–136 Narrative Choice, 120–122 Once-Per-Game Abilities, 108–109 Order Counters, 99–101 Rondel systems, 102–103 Shared Action Queue, 95–96 Slide/Push, 130–133 Tech Trees/Tech Tracks/Track Bonuses, 115–117 Variable Player Powers, 106–107 Action Selection mechanism, 55 Action Speed, 189–190 Action Timer mechanism, 61–63, 66 Adding and Blocking Buildings, 417–419 Advantage Token mechanism, 110–111 AI, see Artificial intelligence Alliances, 350–351 Alpha player problem, 6 Alternate Removal, 162–163 Always Available Purchases, 324–325 Area Control, 485 Absolute Control, 486–487 Area Majority/Influence, 488–490 Area Parameters, 496–498 Force Projection, 499–500 Line of Sight (LOS), 503–506 Territories and Regions, 494–495 Troop Types, 491–493 Zone of Control, 501–502 Area Majority games, 39, 163, 215, 386 Area Majority/Influence, 488–490 Area Parameters, 496–498 Armor symbol, 153 Artificial intelligence (AI), 5, 13–14 Asymmetry in games, 2 Auctions, 355 Auction Compensation, 403–405 Bids as Wagers, 400–402 Closed-Economy Auction, 387–388 Constrained Bidding, 370–372 Dexterity Auction, 392–393 Dutch Auction, 375–378 Dutch Priority Auction, 397–399 English Auction, 359–360 Fixed-Placement Auction, 394–396 Multiple-Lot Auction, 384–386 Once-Around Auction, 373–374 Open Auction, 357–358 Reverse Auction, 389–391 Sealed-Bid Auction, 365–367 Sealed Bid with Cancellation, 368–369 Second-Bid Auction, 379–381 Selection Order Bid, 382–383 Turn Order Until Pass Auction, 362–364 Automatic Bias mechanisms, 460 Automatic Resource Growth, 320–321 Azul, 237 Balancing games, 205 Basic Resource Points (BRPs), 37 Batch Queue approach, 93 Battle Board, 171 Battle games, 145 Betting and Bluffing, 263–266 Betting games, 290 Bias mechanism, 460–462 Bids as Wagers, 400–402 Bid Turn Order, 38–39 Bingo, 123–124 Bluffing, 263–265
 
-![[page_606.png]]
-
 ## Page 607
 
 Index﻿ Breese, Richard, 407 Bribery, 343–344 BRPs, see Basic Resource Points Building Actions and Rewards, 422–423 Buy Power Plants, 70 Campaign games, 22–24, 27 Card Draw, 536, 537 Card games, 10, 25 Card Mechanisms, 527 Card Draw, Limits, and Deck Exhaustion, 536–538 Deck-Building games, 539–542 Deck Construction, 548–551 Drafting, 543–547 Ladder-Climbing games, 532–533 Melding, 534–535 Multi-Use Cards, 552–555 Tags, 556–559 Trick-Taking games, 529–531 Card Play, 155–156 Castillo, 272 Catch the Leader mechanism, 36, 250–251, 466 CCG, see Collectible Card Games Chaining, 458–459 Circuit Breaker, 244–245 City cards, 207 Claim Turn Order Action, 43–46 Classic card games, 273 Climbing games, 532–533 Closed-Economy Auction, 387–388 Closed Economy mechanism, 319 Collectible Card Games (CCG), 545 Combat Card, 155–156 Combat Results Table (CRT), 149–151 Combo Abilities, 523–525 Command Card systems, 90–91 Communication, gameplay overcoming, 1 Communication Limits, 283–285 Communications-based co-op games, 12 Competitive games, 2–3 Completing Targets system, 236–237, 253 Connections, 242–243 Constrained Bidding, 370–372 Contracts, 341–342 Cooperative game engine, 20 Cooperative games, 1, 4–7, 245, 536 Cooperative Limited Card Games, 12 Critical Hits and Failures, 147–148 Crossroads mechanism, 121 Crossword puzzles, 12 CRT, see Combat Results Table Daviau, Rob, 27 Deck-Building games, 539–542 Deck Construction, 548–551 Deck exhaustion, 536–538 Deduction, 298–300 Delayed Purchase, 315–317 Designers, experience-oriented, 3 Dexterity Auction, 392–393 Dexterity games, 26 Dice, 268–269 Dice Pool, 82, 142 Dice Selection, 187–188 Die Icons, 152–154 Different Dice, 446 Discounts, 328–329 Drafting, 543–547 Drawing, 137–139 Drift, 447 Duplicate Bridge, 124 Dutch Auction, 375–378 Dutch Priority Auction, 397–399 Economic games, 215, 221 Economics, 307 Alliances, 350–351 Always Available Purchases, 324–325 Automatic Resource Growth, 320–321 Bribery, 343–344 Contracts, 341–342 Delayed Purchase, 315–317 Discounts, 328–329 Exchanging, 308–309 I Cut, You Choose, 326–327 Income, 318–319 Increase Value of Unchosen Resources, 345–347 Investment, 335–337 Loans, 322–323 Market, 312–314 Negotiation, 348–349 Ownership, 338–340 Random Production, 332–334 Resource Queue, 352–354 Trading, 310–311 Upgrades, 330–331 Edge effect, 216 Elapsed Real Time, 52, 240–241 Enclosure, 169–170 End-Game Bonuses, 225–226 End-Game Elimination mechanism, 230 English Auction, 359–361 Event Deck, 87 Events, 118–119 “Evergreen” keywords, 558 Exchanging, 308–309 Exhausting Resources, 234–235 Experience-oriented designers, 3
-
-![[page_607.png]]
 
 ## Page 608
 
 Index﻿ Fake Artist, 138 Fantasy Flight Games, 10 Finale, 246–247 First Player token, 40 Fixed Number of Events, 238–239 Fixed Number of Rounds, 232–233 Fixed-Placement Auction, 394–396 Fixed Turn Order, 34–35 Flicking games, 198–200 Follow mechanism, 97–98 Force Commitment, 174–176 Force Projection, 499–500 Free-for-all games, 401 Friendly resolution, 185–186 Game end and victory, 213 Catch the Leader, 250–251 Circuit Breaker/Sudden Death, 244–245 Completing Targets, 236–237 Connections, 242–243 Elapsed Real Time, 240–241 End-Game Bonuses, 225–226 Exhausting Resources, 234–235 Finale, 246–247 Fixed Number of Events, 238–239 Fixed Number of Rounds, 232–233 Hidden and Exposed Victory Points, 223–224 Highest Lowest, 255–256 King of the Hill (KotH), 248–249 Ordering, 257–259 Player Elimination, 229–231 Temporary and Permanent Victory Points, 219–220 Tug of War, 252–254 VIC-07 Race, 227–228 Victory Points as a Resource, 221–222 Victory Points from Game State, 214–216 Victory Points from Player Actions, 217–218 Game Teory, 355 Gating and Unlocking mechanism, 112–114, 471 Good player-aids, 21 Grid Coverage, 516–518 Guild faction, 95 Hand-comparison games, 528 Hand Limits, 536 Hard Zone of Control, 501 Hate-drafting, 546 Hexagonal Tessellations, 432 Hidden and Exposed Victory Points, 223–224 Hidden Control, 296–297 Hidden Information, 288–289 Hidden Movement, 480–484 Hidden movement games, 300 Hidden-movement hunting games, 10 Hidden Roles games, 275–280 Hidden Trackable Information (HTI), 271–272 Hierarchical systems, 309 Highest Lowest, 255–256 High Number, 142–145 Hot Potato, 195–197 HTI, see Hidden Trackable Information Hunting games, hidden-movement, 10 I Cut, You Choose mechanism, 326–327 “I Go, You Go” structures, 69, 75 Image-association games, 299 Impulse, 448–449 Income, 318–319 Increase Value of Unchosen Resources, 345–347 Induction, 301–304 Influencer mechanisms, 460 In-game balancing, 2–3 Input randomness, 261 Intellectual-Property (IP)-based games, 494 Interactive fiction, 12 Interleaved Action Queues, 99 Interleaved Turn Structure, 99 Interleaved vs. Sequential Phases, 69–71 Interrupts, 75–76 Investment, 335–337 Invicta Plastics, 299 IP-based games, see Intellectual-Property-based games Kapitän Wackelpudding, 202 Kill Steal, 193–194 King of the Hill (KotH) mechanism, 248–249 Knizia, Reiner, 371, 380 Ladder-Climbing games, 527, 532–533 “Last-in-First-out” (LIFO) system, 65, 76 Layering, 125–129 Leacock, Matt, 4 Legacy games, 27–29 LIFO system, see “Last-in-First-out” system Line of Sight (LOS), 503–506 Loans, 322–323 LOS, see Line of Sight “Lose a Turn” effects, 72–74 Map Addition mechanism, 465–466 Map Deformation, 469–470 Map Reduction, 467–468 Market, 312–314 Matching, 134–136 Measurement, 444–445 Melding, 534–535 Memoarrr!, 271
 
-![[page_608.png]]
-
 ## Page 609
 
 Index﻿ Memory games, 271–274 Miniatures games, 505 Minimap, 171–173 Mission games, 23 Movement, 429 Bias mechanism, 460–462 Chaining, 458–459 Different Dice, 446 Drift, 447 Hidden Movement, 480–484 Impulse, 448–449 Mancala, 456–457 Map Addition mechanism, 465–466 Map Deformation, 469–470 Map Reduction, 467–468 Measurement, 444–445 Movement Points, 440–441 Movement Template, 472–474 Move Trough Deck, 471 Moving Multiple Units, 463–464 Multiple Maps, 477–478 Pattern Movement, 437–439 Pieces as Map, 475–476 Programmed Movement, 450–452 Relative Position, 453–455 Resource to Move, 442–443 Roll-and-Move games, 435–436 Shortcuts, 479 Tessellation, 431–434 Movement Points, 440–441 Movement Template, 472–474 Move Trough Deck, 471 Moving Multiple Units, 463–464 Multiple game structures in the same box, 1 Multiple-Lot Auction, 384–386, 394 Multiple Maps, 477–478 Multi-Use Cards, 552–555 Narrative Choice, 120–122 Narrative Choice systems, 121 Near Field Communications (NFC), 204 Negotiation, 348–349 Neighbor Scope, 208–211 Network-Building mechanisms, 519–522 NFC, see Near Field Communications Non-AI games, 5 Non-hierarchical systems, 309 Non-Vickrey Auctions, 380 Old Maid style, 196 Once-Around Auction, 373–374 Once-Per-Game Abilities, 108–109 One vs. All games, 10 Open Auction, 357–358 Open Economy mechanism, 319 Order Counters, 99–101 Ordered High Number system, 143 Ordering, 257–259 Order Token stacks, 99 Output randomness, 141, 261 “Overlord”-style games, 7 Ownership, 338–340 Palm Trees, 168 Paper-and-pencil games, 12 Passed Action Token, 66–68 Pass Order, 47–49 Pattern Movement, 437–439 PD, see Prisoner’s Dilemma Pedersen’s Automa system, 13 Phases, 33 Physical Action, 164–166 Pieces as Map, 475–476 Player Action system, 214, 215 Player Elimination, 229–231 Player Judge, 180–181 Plinth, 204 Point-to-Point systems, 520–521 Power Cards, 38–39 POW players, see Prisoner Of War players Prisoner Of War (POW) players, 241 Prisoner’s Dilemma (PD), 159–161 Private Contracts, 341 Probability Management, 290–292 Programmed Movement, 450–452 Progressive games, 41 Progressive Turn Order, 40–42 Public Contracts, 341 Punctuated Real-Time Game, 53–54 Push-Your-Luck mechanism, 192, 196, 204, 267–270 Pyrrhic victory, 155 Quantized slides, 130 Quarterbacking, 5 Questions and Answers, 305–306 Race games, 213, 227, 264, 431 Raid tokens, 100 Railroad games, 113 Random Production, 332–334 Random Turn Order, 59–60 Ratio/Combat Results Table, 149–151 Real-Time Games, 50–52 Record-based games, 13 Region Scoring card, 214 Regressive, 41 Relative Position, 453–455
-
-![[page_609.png]]
 
 ## Page 610
 
 Index﻿ “Reminder” tags, 558 Rerolling and Locking, 191–192 Resolution, 51, 141 Action Speed, 189–190 Alternate Removal, 162–163 Card Play, 155–156 Critical Hits and Failures, 147–148 Dice Selection, 187–188 Die Icons, 152–154 Enclosure, 169–170 Flicking games, 198–200 Force Commitment, 174–176 High Number, 142–144 Hot Potato, 195–197 Kill Steal, 193–194 Minimap, 171–173 Neighbor Scope, 208–211 Physical Action, 164–166 Player Judge, 180–181 Prisoner’s Dilemma (PD), 159–161 Ratio/Combat Results Table, 149–151 Rerolling and Locking, 191–192 Rock, Paper, Scissors (RPS), 157–158 Stacking and Balancing, 201–207 Stat Check, 145–146 Static Capture, 167–168 Targeted Clues, 182–183 Tiebreakers, 184–186 Voting, 177–179 Resource Queue, 352–354 Resource to Move, 442–443 Reverse Auction, 389–391 Rock, Paper, Scissors (RPS), 157–158 Role Order, 57–58 Role-playing games (RPGs), 15, 27, 213 Roles with Asymmetric Information, 280–282 Roll-and-Move games, 72, 431, 435–436, 479 Rolling Queue, 93 Rondel systems, 102–103 Round, 32, 33 RPGs, see Role-playing games RPS, see Rock, Paper, Scissors Sackson, Sid, 267–268 Sand timers, 61 Scenario-based games, 558 Scenario/mission/campaign games, 22–24 Scheduled trigger, 215 Score-and-reset games, 25–26 Scoring cards/tokens, 215 Sealed-Bid Auction, 365–367 Sealed Bid with Cancellation, 368–369 Second-Bid Auctions, 379–381 Second-Price Auctions, see Second-Bid Auctions Selection Order Bid, 382–383 Semi-cooperative games, 15–17 Set Collection, 445 Combo Abilities, 523–525 Grid Coverage, 516–517 Network Building, 519–522 Set Valuation, 509–512 Tile-Laying, 513–515 “Set” keywords, 558 Set Valuation, 509–512 Shared Action Queue, 95–96 Shedding games, 527 Shortcuts, 479 Simultaneous Action Selection Game, 55–56 Single-loser games, 18–19 Single Workers, 420–421 Skirmish games, 10 Slide/Push, 130–133 Social deduction games, 299 Soft Zone of Control, 501 Solo games, 12–14 Speed Matching, 165 Splaying, 128 Stacking and Balancing, 201–207 Stacking games, 18, 25 Standard Worker Placement, 409–410 Stat Check, 145–146 Static Capture, 167–168 Stat Turn Order, 36–37 Strategic war games, 316 Stroop Effect, 136 Structure of game, 1 competitive games, 2–3 cooperative games, 4–7 legacy games, 27–29 scenario/mission/campaign games, 22–24 score-and-reset games, 25–26 semi-cooperative games, 15–17 single-loser games, 18–19 solo games, 12–14 team-based games, 8–11 traitor games, 20–21 Sudden Death condition, 244–245, 253 Tactics cards, 175 Tags, 556–559 Targeted Clues, 138, 182–183 TCG, see Trading card games Team-based games, 8–11 Tech Trees, 115–117 “Telephone,” 210 Temporary and Permanent Victory Points, 219–220 Territories and Regions, 494–495
 
-![[page_610.png]]
-
 ## Page 611
 
 Index﻿ Tessellation, 431–434 Tematic board games, 8 Trone track, 38 Tiebreakers, 184–186 Tie-breaking, 3 Tile-Laying, 513–515 Time Track, 64–65 Track, 331 Trading, 310–311 Trading card games (TCG), 549 Traitor games, 20–21, 276 Transparent cards, 128 Tribute pool, 230 Trick-Taking games, 273, 351, 529–531 Trivia games, 306 Troop Types, 491–493 Tug of War, 252–254 Turn, 32, 33 Turn Order and Resolution Order, 424–427 Turn order and structure, 31 Action Timer mechanism, 61–63 Bid Turn Order, 38–39 Claim Turn Order, 43–46 Fixed Turn Order, 34–35 Interleaved vs. Sequential Phases, 69–71 Interrupts, 75–76 Lose a Turn, 72–74 Passed Action Token, 66–68 Pass Order, 47–49 Progressive Turn Order, 40–342 Punctuated Real-Time Game, 53–54 Random Turn Order, 59–60 Real-Time Games, 50–52 Role Order, 57–58 Simultaneous Action Selection Game, 55–56 Stat Turn Order, 36–37 terminology, 32–33 Time Track, 64–65 Turn Order Until Pass Auction, 362–364 Uncertainty, 261 Betting and Bluffing, 263–266 Communication Limits, 283–285 Deduction, 298–300 Hidden Control, 296–297 Hidden Information, 288–289 Hidden Roles games, 275–279 Induction, 301–304 Memory games, 271–274 Probability Management, 290–292 Push-Your-Luck, 267–270 Questions and Answers, 305–306 Roles with Asymmetric Information, 280–282 Unknown Information, 286–287 Variable Setup, 293–295 Unfriendly resolution, 186 Unit limits, 497 Unknown Information, 286–287 Upgrades, 330–331 Uwe Rosenberg designs, 423 Variable Player Powers, 106–107, 110–111 Variable Setup, 293–295 Venn diagram, 20 Vickrey Auctions, see Second-Bid Auctions VIC-07 Race, 227–228 Victory Points (VPs), 13, 45, 213, 219–220, 250, 516 from Game State, 214–216 Hidden and Exposed Victory Points, 223–224 from Player Actions, 217–218 as a Resource, 221–222 Temporary and Permanent Victory Points, 219–220 track, 37, 244 Vital Lacerda game, 420 Voting, 177–179 Voting-based player elimination, 278 VPs, see Victory Points War games, 12 Warsaw Pact event, 88 “Waters Rise” cards, 113 Werewolves, 276–277, 280 Western games, 34 Wheeling, 545–546 Winner Takes All, 143 Wolfgang Kramer card system, 463 Word-association games, 299 Word searches, 12 Worker Placement, 43, 73, 407 Acquiring and Losing Workers, 413–414 Adding and Blocking Buildings, 417–419 Building Actions and Rewards, 422–423 Single Workers, 420–421 Standard Worker Placement, 409–410 Turn Order and Resolution Order, 424–427 Workers-As-Dice, 415–416 Workers of Differing Types, 411–412 Yomi, 56, 92, 265 “Zaniness” factor, 165 ZOC, see Zone of Control Zone of Control (ZOC), 501–502
 
-![[page_611.png]]
 :::
+
 :::lang zh
+
 # 第二版简介
 
 （内容保留英文原文，请参阅对应章节的翻译内容）
+
 :::

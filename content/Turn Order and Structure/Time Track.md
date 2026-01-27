@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p96_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ High Rise (Hova, 2019)
 Tebes (Prinz, 2007)
 Tokaido (Bauza, 2012)
 
-![[page_97.png]]
 :::
+
 :::lang zh
+
 ![[p96_0.png]]
 
 # 描述
@@ -47,5 +49,4 @@ High Rise (Hova, 2019) - 《High Rise》
 Tebes (Prinz, 2007) - 《底比斯》
 Tokaido (Bauza, 2012) - 《东海道》
 
-![[page_97.png]]
 :::

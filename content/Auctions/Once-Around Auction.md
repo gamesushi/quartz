@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p402_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Modern Art (Knizia, 1992)
 New Amsterdam (Allers, 2012)
 Tin Goose (Clakins, 2016)
 
-![[page_403.png]]
 :::
+
 :::lang zh
+
 ![[p402_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Modern Art (Knizia, 1992) - 《现代艺术》
 New Amsterdam (Allers, 2012) - 《New Amsterdam》
 Tin Goose (Clakins, 2016) - 《Tin Goose》
 
-![[page_403.png]]
 :::

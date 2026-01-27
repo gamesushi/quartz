@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p317_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Kingsburg (Chiarvesio and Iennaco, 2007)
 Love Letter (Kanai, 2012)
 Pikoko (Porter, 2018)
 
-![[page_318.png]]
 :::
+
 :::lang zh
+
 ![[p317_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Kingsburg (Chiarvesio and Iennaco, 2007) - 《Kingsburg》
 Love Letter (Kanai, 2012) - 《情书》
 Pikoko (Porter, 2018) - 《Pikoko》
 
-![[page_318.png]]
 :::

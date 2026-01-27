@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p490_0.png]]
 
 # Description
@@ -21,8 +22,11 @@ Tunder Alley (Horger and Horger, 2014)
 Illustration 10.8  Sample cards from Detroit-Cleveland Grand Prix. Cars of all the colors shown must be moved for the distance shown, but the player playing the card can choose the order of movement. This can greatly impact the distance the cars are actually moved.
 
 ![[p491_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p490_0.png]]
 
 # 描述
@@ -45,4 +49,5 @@ Tunder Alley (Horger and Horger, 2014) - 《Thunder Alley》
 插图10.8 摘自《Detroit-Cleveland Grand Prix》的样本卡牌。所有显示颜色的汽车必须移动显示的距离，但打出卡牌的玩家可以选择移动顺序。这会极大地影响汽车实际移动的距离。
 
 ![[p491_0.png]]
+
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p483_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Finca (Sentker and zur Linde, 2009)
 Mancala (Unknown, 700)
 Teseus: The Dark Orbit (Oracz, 2013)
 
-![[page_484.png]]
 :::
+
 :::lang zh
+
 ![[p483_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Finca (Sentker and zur Linde, 2009) - 《Finca》
 Mancala (Unknown, 700) - 《播棋/曼卡拉》
 Teseus: The Dark Orbit (Oracz, 2013) - 《忒修斯：黑暗轨道》
 
-![[page_484.png]]
 :::

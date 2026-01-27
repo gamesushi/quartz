@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p264_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Race for the Galaxy (Lehmann, 2007)
 Trough the Ages: A Story of Civilization (Chvátil, 1986)
 Ticket to Ride (Moon, 2004)
 
-![[page_265.png]]
 :::
+
 :::lang zh
+
 ![[p264_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Race for the Galaxy (Lehmann, 2007) - 《银河竞逐》
 Trough the Ages: A Story of Civilization (Chvátil, 1986) - 《历史巨轮》
 Ticket to Ride (Moon, 2004) - 《车票之旅》
 
-![[page_265.png]]
 :::

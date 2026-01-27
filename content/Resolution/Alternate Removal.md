@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p193_0.png]]
 
 # Description
@@ -16,9 +17,10 @@ This system has a variety of intriguing features. First, it is strictly determin
 Civilization (Tresham, 1980)
 Inis (Martinez, 2016)
 
-![[page_194.png]]
 :::
+
 :::lang zh
+
 ![[p193_0.png]]
 
 # 描述
@@ -36,5 +38,4 @@ Inis (Martinez, 2016)
 Civilization (Tresham, 1980) - 《文明》
 Inis (Martinez, 2016) - 《因尼斯》
 
-![[page_194.png]]
 :::

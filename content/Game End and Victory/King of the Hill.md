@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p278_0.png]]
 
 # Description
@@ -19,8 +20,11 @@ Nexus Ops (Cantino and Kimball, 2005)
 Illustration 5.3  Controlling the center Monolith in Nexus Ops allows players to draw special cards. Photo by Board Game Geek user Mijjy.
 
 ![[p279_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p278_0.png]]
 
 # 描述
@@ -41,4 +45,5 @@ Nexus Ops (Cantino and Kimball, 2005) - 《异星来客》
 插图5.3 在《异星来客》中控制中心巨石允许玩家抽取特殊卡牌。照片由Board Game Geek用户Mijjy提供。
 
 ![[p279_0.png]]
+
 :::

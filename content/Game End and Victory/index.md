@@ -23,8 +23,10 @@
 - [[Tug of War]]
 - [[Highest Lowest]]
 - [[Ordering]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 游戏结束与胜利 (Game End and Victory)
 
@@ -49,4 +51,5 @@
 - [[Tug of War|拔河]]
 - [[Highest Lowest|最高中的最低]]
 - [[Ordering|排序]]
-  :::
+
+:::

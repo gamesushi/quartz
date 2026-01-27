@@ -10,8 +10,10 @@
 - [[Single Workers]]
 - [[Building Actions and Rewards]]
 - [[Turn Order and Resolution Order]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 工人放置 (Worker Placement)
 
@@ -23,4 +25,5 @@
 - [[Single Workers|单个工人]]
 - [[Building Actions and Rewards|建筑行动与奖励]]
 - [[Turn Order and Resolution Order|回合顺序与结算顺序]]
-  :::
+
+:::

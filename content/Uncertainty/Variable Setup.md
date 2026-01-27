@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p322_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Dominion (Vaccarino, 2008)
 Scythe (Stegmaier, 2016)
 Specter Ops (Matsuuchi, 2015)
 
-![[page_324.png]]
 :::
+
 :::lang zh
+
 ![[p322_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ Dominion (Vaccarino, 2008) - 《皇舆争霸》
 Scythe (Stegmaier, 2016) - 《镰刀战争/Scythe》
 Specter Ops (Matsuuchi, 2015) - 《Specter Ops》
 
-![[page_324.png]]
 :::

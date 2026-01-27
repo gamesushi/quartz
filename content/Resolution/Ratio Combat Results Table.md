@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p180_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ The Guns of August (Beyma and Davis, 1981)
 Gettysburg (Roberts, 1958)
 Squad Leader (Hill, 1977)
 
-![[page_182.png]]
 :::
+
 :::lang zh
+
 ![[p180_0.png]]
 
 # 描述
@@ -54,5 +56,4 @@ The Guns of August (Beyma and Davis, 1981) - 《八月炮火》
 Gettysburg (Roberts, 1958) - 《盖茨堡》
 Squad Leader (Hill, 1977) - 《班长》
 
-![[page_182.png]]
 :::

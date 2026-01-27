@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p142_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ A Game of Trones (Petersen and Wilson, 2003)
 Storm over Arnhem (Allen, 1981)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_143.png]]
 :::
+
 :::lang zh
+
 ![[p142_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ A Game of Trones (Petersen and Wilson, 2003) - 《权力的游戏》
 Storm over Arnhem (Allen, 1981) - 《阿纳姆战役》
 Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 
-![[page_143.png]]
 :::

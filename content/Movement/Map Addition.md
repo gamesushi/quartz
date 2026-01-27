@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p492_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ The Mushroom Eaters (Hayden, 2013)
 Source of the Nile (Maker and Wesley, 1978)
 Xia: Legends of a Drift System (Miller, 2014)
 
-![[page_493.png]]
 :::
+
 :::lang zh
+
 ![[p492_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ The Mushroom Eaters (Hayden, 2013) - 《蘑菇食客》
 Source of the Nile (Maker and Wesley, 1978) - 《尼罗河源头》
 Xia: Legends of a Drift System (Miller, 2014) - 《Xia: Legends of a Drift System》
 
-![[page_493.png]]
 :::

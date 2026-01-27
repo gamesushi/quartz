@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p215_0.png]]
 
 # Description
@@ -13,8 +14,6 @@ breaking the tie, and then passing the token to their opponent. This is similar 
 #2 on them. However, to resolve the tie, there is a smaller Flag number
 on each card, which is unique between all players. For example, one player has a 3 Flag on their Monkey card, while another has a 5, so the 3 would go first. The flag numbers are distributed so that on average each player will win the same number of ties. This gives a quick and simple way to break ties. The procedures described above, as in Libertalia and Rising Sun, determine which player wins the tie. However, some games award a tie-breaking ability to a specific player, who then decides which player is chosen. For example, in A Game of Trones, the player that wins the auction for the Trone gains the ability to decide who wins all ties. This immediately brings Negotiation elements into the game (ECO-18), as players can lobby the player who resolves ties. It is also possible to not have a tiebreaker. For in-game resolutions, ties may be resolved as friendly or unfriendly. A friendly resolution means that all tied players gain the benefit of the action. If the leader in a particular category scores ten points, for example, if players are tied, they all score the ten
 
-![[page_216.png]]
-
 points. In unfriendly ties, tied players receive a reduced award or no award at all. Either way, all players are treated equally. For the final victory, some games do not offer tiebreakers and have the players share in the victory. This may or may not be acceptable to players depending on the likelihood of ties and the length and seriousness of the game. If possible, tiebreakers for final victory should reward the players who have had a harder route to win, for example, by going last in the turn order, by acquiring a harder-to-obtain resource, or by using fewer resources overall.
 
 # Sample Games
@@ -25,9 +24,10 @@ Rising Sun (Lang, 2018)
 Risk (Lamorisse and Levin, 1959)
 Trade on the Tigris (Engelstein and Sturm, 2018)
 
-![[page_217.png]]
 :::
+
 :::lang zh
+
 ![[p215_0.png]]
 
 # 描述
@@ -50,8 +50,6 @@ Trade on the Tigris (Engelstein and Sturm, 2018)
 
 上述程序，如在《Libertalia》和《Rising Sun》中，确定哪个玩家赢得平局。然而，一些游戏将打破平局的能力授予特定玩家，然后由该玩家决定选择哪个玩家。例如，在《权力的游戏》（A Game of Thrones）中，赢得铁王座拍卖的玩家获得决定谁赢得所有平局的能力。这立即将谈判元素带入游戏（ECO-18），因为玩家可以游说解决平局的玩家。也有可能没有决胜局。对于游戏中的解决，平局可以作为友好或不友好的解决。友好解决意味着所有平局玩家都获得行动的利益。例如，如果特定类别的领先者得分十分，如果玩家平局，他们都得分十
 
-![[page_216.png]]
-
 分。在不友好的平局中，平局玩家获得减少的奖励或根本没有奖励。无论哪种方式，所有玩家都受到平等对待。对于最终胜利，有些游戏不提供决胜局，并让玩家分享胜利。这取决于平局的可能性以及游戏的长度和严肃性，玩家可能接受也可能不接受。如果可能的话，最终胜利的决胜局应该奖励那些获胜路线更艰难的玩家，例如，通过在回合顺序中最后行动，通过获得更难获得的资源，或通过使用更少的资源。
 
 # 游戏范例
@@ -62,5 +60,4 @@ Rising Sun (Lang, 2018) - 《旭日战魂》
 Risk (Lamorisse and Levin, 1959) - 《Risk/风险》
 Trade on the Tigris (Engelstein and Sturm, 2018) - 《Trade on the Tigris》
 
-![[page_217.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p35_0.png]]
 
 # Description
@@ -22,8 +23,11 @@ Snakes & Ladders (Unknown, ∼200 bce)
 Illustration 1.1  The Egyptian game Senet is one of the oldest board games known, going back to 2600 BCE. This set dates around 1350 BCE.
 
 ![[p36_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p35_0.png]]
 
 # 描述
@@ -47,4 +51,5 @@ Snakes & Ladders (Unknown, ∼200 bce) - 《蛇梯棋》
 插图1.1 埃及游戏《塞尼特》是已知最古老的棋盘游戏之一，可追溯到公元前2600年。这一套大约在公元前1350年。
 
 ![[p36_0.png]]
+
 :::

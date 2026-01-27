@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p528_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Blitzkrieg (Pinsky and Shaw, 1965)
 Gettysburg (Roberts, 1958)
 The Russian Campaign (Edwards, 1974)
 
-![[page_529.png]]
 :::
+
 :::lang zh
+
 ![[p528_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Blitzkrieg (Pinsky and Shaw, 1965) - 《闪电战》
 Gettysburg (Roberts, 1958) - 《盖茨堡》
 The Russian Campaign (Edwards, 1974) - 《俄国战役》
 
-![[page_529.png]]
 :::

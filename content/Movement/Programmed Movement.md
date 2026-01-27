@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p477_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Space Cadets (Engelstein, Engelstein, and Engelstein, 2012)
 Twin Tin Bots (Keyaerts, 2013)
 Volt: Robot Battle Arena (Matsuuchi, 2014)
 
-![[page_479.png]]
 :::
+
 :::lang zh
+
 ![[p477_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Space Cadets (Engelstein, Engelstein, and Engelstein, 2012) - 《太空学员》
 Twin Tin Bots (Keyaerts, 2013) - 《双宝机器人》
 Volt: Robot Battle Arena (Matsuuchi, 2014) - 《Volt: Robot Battle Arena》
 
-![[page_479.png]]
 :::

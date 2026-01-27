@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p560_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Mahjong (Unknown, ∼1850)
 Rummy (Unknown, ∼1850)
 Rummikub (Hertzano, 1977)
 
-![[page_561.png]]
 :::
+
 :::lang zh
+
 ![[p560_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ Mahjong (Unknown, ∼1850) - 《麻将》
 Rummy (Unknown, ∼1850) - 《拉米》
 Rummikub (Hertzano, 1977) - 《拉密/以色列麻将》
 
-![[page_561.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p413_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Fresh Fish (Friese, 2014)
 Revolution! (duBarry, 2009)
 Shogun/Samurai Swords/Ikusa (Gray, 1986)
 
-![[page_415.png]]
 :::
+
 :::lang zh
+
 ![[p413_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ Fresh Fish (Friese, 2014) - 《Fresh Fish》
 Revolution! (duBarry, 2009) - 《革命！》
 Shogun/Samurai Swords/Ikusa (Gray, 1986) - 《幕府将军/武士刀/战国》
 
-![[page_415.png]]
 :::

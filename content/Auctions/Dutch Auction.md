@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p404_0.png]]
 
 # Description
@@ -27,11 +28,10 @@ Suburbia (Alspach, 2012)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Vikings (Kiesling, 2007)
 
-![[page_406.png]]
-
-![[page_407.png]]
 :::
+
 :::lang zh
+
 ![[p404_0.png]]
 
 # 描述
@@ -62,7 +62,4 @@ Suburbia (Alspach, 2012) - 《Suburbia》
 Trough the Ages: A Story of Civilization (Chvátil, 2006) - 《历史巨轮》
 Vikings (Kiesling, 2007) - 《维京人》（Vikings）
 
-![[page_406.png]]
-
-![[page_407.png]]
 :::

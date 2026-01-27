@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p312_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ Specter Ops (Matsuuchi, 2015)
 Team3 (Cutler and Fantastic, 2019)
 Witness (Bodin, 2014)
 
-![[page_314.png]]
 :::
+
 :::lang zh
+
 ![[p312_0.png]]
 
 # 描述
@@ -56,5 +58,4 @@ Specter Ops (Matsuuchi, 2015) - 《Specter Ops》
 Team3 (Cutler and Fantastic, 2019) - 《Team3》
 Witness (Bodin, 2014) - 《Witness》
 
-![[page_314.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p134_0.png]]
 
 # Description
@@ -20,8 +21,11 @@ Navegador (Gerdts, 2010)
 Illustration 3.7  The Rondel in Imperial. Players may select an action that is up to three spaces away from where their marker currently is at no cost. If they wish to move further, they must pay to do so.
 
 ![[p135_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p134_0.png]]
 
 # 描述
@@ -43,4 +47,5 @@ Navegador (Gerdts, 2010) - 《航海家》
 插图 3.7 《帝国》中的轮盘。玩家可以免费选择距离其标记当前位置最多三个空间的动作。如果他们想移动得更远，必须为此付费。
 
 ![[p135_0.png]]
+
 :::

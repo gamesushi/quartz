@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p119_0.png]]
 
 # Description
@@ -25,9 +26,10 @@ Twilight Struggle (Gupta and Matthews, 2005)
 We the People (Herman, 1993)
 World War II: Barbarossa to Berlin (Raicer, 2002)
 
-![[page_121.png]]
 :::
+
 :::lang zh
+
 ![[p119_0.png]]
 
 # 描述
@@ -56,5 +58,4 @@ Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 We the People (Herman, 1993) - 《我们人民》
 World War II: Barbarossa to Berlin (Raicer, 2002) - 《二战：巴巴罗萨到柏林》
 
-![[page_121.png]]
 :::

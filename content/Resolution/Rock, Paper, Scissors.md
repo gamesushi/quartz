@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p188_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Nobody but Us Chickens (Nunn, 2003)
 Secret Labyrinth (Kobbert, 1998)
 Stratego (Mogendorff, 1946)
 
-![[page_189.png]]
 :::
+
 :::lang zh
+
 ![[p188_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Nobody but Us Chickens (Nunn, 2003) - 《Nobody but Us Chickens》
 Secret Labyrinth (Kobbert, 1998) - 《Secret Labyrinth》
 Stratego (Mogendorff, 1946) - 《陆军棋》
 
-![[page_189.png]]
 :::

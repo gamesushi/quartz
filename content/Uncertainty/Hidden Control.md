@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p325_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Kremlin (Hostettler, 1986)
 Mythology (Peek, 1980)
 Nothing Personal (Avery and Vasel, 2013)
 
-![[page_326.png]]
 :::
+
 :::lang zh
+
 ![[p325_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Kremlin (Hostettler, 1986) - 《克里姆林宫》
 Mythology (Peek, 1980) - 《Mythology》
 Nothing Personal (Avery and Vasel, 2013) - 《Nothing Personal》
 
-![[page_326.png]]
 :::

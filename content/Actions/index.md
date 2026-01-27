@@ -25,8 +25,10 @@
 - [[Slide/Push]]
 - [[Matching]]
 - [[Drawing]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 动作 (Actions)
 
@@ -53,4 +55,5 @@
 - [[Slide/Push|滑动/推动]]
 - [[Matching|匹配]]
 - [[Drawing|绘图]]
-  :::
+
+:::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p285_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Tigris & Euphrates (Knizia, 1997)
 Welcome to Centerville (Jensen, 2017)
 Wendake (Sabia, 2017)
 
-![[page_286.png]]
 :::
+
 :::lang zh
+
 ![[p285_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Tigris & Euphrates (Knizia, 1997) - 《底格里斯河与幼发拉底河》
 Welcome to Centerville (Jensen, 2017) - 《Welcome to Centerville》
 Wendake (Sabia, 2017) - 《Wendake》
 
-![[page_286.png]]
 :::

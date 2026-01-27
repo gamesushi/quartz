@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p421_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Going, Going, GONE! (Nicholson, 2013)
 M.U.L.E. (Berry, 1983)
 Sumer (Favorov, Gunnarrson, Raab, and Suthers, 2017)
 
-![[page_422.png]]
 :::
+
 :::lang zh
+
 ![[p421_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Going, Going, GONE! (Nicholson, 2013) - 《Going, Going, GONE!》
 M.U.L.E. (Berry, 1983) - 《M.U.L.E.》
 Sumer (Favorov, Gunnarrson, Raab, and Suthers, 2017) - 《Sumer》
 
-![[page_422.png]]
 :::

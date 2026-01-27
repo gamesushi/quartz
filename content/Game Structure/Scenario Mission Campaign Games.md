@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p55_0.png]]
 
 # Description
@@ -29,11 +30,10 @@ T.I.M.E Stories (Chassenet and Rozoy, 2015)
 Ticket to Ride (Moon, 2004)
 Unlock! series (Various, 2017)
 
-![[page_56.png]]
-
-![[page_57.png]]
 :::
+
 :::lang zh
+
 ![[p55_0.png]]
 
 # 描述
@@ -64,7 +64,4 @@ T.I.M.E Stories (Chassenet and Rozoy, 2015) - 《时空故事》
 Ticket to Ride (Moon, 2004) - 《车票之旅》
 Unlock! series (Various, 2017) - 《大搜查/Unlock!》系列
 
-![[page_56.png]]
-
-![[page_57.png]]
 :::

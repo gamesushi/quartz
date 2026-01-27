@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p107_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Magic: The Gathering (Garfield, 1993)
 Mille Bornes (Dujardin, 1954)
 Squad Leader (Hill, 1977)
 
-![[page_108.png]]
 :::
+
 :::lang zh
+
 ![[p107_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Magic: The Gathering (Garfield, 1993) - 《万智牌》
 Mille Bornes (Dujardin, 1954) - 《Mille Bornes》
 Squad Leader (Hill, 1977) - 《Squad Leader》
 
-![[page_108.png]]
 :::

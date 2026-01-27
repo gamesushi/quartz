@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p253_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Suburbia (Alspach, 2012)
 Tigris & Euphrates (Knizia, 1997)
 Vinci (Keyaerts, 1999)
 
-![[page_254.png]]
 :::
+
 :::lang zh
+
 ![[p253_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Suburbia (Alspach, 2012) - 《Suburbia》
 Tigris & Euphrates (Knizia, 1997) - 《底格里斯河与幼发拉底河》
 Vinci (Keyaerts, 1999) - 《Vinci》
 
-![[page_254.png]]
 :::

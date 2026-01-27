@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p337_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ Monopoly (Darrow and Magie, 1933)
 Roads and Boats (Doumen and Wiersinga, 1999)
 Sidereal Confluence (Deichmann, 2017)
 
-![[page_338.png]]
 :::
+
 :::lang zh
+
 ![[p337_0.png]]
 
 # 描述
@@ -52,5 +54,4 @@ Monopoly (Darrow and Magie, 1933) - 《大富翁》
 Roads and Boats (Doumen and Wiersinga, 1999) - 《路与船》
 Sidereal Confluence (Deichmann, 2017) - 《Sidereal Confluence》
 
-![[page_338.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p122_0.png]]
 
 # Description
@@ -23,8 +24,11 @@ Risk: Star Wars Edition (D’Aloisio, Rucker, and Van Ness, 2015)
 Illustration 3.4  Command Cards from Memoir ’44. While all are Recon cards, each may only activate units in the highlighted region.
 
 ![[p123_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p122_0.png]]
 
 # 描述
@@ -49,4 +53,5 @@ Risk: Star Wars Edition (D’Aloisio, Rucker, and Van Ness, 2015) - 《风险：
 插图 3.4 《大战回忆录》中的命令卡。虽然都是侦察卡，但每张只能激活高亮区域的单位。
 
 ![[p123_0.png]]
+
 :::

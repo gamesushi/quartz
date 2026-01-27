@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p467_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Melee/Wizard (Jackson, 1977)
 Rise and Decline of the Tird Reich (Greenwood and Prados, 1974)
 Tikal (Kiesling and Kramer, 1999)
 
-![[page_468.png]]
 :::
+
 :::lang zh
+
 ![[p467_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Melee/Wizard (Jackson, 1977) - 《Melee/Wizard》
 Rise and Decline of the Third Reich (Greenwood and Prados, 1974) - 《第三帝国的兴亡》
 Tikal (Kiesling and Kramer, 1999) - 《提卡亚》
 
-![[page_468.png]]
 :::

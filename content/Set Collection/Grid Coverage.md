@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p543_0.png]]
 
 # Description
@@ -30,9 +31,10 @@ The Princes of Florence (Kramer, Ulrich, and Ulrich, 2000)
 Ubongo (Rejchtman, 2003)
 You Need Drew’s Truck (Young, 2003)
 
-![[page_545.png]]
 :::
+
 :::lang zh
+
 ![[p543_0.png]]
 
 # 描述
@@ -66,5 +68,4 @@ The Princes of Florence (Kramer, Ulrich, and Ulrich, 2000) - 《佛罗伦萨王�
 Ubongo (Rejchtman, 2003) - 《乌邦果》
 You Need Drew’s Truck (Young, 2003) - 《You Need Drew’s Truck》
 
-![[page_545.png]]
 :::

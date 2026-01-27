@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p386_0.png]]
 
 # Description
@@ -15,9 +16,10 @@ price. Monopoly does specify that the Banker auctions the property and must sell
 
 Monopoly (Darrow and Magie, 1933)
 
-![[page_387.png]]
 :::
+
 :::lang zh
+
 ![[p386_0.png]]
 
 # 描述
@@ -34,5 +36,4 @@ Monopoly (Darrow and Magie, 1933)
 
 Monopoly (Darrow and Magie, 1933) - 《大富翁》
 
-![[page_387.png]]
 :::

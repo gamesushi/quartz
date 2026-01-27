@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p462_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Senet (Unknown)
 Snakes & Ladders (Unknown, ∼200 bce)
 Talisman (Harris, 1983)
 
-![[page_463.png]]
 :::
+
 :::lang zh
+
 ![[p462_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Senet (Unknown) - 《塞尼特》
 Snakes & Ladders (Unknown, ∼200 bce) - 《蛇梯棋》
 Talisman (Harris, 1983) - 《Talisman》
 
-![[page_463.png]]
 :::

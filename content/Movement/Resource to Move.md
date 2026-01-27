@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p469_0.png]]
 
 # Description
@@ -22,8 +23,11 @@ Scotland Yard (Burggraf, Garrels, Hoermann, Ifland, Scheerer, and Schlegel, 1983
 Illustration 10.2  The movement chart in Hare and Tortoise, which uses a triangular cost system. Moving 4 spaces costs 10 carrots, while moving 8 spaces costs 36 carrots.
 
 ![[p470_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p469_0.png]]
 
 # 描述
@@ -47,4 +51,5 @@ Scotland Yard (Burggraf, Garrels, Hoermann, Ifland, Scheerer, and Schlegel, 1983
 插图10.2 《龟兔赛跑》中的移动图表，使用三角成本系统。移动4格花费10根胡萝卜，而移动8格花费36根胡萝卜。
 
 ![[p470_0.png]]
+
 :::

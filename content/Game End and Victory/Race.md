@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p257_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ Sky Runner (Glimne, Karlsson and Sevelin, 1999)
 Snakes & Ladders (Unknown, ∼200 bce)
 Sorry! (Haskell, Jr. and Storey, 1929)
 
-![[page_258.png]]
 :::
+
 :::lang zh
+
 ![[p257_0.png]]
 
 # 描述
@@ -56,5 +58,4 @@ Sky Runner (Glimne, Karlsson and Sevelin, 1999) - 《云中竞速》
 Snakes & Ladders (Unknown, ∼200 bce) - 《蛇梯棋》
 Sorry! (Haskell, Jr. and Storey, 1929) - 《Sorry!》
 
-![[page_258.png]]
 :::

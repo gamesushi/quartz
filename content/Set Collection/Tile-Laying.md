@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p540_0.png]]
 
 # Description
@@ -30,9 +31,10 @@ Rome: City of Marble (Myers, 2015)
 Suburbia (Alspach, 2012)
 Völuspá (Caputo, 2012)
 
-![[page_542.png]]
 :::
+
 :::lang zh
+
 ![[p540_0.png]]
 
 # 描述
@@ -66,5 +68,4 @@ Rome: City of Marble (Myers, 2015) - 《Rome: City of Marble》
 Suburbia (Alspach, 2012) - 《Suburbia》
 Völuspá (Caputo, 2012) - 《Völuspá》
 
-![[page_542.png]]
 :::

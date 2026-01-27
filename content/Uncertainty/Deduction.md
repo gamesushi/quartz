@@ -1,5 +1,4 @@
 :::lang en
-![[page_327.png]]
 
 # Description
 
@@ -29,10 +28,9 @@ Sleuth (Sackson, 1971)
 Tobago (Allen, 2009)
 Trapwords (Chvátil, 2018)
 
-![[page_329.png]]
 :::
+
 :::lang zh
-![[page_327.png]]
 
 # 描述
 
@@ -63,5 +61,4 @@ Sleuth (Sackson, 1971) - 《Sleuth》
 Tobago (Allen, 2009) - 《Tobago》
 Trapwords (Chvátil, 2018) - 《Trapwords》
 
-![[page_329.png]]
 :::

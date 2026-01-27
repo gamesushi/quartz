@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p140_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Drakon (Jolly, 2001)
 Finca (Sentker and zur Linde, 2009)
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003)
 
-![[page_141.png]]
 :::
+
 :::lang zh
+
 ![[p140_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Drakon (Jolly, 2001) - 《达肯》
 Finca (Sentker and zur Linde, 2009) - 《芬卡》
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003) - 《战争机器/部落》
 
-![[page_141.png]]
 :::

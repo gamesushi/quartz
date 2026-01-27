@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p104_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ Sorry! (Haskell, Jr. and Storey, 1929)
 Trouble (Kohner, Kohner, and Kroll, 1965)
 UNO (Robbins, 1971)
 
-![[page_106.png]]
 :::
+
 :::lang zh
+
 ![[p104_0.png]]
 
 # 描述
@@ -54,5 +56,4 @@ Sorry! (Haskell, Jr. and Storey, 1929) - 《Sorry!》
 Trouble (Kohner, Kohner, and Kroll, 1965) - 《Trouble》
 UNO (Robbins, 1971) - 《UNO》
 
-![[page_106.png]]
 :::

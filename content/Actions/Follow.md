@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p129_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Puerto Rico (Seyfarth, 2002)
 SPQF (Rodiek, 2018)
 Tiny Epic Galaxies (Almes, 2015)
 
-![[page_130.png]]
 :::
+
 :::lang zh
+
 ![[p129_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Puerto Rico (Seyfarth, 2002) - 《波多黎各》
 SPQF (Rodiek, 2018) - 《SPQF：森林帝国》
 Tiny Epic Galaxies (Almes, 2015) - 《小小史诗银河》
 
-![[page_130.png]]
 :::

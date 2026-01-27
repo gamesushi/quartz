@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p523_0.png]]
 
 # Description
@@ -29,9 +30,10 @@ King of Tokyo (Garfield, 2011)
 Memoir ’44 (Borg, 2004)
 Nexus Ops (Cantino and Kimball, 2005)
 
-![[page_525.png]]
 :::
+
 :::lang zh
+
 ![[p523_0.png]]
 
 # 描述
@@ -64,5 +66,4 @@ King of Tokyo (Garfield, 2011) - 《东京之王》
 Memoir ’44 (Borg, 2004) - 《大战回忆录》
 Nexus Ops (Cantino and Kimball, 2005) - 《星海争霸》
 
-![[page_525.png]]
 :::

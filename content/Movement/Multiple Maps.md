@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p504_0.png]]
 
 # Description
@@ -19,8 +20,11 @@ World in Flames (Pinder and Rowland, 1985)
 Illustration 10.10  The board in Buck Rogers: Battle for the 25th Century. Fleets and planets are moved on the solar system map in the upper center. When a fleet is in the same space as a planet or asteroid, ground forces may be landed onto the larger map for that object.
 
 ![[p505_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p504_0.png]]
 
 # 描述
@@ -41,4 +45,5 @@ World in Flames (Pinder and Rowland, 1985) - 《World in Flames》
 插图10.10 《Buck Rogers: Battle for the 25th Century》中的版图。舰队和行星在上方中心的太阳系地图上移动。当舰队与行星或小行星在同一空间时，地面部队可以降落到该物体的较大地图上。
 
 ![[p505_0.png]]
+
 :::

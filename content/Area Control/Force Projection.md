@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p526_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Hive (Yianni, 2001)
 Onitama (Sato, 2014)
 Photosynthesis (Hach, 2017)
 
-![[page_527.png]]
 :::
+
 :::lang zh
+
 ![[p526_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Hive (Yianni, 2001) - 《昆虫棋》
 Onitama (Sato, 2014) - 《Onitama》
 Photosynthesis (Hach, 2017) - 《光合作用》
 
-![[page_527.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p85_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Merchants of Amsterdam (Knizia, 2000)
 Pit (Cayce, Gavitt, and Parker, 1903)
 Space Cadets: Dice Duel (Engelstein and Engelstein, 2013)
 
-![[page_86.png]]
 :::
+
 :::lang zh
+
 ![[p85_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Merchants of Amsterdam (Knizia, 2000) - 《阿姆斯特丹商人》
 Pit (Cayce, Gavitt, and Parker, 1903) - 《Pit》
 Space Cadets: Dice Duel (Engelstein and Engelstein, 2013) - 《Space Cadets: Dice Duel》
 
-![[page_86.png]]
 :::

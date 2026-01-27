@@ -12,8 +12,10 @@
 - [[Scenario/Mission/Campaign Games]]
 - [[Score-and-Reset Games]]
 - [[Legacy Games]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 游戏结构 (Game Structure)
 
@@ -27,4 +29,5 @@
 - [[Scenario/Mission/Campaign Games|场景/任务/战役游戏]]
 - [[Score-and-Reset Games|计分并重置游戏]]
 - [[Legacy Games|遗产游戏]]
-  :::
+
+:::

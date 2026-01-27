@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p353_0.png]]
 
 # Description
@@ -15,9 +16,10 @@ Ascension: Deckbuilding Game (Fiorillo and Gary, 2010)
 Dominion (Vaccarino, 2008)
 Star Realms (Dougherty and Kastle, 2014)
 
-![[page_354.png]]
 :::
+
 :::lang zh
+
 ![[p353_0.png]]
 
 # 描述
@@ -34,5 +36,4 @@ Ascension: Deckbuilding Game (Fiorillo and Gary, 2010) - 《暗杀神》
 Dominion (Vaccarino, 2008) - 《皇舆争霸》
 Star Realms (Dougherty and Kastle, 2014) - 《星域奇航》
 
-![[page_354.png]]
 :::

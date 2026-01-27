@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p450_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Fabled Fruit (Friese, 2016)
 Wisdom of Solomon (duBarry, 2018)
 Yedo (Ginste and Plancke, 2012)
 
-![[page_451.png]]
 :::
+
 :::lang zh
+
 ![[p450_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Fabled Fruit (Friese, 2016) - 《寓言水果》
 Wisdom of Solomon (duBarry, 2018) - 《所罗门的智慧》
 Yedo (Ginste and Plancke, 2012) - 《江户》
 
-![[page_451.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p464_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ The Duke (Holcomb and Mclaughlin, 2013)
 Navia Dratp (Yamazaki, 2004)
 Shogi (Unknown)
 
-![[page_466.png]]
 :::
+
 :::lang zh
+
 ![[p464_0.png]]
 
 # 描述
@@ -57,5 +59,4 @@ The Duke (Holcomb and Mclaughlin, 2013) - 《公爵棋》
 Navia Dratp (Yamazaki, 2004) - 《Navia Dratp》
 Shogi (Unknown) - 《将棋》
 
-![[page_466.png]]
 :::

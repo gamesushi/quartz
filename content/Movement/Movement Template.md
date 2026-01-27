@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p499_0.png]]
 
 # Description
@@ -24,8 +25,11 @@ Illustration 10.9a  A movement template in X-Wing. There is an indent on the s
 Illustration 10.9b  In Lazer Ryderz, players move by placing templates but older templates stay on the table for a few turns. This both limits where a player can move, as certain templates may be unavailable, and also creates obstacles on the table as templates cannot be crossed. Two separate templates are shown for a better sense of scale.
 
 ![[p501_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p499_0.png]]
 
 # 描述
@@ -51,4 +55,5 @@ Wings of War (Angiolini and Paglia, 2004) - 《战争之翼》
 插图10.9b 在《Lazer Ryderz》中，玩家通过放置模板来移动，但较旧的模板会在桌子上停留几回合。这既限制了玩家可以移动的地方，因为某些模板可能不可用，也 在桌子上制造了障碍，因为模板不能被穿过。显示两个单独的模板以获得更好的比例感。
 
 ![[p501_0.png]]
+
 :::

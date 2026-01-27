@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p224_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Space Freaks (Jantunen and Wikström, 2017)
 Valparaiso (Malz and Malz, 2018)
 Wildlands (Wallace, 2018)
 
-![[page_225.png]]
 :::
+
 :::lang zh
+
 ![[p224_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Space Freaks (Jantunen and Wikström, 2017) - 《Space Freaks》
 Valparaiso (Malz and Malz, 2018) - 《Valparaiso》
 Wildlands (Wallace, 2018) - 《Wildlands》
 
-![[page_225.png]]
 :::

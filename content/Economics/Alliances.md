@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p379_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Struggle of Empires (Wallace, 2004)
 Trough the Ages: A Story of Civilization (Chvátil, 1986)
 Werewolf (Davidoff and Plotkin, 1986)
 
-![[page_380.png]]
 :::
+
 :::lang zh
+
 ![[p379_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Struggle of Empires (Wallace, 2004) - 《Struggle of Empires》
 Trough the Ages: A Story of Civilization (Chvátil, 1986) - 《历史巨轮》（注：年份应为2006，1986可能是笔误或指早期版本？）
 Werewolf (Davidoff and Plotkin, 1986) - 《狼人杀》
 
-![[page_380.png]]
 :::

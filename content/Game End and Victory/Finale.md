@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p276_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Cable Car (Henn, 2009)
 Killer Bunnies and the Quest for the Magic Carrot (Bellinger, 2002)
 Monsters Menace America (Connors and Knight, 2005)
 
-![[page_277.png]]
 :::
+
 :::lang zh
+
 ![[p276_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Cable Car (Henn, 2009) - 《Cable Car》
 Killer Bunnies and the Quest for the Magic Carrot (Bellinger, 2002) - 《Killer Bunnies and the Quest for the Magic Carrot》
 Monsters Menace America (Connors and Knight, 2005) - 《Monsters Menace America》
 
-![[page_277.png]]
 :::

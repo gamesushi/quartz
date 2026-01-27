@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p367_0.png]]
 
 # Description
@@ -29,9 +30,10 @@ Lords of Waterdeep (Lee and Tompson, 2012)
 Rail Baron (Erickson and Erickson, 1977)
 Railway Rivals (Watts, 1984)
 
-![[page_369.png]]
 :::
+
 :::lang zh
+
 ![[p367_0.png]]
 
 # 描述
@@ -64,5 +66,4 @@ Lords of Waterdeep (Lee and Tompson, 2012) - 《深水城领主》
 Rail Baron (Erickson and Erickson, 1977) - 《Rail Baron》
 Railway Rivals (Watts, 1984) - 《Railway Rivals》
 
-![[page_369.png]]
 :::

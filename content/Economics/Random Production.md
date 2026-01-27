@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p361_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Crude: The Oil Game (St. Laurent, 1974)
 Machi Koro (Suganuma, 2012)
 Space Base (Clair, 2018)
 
-![[page_363.png]]
 :::
+
 :::lang zh
+
 ![[p361_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Crude: The Oil Game (St. Laurent, 1974) - 《原油：石油游戏》
 Machi Koro (Suganuma, 2012) - 《骰子街》
 Space Base (Clair, 2018) - 《太空基地》
 
-![[page_363.png]]
 :::

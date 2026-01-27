@@ -20,8 +20,10 @@
 - [[Dutch Priority Auction]]
 - [[Bids as Wagers]]
 - [[Auction Compensation]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 拍卖 (Auctions)
 
@@ -43,4 +45,5 @@
 - [[Dutch Priority Auction|荷式优先权拍卖]]
 - [[Bids as Wagers|竞价作为赌注]]
 - [[Auction Compensation|拍卖补偿]]
-  :::
+
+:::

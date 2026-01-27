@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p439_0.png]]
 
 # Description
@@ -27,8 +28,11 @@ Viticulture (Stegmaier and Stone, 2013)
 Illustration 9.1 Three different workers from Manhattan Project—Engineer, Scientist, and Laborer. Some placement spaces only allow specific types of workers to be placed there.
 
 ![[p440_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p439_0.png]]
 
 # 描述
@@ -57,4 +61,5 @@ Viticulture (Stegmaier and Stone, 2013) - 《葡萄园》
 插图9.1 《曼哈顿计划》中的三种不同工人——工程师、科学家和劳工。有些放置空间只允许特定类型的工人放置在那里。
 
 ![[p440_0.png]]
+
 :::

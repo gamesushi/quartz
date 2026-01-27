@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p416_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Modern Art (Knizia, 1992)
 No Tanks! (Gimmler, 2004)
 Ra (Knizia, 1999)
 
-![[page_417.png]]
 :::
+
 :::lang zh
+
 ![[p416_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Modern Art (Knizia, 1992) - 《现代艺术》
 No Tanks! (Gimmler, 2004) - 《No Thanks!》（中文常译为“那就算了”或“不，谢谢”）
 Ra (Knizia, 1999) - 《Ra》
 
-![[page_417.png]]
 :::

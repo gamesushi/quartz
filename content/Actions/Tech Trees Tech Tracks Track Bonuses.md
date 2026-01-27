@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p147_0.png]]
 
 # Description
@@ -31,8 +32,11 @@ Illustration 3.8  The Muster Diagram from Titan, showing which creatures may r
 ![[p148_0.png]]
 
 ![[p149_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p147_0.png]]
 
 # 描述
@@ -65,4 +69,5 @@ Twilight Imperium (Petersen, 1997) - 《帝国的曙光》
 ![[p148_0.png]]
 
 ![[p149_0.png]]
+
 :::

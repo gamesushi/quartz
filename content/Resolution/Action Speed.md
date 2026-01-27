@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p220_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Libertalia (Mori, 2012)
 Magic: The Gathering (Garfield, 1993)
 Titan (McAllister and Trampier, 1980)
 
-![[page_221.png]]
 :::
+
 :::lang zh
+
 ![[p220_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Libertalia (Mori, 2012) - 《Libertalia》
 Magic: The Gathering (Garfield, 1993) - 《万智牌》
 Titan (McAllister and Trampier, 1980) - 《泰坦》
 
-![[page_221.png]]
 :::

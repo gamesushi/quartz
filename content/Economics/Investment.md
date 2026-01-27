@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p364_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ Shark (Vanaise, 1987)
 Tobago (Allen, 2009)
 Wheedle (Knizia, 2002)
 
-![[page_366.png]]
 :::
+
 :::lang zh
+
 ![[p364_0.png]]
 
 # 描述
@@ -56,5 +58,4 @@ Shark (Vanaise, 1987) - 《Shark》
 Tobago (Allen, 2009) - 《Tobago》
 Wheedle (Knizia, 2002) - 《Wheedle》
 
-![[page_366.png]]
 :::

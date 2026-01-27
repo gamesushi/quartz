@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p268_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Get the Goods (Ado and Moon, 1996)
 High Society (Knizia, 1995)
 Pandemic (Leacock, 2008)
 
-![[page_269.png]]
 :::
+
 :::lang zh
+
 ![[p268_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Get the Goods (Ado and Moon, 1996) - 《Get the Goods》
 High Society (Knizia, 1995) - 《上流社会》
 Pandemic (Leacock, 2008) - 《瘟疫危机》
 
-![[page_269.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p211_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ The Big Idea (Ernest, 2000)
 Cards Against Humanity (Dillon, Dranove, Halpern, Hantoot, Munk, Pinsof, Temkin, and Weinstein, 2009)
 Say Anything (Crapuchettes and Pillalamarri, 2008)
 
-![[page_212.png]]
 :::
+
 :::lang zh
+
 ![[p211_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ The Big Idea (Ernest, 2000) - 《The Big Idea》
 Cards Against Humanity (Dillon, Dranove, Halpern, Hantoot, Munk, Pinsof, Temkin, and Weinstein, 2009) - 《反人类牌》
 Say Anything (Crapuchettes and Pillalamarri, 2008) - 《Say Anything》
 
-![[page_212.png]]
 :::

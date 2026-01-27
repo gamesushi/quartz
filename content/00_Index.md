@@ -14,8 +14,10 @@
 - [[10_Author_Bio | Author Bio]]
 - [[11_Introduction | Introduction]]
 - [[12_Introduction_to_the_Second_Edition | Introduction to the Second Edition]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 📘 桌游设计积木
 
@@ -31,4 +33,5 @@
 - [[10_Author_Bio | 作者简介]]
 - [[11_Introduction | 简介]]
 - [[12_Introduction_to_the_Second_Edition | 第二版简介]]
-  :::
+
+:::

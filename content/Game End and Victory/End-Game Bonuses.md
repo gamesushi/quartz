@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p255_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Suburbia (Alspach, 2012)
 Terraforming Mars (Fryxelius, 2016)
 Ticket to Ride (Moon, 2004)
 
-![[page_256.png]]
 :::
+
 :::lang zh
+
 ![[p255_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Suburbia (Alspach, 2012) - 《Suburbia》
 Terraforming Mars (Fryxelius, 2016) - 《殖民火星》
 Ticket to Ride (Moon, 2004) - 《车票之旅》
 
-![[page_256.png]]
 :::

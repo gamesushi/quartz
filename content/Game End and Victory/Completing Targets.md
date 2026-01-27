@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p266_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Pandemic (Leacock, 2008)
 Race for the Galaxy (Lehmann, 2007)
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004)
 
-![[page_267.png]]
 :::
+
 :::lang zh
+
 ![[p266_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Pandemic (Leacock, 2008) - 《瘟疫危机》
 Race for the Galaxy (Lehmann, 2007) - 《银河竞逐》
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004) - 《魔戒圣战》
 
-![[page_267.png]]
 :::

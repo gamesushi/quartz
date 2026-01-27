@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p418_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Hearts (Unknown, 1850)
 High Society (Knizia, 1995)
 No Tanks! (Gimmler, 2004)
 
-![[page_420.png]]
 :::
+
 :::lang zh
+
 ![[p418_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Hearts (Unknown, 1850) - 《红心大战》
 High Society (Knizia, 1995) - 《上流社会》
 No Tanks! (Gimmler, 2004) - 《No Thanks!》
 
-![[page_420.png]]
 :::

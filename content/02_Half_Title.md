@@ -6,8 +6,8 @@
 
 Building Blocks of Tabletop Game Design Second Edition
 
-![[page_2.png]]
 :::
+
 :::lang zh
 
 # 半标题页
@@ -16,5 +16,4 @@ Building Blocks of Tabletop Game Design Second Edition
 
 桌游设计积木 第二版
 
-![[page_2.png]]
 :::

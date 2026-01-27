@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p513_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Risk (Lamorisse and Levin, 1959)
 Root (Werle, 2018)
 Small World (Keyaerts, 2009)
 
-![[page_514.png]]
 :::
+
 :::lang zh
+
 ![[p513_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ Risk (Lamorisse and Levin, 1959) - 《风险》
 Root (Werle, 2018) - 《茂林源记》
 Small World (Keyaerts, 2009) - 《小世界》
 
-![[page_514.png]]
 :::

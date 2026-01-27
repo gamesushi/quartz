@@ -1,4 +1,5 @@
-﻿:::lang en
+:::lang en
+
 # Table of Contents
 
 ## Page 6
@@ -30,8 +31,6 @@ STR-06 Single-Loser Games
 STR-07 Traitor Games
 
 # Discussion
-
-![[page_6.png]]
 
 ## Page 7
 
@@ -103,8 +102,6 @@ TRN-14 Passed Action Token
 
 # Discussion
 
-![[page_7.png]]
-
 ## Page 8
 
 ix ﻿Contents TRN-15 Interleaved vs. Sequential Phases
@@ -175,8 +172,6 @@ ACT-14 Advantage Token
 
 # Discussion
 
-![[page_8.png]]
-
 ## Page 9
 
 x ﻿Contents ACT-15 Gating and Unlocking
@@ -242,8 +237,6 @@ RES-06 Card Play
 RES-07 Rock, Paper, Scissors
 
 # Discussion
-
-![[page_9.png]]
 
 ## Page 10
 
@@ -323,8 +316,6 @@ RES-26 Neighbor Scope
 
 # Discussion
 
-![[page_10.png]]
-
 ## Page 11
 
 xii ﻿Contents Game End and Victory VIC-01 Victory Points from Game State
@@ -399,8 +390,6 @@ VIC-18 Catch the Leader
 
 # Discussion
 
-![[page_11.png]]
-
 ## Page 12
 
 xiii ﻿Contents VIC-19 Tug of War
@@ -466,8 +455,6 @@ UNC-13 Induction
 UNC-14 Questions and Answers
 
 # Discussion
-
-![[page_12.png]]
 
 ## Page 13
 
@@ -543,8 +530,6 @@ ECO-18 Negotiation
 
 # Discussion
 
-![[page_13.png]]
-
 ## Page 14
 
 xv ﻿Contents ECO-19 Alliances
@@ -615,8 +600,6 @@ AUC-15 Fixed-Placement Auction
 
 # Discussion
 
-![[page_14.png]]
-
 ## Page 15
 
 xvi ﻿Contents AUC-16 Dutch Priority Auction
@@ -674,8 +657,6 @@ MOV-02 Roll and Move
 MOV-03 Pattern Movement
 
 # Discussion
-
-![[page_15.png]]
 
 ## Page 16
 
@@ -751,8 +732,6 @@ MOV-21 Pieces as Map
 
 # Discussion
 
-![[page_16.png]]
-
 ## Page 17
 
 xviii ﻿Contents MOV-22 Multiple Maps
@@ -811,8 +790,6 @@ SET-03 Grid Coverage
 
 # Discussion
 
-![[page_17.png]]
-
 ## Page 18
 
 xix ﻿Contents SET-04 Network Building
@@ -861,10 +838,12 @@ CAR-09 Tags
 
 Game Index Index
 
-![[page_18.png]]
 :::
+
 :::lang zh
+
 # 目录
 
 （内容保留英文原文，请参阅对应章节的翻译内容）
+
 :::

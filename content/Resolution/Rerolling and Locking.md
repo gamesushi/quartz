@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p222_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ King of Tokyo (Garfield, 2011)
 Yahtzee (Lowe, 1956)
 Zombie Dice (Jackson, 2010)
 
-![[page_223.png]]
 :::
+
 :::lang zh
+
 ![[p222_0.png]]
 
 # 描述
@@ -45,5 +47,4 @@ King of Tokyo (Garfield, 2011) - 《东京之王》
 Yahtzee (Lowe, 1956) - 《快艇骰子》
 Zombie Dice (Jackson, 2010) - 《Zombie Dice》
 
-![[page_223.png]]
 :::

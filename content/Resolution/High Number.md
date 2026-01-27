@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p173_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Magic: The Gathering (Garfield, 1993)
 Risk (Lamorisse and Levin, 1959)
 War (Unknown)
 
-![[page_175.png]]
 :::
+
 :::lang zh
+
 ![[p173_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Magic: The Gathering (Garfield, 1993) - 《万智牌》
 Risk (Lamorisse and Levin, 1959) - 《Risk/风险/战国风云》
 War (Unknown) - 《战争》
 
-![[page_175.png]]
 :::

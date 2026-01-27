@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p550_0.png]]
 
 # Description
@@ -24,11 +25,10 @@ Race for the Galaxy (Lehmann, 2007)
 Seasons (Bonnessée, 2012)
 Steampunk Rally (Bishop, 2015)
 
-![[page_551.png]]
-
-![[page_552.png]]
 :::
+
 :::lang zh
+
 ![[p550_0.png]]
 
 # 描述
@@ -54,7 +54,4 @@ Race for the Galaxy (Lehmann, 2007) - 《银河竞逐》
 Seasons (Bonnessée, 2012) - 《季节》
 Steampunk Rally (Bishop, 2015) - 《蒸汽朋克拉力赛》
 
-![[page_551.png]]
-
-![[page_552.png]]
 :::

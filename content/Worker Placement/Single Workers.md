@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p448_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ The Gallerist (Lacerda, 2015)
 Istanbul (Dorn, 2014)
 Kanban (Lacerda, 2014)
 
-![[page_449.png]]
 :::
+
 :::lang zh
+
 ![[p448_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ The Gallerist (Lacerda, 2015) - 《画廊家》
 Istanbul (Dorn, 2014) - 《伊斯坦布尔》
 Kanban (Lacerda, 2014) - 《看板》
 
-![[page_449.png]]
 :::

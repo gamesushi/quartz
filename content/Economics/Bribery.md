@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p372_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Sheriff of Nottingham (Halaban and Zatz, 2014)
 Tonga Bonga (Dorra, 1998)
 Traders of Genoa (Dorn, 2001)
 
-![[page_373.png]]
 :::
+
 :::lang zh
+
 ![[p372_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Sheriff of Nottingham (Halaban and Zatz, 2014) - 《诺丁汉警长》
 Tonga Bonga (Dorra, 1998) - 《Tonga Bonga》
 Traders of Genoa (Dorn, 2001) - 《热那亚商人》
 
-![[page_373.png]]
 :::

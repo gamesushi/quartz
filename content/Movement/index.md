@@ -26,8 +26,10 @@
 - [[Multiple Maps]]
 - [[Shortcuts]]
 - [[Hidden Movement]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 移动 (Movement)
 
@@ -55,4 +57,5 @@
 - [[Multiple Maps|多重地图]]
 - [[Shortcuts|捷径]]
 - [[Hidden Movement|隐藏移动]]
-  :::
+
+:::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p441_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ Snowdonia (Boydell, 2012)
 Stone Age (Brunnhofer, 2008)
 Village (Brand and Brand, 2011)
 
-![[page_442.png]]
 :::
+
 :::lang zh
+
 ![[p441_0.png]]
 
 # 描述
@@ -56,5 +58,4 @@ Snowdonia (Boydell, 2012) - 《斯诺登尼亚》
 Stone Age (Brunnhofer, 2008) - 《石器时代》
 Village (Brand and Brand, 2011) - 《村庄》
 
-![[page_442.png]]
 :::

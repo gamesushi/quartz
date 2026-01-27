@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p68_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Civilization (Tresham, 1980)
 Power Grid (Friese, 2004)
 Rise and Decline of the Tird Reich (Greenwood and Prados, 1974)
 
-![[page_69.png]]
 :::
+
 :::lang zh
+
 ![[p68_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Civilization (Tresham, 1980) - 《Civilization》
 Power Grid (Friese, 2004) - 《电力公司》
 Rise and Decline of the Third Reich (Greenwood and Prados, 1974) - 《第三帝国的兴亡》
 
-![[page_69.png]]
 :::

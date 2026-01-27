@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p87_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Incan Gold (Faidutti and Moon, 2005)
 Libertalia (Mori, 2012)
 Robo Rally (Garfield, 1994)
 
-![[page_88.png]]
 :::
+
 :::lang zh
+
 ![[p87_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Incan Gold (Faidutti and Moon, 2005) - 《印加宝藏》
 Libertalia (Mori, 2012) - 《Libertalia》
 Robo Rally (Garfield, 1994) - 《机器人拉力赛》
 
-![[page_88.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p79_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Caylus (Attia, 2005)
 The Networks (Hova, 2016)
 Sentient (Kevern, 2017)
 
-![[page_81.png]]
 :::
+
 :::lang zh
+
 ![[p79_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Caylus (Attia, 2005) - 《凯吕斯》
 The Networks (Hova, 2016) - 《电视网》
 Sentient (Kevern, 2017) - 《Sentient》
 
-![[page_81.png]]
 :::

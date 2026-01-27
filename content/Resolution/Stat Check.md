@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p176_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Nexus Ops (Cantino and Kimball, 2005)
 Titan (McAllister and Trampier, 1980)
 Warhammer Age of Sigmar (Uncredited, 2015)
 
-![[page_177.png]]
 :::
+
 :::lang zh
+
 ![[p176_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Nexus Ops (Cantino and Kimball, 2005) - 《Nexus Ops》
 Titan (McAllister and Trampier, 1980) - 《泰坦》
 Warhammer Age of Sigmar (Uncredited, 2015) - 《战锤：西格玛时代》
 
-![[page_177.png]]
 :::

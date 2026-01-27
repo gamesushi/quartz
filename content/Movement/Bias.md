@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p487_0.png]]
 
 # Description
@@ -27,9 +28,10 @@ Robo Rally (Garfield, 1994)
 Tutankhamen (Knizia, 1993)
 Yacht Race (Uncredited, 1960)
 
-![[page_489.png]]
 :::
+
 :::lang zh
+
 ![[p487_0.png]]
 
 # 描述
@@ -60,5 +62,4 @@ Robo Rally (Garfield, 1994) - 《机器人拉力赛》
 Tutankhamen (Knizia, 1993) - 《图坦卡蒙》
 Yacht Race (Uncredited, 1960) - 《Yacht Race》
 
-![[page_489.png]]
 :::

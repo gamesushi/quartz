@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p247_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Lords of Waterdeep (Lee and Tompson, 2012)
 Nexus Ops (Cantino and Kimball, 2005)
 Splendor (André, 2014)
 
-![[page_248.png]]
 :::
+
 :::lang zh
+
 ![[p247_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ Lords of Waterdeep (Lee and Tompson, 2012) - 《深水城领主》
 Nexus Ops (Cantino and Kimball, 2005) - 《异星来客》
 Splendor (André, 2014) - 《璀璨宝石》
 
-![[page_248.png]]
 :::

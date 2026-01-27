@@ -22,8 +22,10 @@
 - [[Negotiation]]
 - [[Alliances]]
 - [[Resource Queue]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 经济 (Economics)
 
@@ -47,4 +49,5 @@
 - [[Negotiation|谈判]]
 - [[Alliances|结盟]]
 - [[Resource Queue|资源队列]]
-  :::
+
+:::

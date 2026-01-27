@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p178_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Malifaux (Caroland, Johns, and Weber, 2009)
 Uncharted Seas (Fawcett and Sims, 2008)
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003)
 
-![[page_179.png]]
 :::
+
 :::lang zh
+
 ![[p178_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Malifaux (Caroland, Johns, and Weber, 2009) - 《Malifaux》
 Uncharted Seas (Fawcett and Sims, 2008) - 《Uncharted Seas》
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003) - 《战争机甲/Hordes》
 
-![[page_179.png]]
 :::

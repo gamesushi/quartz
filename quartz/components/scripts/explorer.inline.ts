@@ -86,7 +86,12 @@ function createFileNode(currentSlug: FullSlug, node: FileTrieNode): HTMLLIElemen
   const a = li.querySelector("a") as HTMLAnchorElement
   a.href = resolveRelative(currentSlug, node.slug)
   a.dataset.for = node.slug
-  a.textContent = node.displayName
+  if (node.data?.titleZh) {
+    a.classList.add("dual-lang")
+    a.innerHTML = `<span class="lang-en">${node.displayName}</span><span class="lang-zh">${node.data.titleZh}</span>`
+  } else {
+    a.textContent = node.displayName
+  }
 
   if (currentSlug === node.slug) {
     a.classList.add("active")
@@ -122,11 +127,21 @@ function createFolderNode(
     a.href = resolveRelative(currentSlug, folderPath)
     a.dataset.for = folderPath
     a.className = "folder-title"
-    a.textContent = node.displayName
+    if (node.data?.titleZh) {
+      a.classList.add("dual-lang")
+      a.innerHTML = `<span class="lang-en">${node.displayName}</span><span class="lang-zh">${node.data.titleZh}</span>`
+    } else {
+      a.textContent = node.displayName
+    }
     button.replaceWith(a)
   } else {
     const span = titleContainer.querySelector(".folder-title") as HTMLElement
-    span.textContent = node.displayName
+    if (node.data?.titleZh) {
+      span.classList.add("dual-lang")
+      span.innerHTML = `<span class="lang-en">${node.displayName}</span><span class="lang-zh">${node.data.titleZh}</span>`
+    } else {
+      span.textContent = node.displayName
+    }
   }
 
   // if the saved state is collapsed or the default state is collapsed

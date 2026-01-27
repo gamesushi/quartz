@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p282_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Guardians (Flores, 2018)
 Starship Samurai (Vega, 2018)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_284.png]]
 :::
+
 :::lang zh
+
 ![[p282_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Guardians (Flores, 2018) - 《Guardians》
 Starship Samurai (Vega, 2018) - 《Starship Samurai》
 Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 
-![[page_284.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p113_0.png]]
 
 # Description
@@ -17,8 +18,6 @@ player to the left. Because the card chosen is secret, this system generates inf
 Agricola (Rosenberg, 2007)
 Citadels (Faidutti, 2000)
 
-![[page_114.png]]
-
 Coimbra (Brasini and Gigli, 2018)
 Dungeon Lords (Chvátil, 2008)
 La Granja (Keller and Odendahl, 2014)
@@ -27,9 +26,8 @@ Race for the Galaxy (Lehmann, 2007)
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004)
 Yspahan (Pauchon, 2006)
 
-![[page_115.png]]
-:::
 :::lang zh
+
 ![[p113_0.png]]
 
 # 描述
@@ -48,8 +46,6 @@ Yspahan (Pauchon, 2006)
 Agricola (Rosenberg, 2007) - 《农场主》
 Citadels (Faidutti, 2000) - 《富饶之城》
 
-![[page_114.png]]
-
 Coimbra (Brasini and Gigli, 2018) - 《科英布拉》
 Dungeon Lords (Chvátil, 2008) - 《地下城领主》
 La Granja (Keller and Odendahl, 2014) - 《农庄》
@@ -58,5 +54,4 @@ Race for the Galaxy (Lehmann, 2007) - 《银河竞逐》
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004) - 《魔戒圣战》
 Yspahan (Pauchon, 2006) - 《伊斯法罕》
 
-![[page_115.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p131_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ A Game of Trones (Petersen and Wilson, 2003)
 Starcraft: The Board Game (Konieczka and Petersen, 2007)
 Victorian Masterminds (Bauza and Lang, 2019)
 
-![[page_133.png]]
 :::
+
 :::lang zh
+
 ![[p131_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ A Game of Trones (Petersen and Wilson, 2003) - 《权力的游戏》
 Starcraft: The Board Game (Konieczka and Petersen, 2007) - 《星际争霸：图版游戏》
 Victorian Masterminds (Bauza and Lang, 2019) - 《维多利亚主谋》
 
-![[page_133.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p75_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ High Society (Knizia, 1995)
 Stone Age (Brunnhofer, 2008)
 Twilight Imperium (Petersen, 1997)
 
-![[page_78.png]]
 :::
+
 :::lang zh
+
 ![[p75_0.png]]
 
 # 描述
@@ -58,5 +60,4 @@ High Society (Knizia, 1995) - 《上流社会》
 Stone Age (Brunnhofer, 2008) - 《石器时代》
 Twilight Imperium (Petersen, 1997) - 《帝国的曙光》
 
-![[page_78.png]]
 :::

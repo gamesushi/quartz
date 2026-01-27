@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p359_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ Monopoly (Darrow and Magie, 1933)
 Mystic Vale (Clair, 2016)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 
-![[page_360.png]]
 :::
+
 :::lang zh
+
 ![[p359_0.png]]
 
 # 描述
@@ -52,5 +54,4 @@ Monopoly (Darrow and Magie, 1933) - 《大富翁》
 Mystic Vale (Clair, 2016) - 《Mystic Vale》
 Trough the Ages: A Story of Civilization (Chvátil, 2006) - 《历史巨轮》
 
-![[page_360.png]]
 :::

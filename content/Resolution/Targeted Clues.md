@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p213_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Cluzzle (Hamilton, 2004)
 Decrypto (Dagenais-Lesperance, 2018)
 Dixit (Roubira, 2008)
 
-![[page_214.png]]
 :::
+
 :::lang zh
+
 ![[p213_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Cluzzle (Hamilton, 2004) - 《Cluzzle》
 Decrypto (Dagenais-Lesperance, 2018) - 《截码战》
 Dixit (Roubira, 2008) - 《只言片语/迪克西特》
 
-![[page_214.png]]
 :::

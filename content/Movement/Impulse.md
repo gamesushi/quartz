@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p475_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Attack Vector: Tactical (Burnside, Finley, and Valle, 2004)
 Car Wars (Irby and Jackson, 1981)
 Star Fleet Battles (Cole, 1979)
 
-![[page_476.png]]
 :::
+
 :::lang zh
+
 ![[p475_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Attack Vector: Tactical (Burnside, Finley, and Valle, 2004) - 《Attack Vector: 
 Car Wars (Irby and Jackson, 1981) - 《Car Wars》
 Star Fleet Battles (Cole, 1979) - 《星际舰队之战》
 
-![[page_476.png]]
 :::

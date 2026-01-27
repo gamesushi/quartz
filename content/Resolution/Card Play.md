@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p186_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Starship Samurai (Vega, 2018)
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004)
 We the People (Herman, 1993)
 
-![[page_187.png]]
 :::
+
 :::lang zh
+
 ![[p186_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Starship Samurai (Vega, 2018) - 《Starship Samurai》
 War of the Ring (Di Meglio, Maggi, and Nepitello, 2004) - 《魔戒圣战》
 We the People (Herman, 1993) - 《We the People》
 
-![[page_187.png]]
 :::

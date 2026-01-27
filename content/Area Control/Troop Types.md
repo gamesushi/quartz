@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p518_0.png]]
 
 # Description
@@ -31,9 +32,10 @@ Titan (McAllister and Trampier, 1980)
 Triassic Terror (Hawes, 2013)
 Twilight Imperium (Petersen, 1997)
 
-![[page_520.png]]
 :::
+
 :::lang zh
+
 ![[p518_0.png]]
 
 # 描述
@@ -68,5 +70,4 @@ Titan (McAllister and Trampier, 1980) - 《泰坦》
 Triassic Terror (Hawes, 2013) - 《三叠纪恐怖》
 Twilight Imperium (Petersen, 1997) - 《帝国的曙光》
 
-![[page_520.png]]
 :::

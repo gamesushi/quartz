@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p58_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Ravenous River (Shalev, 2016)
 Red7 (Chudyk and Cieslik, 2014)
 Rhino Hero (Frisco and Strumph, 2011)
 
-![[page_59.png]]
 :::
+
 :::lang zh
+
 ![[p58_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ Ravenous River (Shalev, 2016) - 《Ravenous River》
 Red7 (Chudyk and Cieslik, 2014) - 《Red7》
 Rhino Hero (Frisco and Strumph, 2011) - 《犀牛英雄/Rhino Hero》
 
-![[page_59.png]]
 :::

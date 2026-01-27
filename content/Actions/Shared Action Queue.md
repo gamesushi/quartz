@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p127_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Kraftwagen (Cramer, 2015)
 Major General: Duel of Time (Liu, Moorman, Yeong, and Zhao, 2017)
 Mottainai (Chudyk, 2015)
 
-![[page_128.png]]
 :::
+
 :::lang zh
+
 ![[p127_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Kraftwagen (Cramer, 2015) - 《汽车制造厂》
 Major General: Duel of Time (Liu, Moorman, Yeong, and Zhao, 2017) - 《少将：时间决斗》
 Mottainai (Chudyk, 2015) - 《Mottainai》
 
-![[page_128.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p218_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ The table above shows the chances of rolling different numbers with a standard d
 Dungeons & Dragons (Arneson and Gygax, 1977)
 Root (Wehrle, 2018)
 
-![[page_219.png]]
 :::
+
 :::lang zh
+
 ![[p218_0.png]]
 
 # 描述
@@ -41,5 +43,4 @@ Result 1 die 2 dice, high (%) 2 dice, low (%) 3 dice, median (%)
 Dungeons & Dragons (Arneson and Gygax, 1977) - 《龙与地下城》
 Root (Wehrle, 2018) - 《茂林源记》
 
-![[page_219.png]]
 :::

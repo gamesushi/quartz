@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p183_0.png]]
 
 # Description
@@ -24,9 +25,10 @@ Eclipse (Tahkokallio, 2011)
 Memoir ’44 (Borg, 2004)
 Quarriors! (Elliott and Lang, 2011)
 
-![[page_185.png]]
 :::
+
 :::lang zh
+
 ![[p183_0.png]]
 
 # 描述
@@ -52,5 +54,4 @@ Eclipse (Tahkokallio, 2011) - 《星蚀》
 Memoir ’44 (Borg, 2004) - 《大战回忆录》
 Quarriors! (Elliott and Lang, 2011) - 《Quarriors!》
 
-![[page_185.png]]
 :::

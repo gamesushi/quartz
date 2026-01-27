@@ -7,8 +7,10 @@
 - [[Grid Coverage]]
 - [[Network Building]]
 - [[Combo Abilities]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 集合收集 (Set Collection)
 
@@ -17,4 +19,5 @@
 - [[Grid Coverage|网格覆盖]]
 - [[Network Building|网络构建]]
 - [[Combo Abilities|组合能力]]
-  :::
+
+:::

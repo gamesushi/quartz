@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p72_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Kepler (Bariot and Montiage, 2012)
 Viticulture (Stegmaier and Stone, 2013)
 Walk the Plank! (Steely and Tinney, 2013)
 
-![[page_74.png]]
 :::
+
 :::lang zh
+
 ![[p72_0.png]]
 
 # 描述
@@ -53,5 +55,4 @@ Kepler (Bariot and Montiage, 2012) - 《Kepler》
 Viticulture (Stegmaier and Stone, 2013) - 《葡萄园》
 Walk the Plank! (Steely and Tinney, 2013) - 《Walk the Plank!》
 
-![[page_74.png]]
 :::

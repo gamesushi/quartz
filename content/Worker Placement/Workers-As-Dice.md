@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p443_0.png]]
 
 # Description
@@ -20,8 +21,11 @@ Kingsburg (Chiarvesio and Iennaco, 2007)
 Illustration 9.2 The Alien Frontiers board, with various spaces occupied by dice. The Shipyard requires matching pairs of dice. All dice in the Colony Constructor must be the same value, while the Raider's Outpost requires a "run" of increasing values. Finally, dice placed in the Lunar Mine must be increasing but do not need to be consecutive.
 
 ![[p444_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p443_0.png]]
 
 # 描述
@@ -43,4 +47,5 @@ Kingsburg (Chiarvesio and Iennaco, 2007) - 《王国堡》
 插图9.2 《外星前线》棋盘，各种空间被骰子占据。造船厂需要匹配的骰子对。殖民地建造者中的所有骰子必须是相同的值，而掠夺者前哨需要递增值的"顺子"。最后，放置在月球矿的骰子必须递增，但不需要连续。
 
 ![[p444_0.png]]
+
 :::

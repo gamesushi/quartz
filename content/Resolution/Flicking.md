@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p229_0.png]]
 
 # Description
@@ -39,9 +40,10 @@ PitchCar (du Poël, 1995)
 SEAL Team Flix (Ruth & Tomas, 2018)
 Tumblin’ Dice (Grayson, Nash & Soued, 2004)
 
-![[page_231.png]]
 :::
+
 :::lang zh
+
 ![[p229_0.png]]
 
 # 描述
@@ -82,5 +84,4 @@ PitchCar (du Poël, 1995) - 《PitchCar》
 SEAL Team Flix (Ruth & Tomas, 2018) - 《海豹突击队》
 Tumblin’ Dice (Grayson, Nash & Soued, 2004) - 《Tumblin’ Dice》
 
-![[page_231.png]]
 :::

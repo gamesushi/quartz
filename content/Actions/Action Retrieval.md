@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p116_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Concordia (Gerdts, 2013)
 Gloomhaven (Childres, 2017)
 Spirit Island (Reuss, 2017)
 
-![[page_118.png]]
 :::
+
 :::lang zh
+
 ![[p116_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Concordia (Gerdts, 2013) - 《协和号》
 Gloomhaven (Childres, 2017) - 《幽港迷城》
 Spirit Island (Reuss, 2017) - 《灵迹岛》
 
-![[page_118.png]]
 :::

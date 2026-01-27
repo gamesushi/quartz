@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p530_0.png]]
 
 # Description
@@ -29,17 +30,14 @@ Unmatched (Daviau and Jacobson, 2019)
 Warhammer Age of Sigmar (Uncredited, 2015)
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003)
 
-![[page_533.png]]
-
 Set Collection ў ў Humans are pattern-seeking creatures, which perhaps explains why so many games incorporate some version of set collection. There’s a nearly endless variety of types of sets to collect. Some sets are thematic, like Noah’s pairs of animals, or the Tree Little Pigs. Some are abstract, like Poker hands or melds in Gin Rummy, and some sets are arbitrary, like the compass, tablet, and gear science cards in 7 Wonders. Even game concepts like contracts or tickets can be considered types of set. But no matter their variety and under-lying commonality, all sets are built on the idea of synergy: the value or power of the set is greater than the sum of its parts. The result of this characteristic of sets is that as players collect the components of a set, they will naturally diverge in their valuation of the remaining components. Picking up the fifth dumpling in Sushi Go! means much more than the first tempura—but for another player, that tempura completes their set and scores five points, while the first dumpling is worth only a single point. This value difference means that inter-player competition is no longer zerosum. Players can set and achieve goals that are not in diametric opposition to their opponents, and the indirect conflicts that result engender a less aggressive dynamic that can appeal to players who may shy away from direct conflict. Set collection can readily support multiple dimensions, and this is common to all but the simplest of games. Number-based sets can be collected in numerical order or in multiples of a single number. Add in colors or suits for yet another dimension. These orthogonal dimensions create choices and tension, as players consider which types of suits to collect based on their value, distribution of their components, and what their opponents might be trying to collect. The rich math behind the set collection makes it a great tool for designers, but just as important for its popularity is the thematic consonance and DOI:  10.1201/9781003179184-12
-
-![[page_534.png]]
 
 intuitiveness of the set collection. In Ticket to Ride, there’s no imaginable reason why, at least from a simulation perspective, a set of four blue train cards can connect Chicago to Omaha, and also Helena to Winnipeg but not Winnipeg to Duluth, or Dallas to El Paso. Surely, the actual inputs of labor, capital, and raw materials are similar, and it’s hard to think why, in practice, the blue tracks are any different from the green ones. And yet, through the set collection, these issues present no challenge to players, their understanding of the game, and their willingness to accept its conceits. Some tracks are green, and some are blue. Game on. That’s the real magic of the set collection. It is an incredibly versatile mechanism for abstracting a whole host of possible game activities. Sometimes, these sets feel richly thematic and representative of the activities being simulated, and other times, the sets are merely a veneer. But our human love for patterns and combinations means we’ll accept quite a bit of abstraction in our set collection. Coupling this activity with clever scoring and collection dynamics, you have one of the fundamental building blocks of board game design. While set collection can be implemented with many different kinds of components, by far the most common components are cards and tiles. For the sake of simplicity, we will refer to set elements generically as cards, unless referring to a specific game that uses some other component.
 
-![[page_535.png]]
 :::
+
 :::lang zh
+
 ![[p530_0.png]]
 
 # 描述
@@ -72,13 +70,8 @@ Unmatched (Daviau and Jacobson, 2019) - 《Unmatched》
 Warhammer Age of Sigmar (Uncredited, 2015) - 《战锤：西格玛时代》
 Warmachine/Hordes (McVey, Snoddy, and Wilson, 2003) - 《战争机器/部落》
 
-![[page_533.png]]
-
 Set Collection（套装收集） 人类是寻找模式的生物，这也许解释了为什么这么多游戏包含某种版本的套装收集。有几乎无穷无尽的套装类型可供收集。有些套装是主题性的，如诺亚成对的动物，或三只小猪。有些是抽象的，如扑克手牌或《金罗美》（Gin Rummy）中的牌组，还有一些套装是任意的，如《七大奇迹》（7 Wonders）中的指南针、石碑和齿轮科学卡。甚至像合同或车票这样的游戏概念也可以被认为是套装类型。但无论它们的多样性和潜在的共性如何，所有套装都建立在协同作用的概念之上：套装的价值或力量大于其部分的总和。这种套装特征的结果是，随着玩家收集套装的组件，他们对剩余组件的估值自然会发生分歧。在《寿司走！》（Sushi Go!）中拿起第五个饺子比第一个天妇罗意义重大得多——但对于另一个玩家来说，那个天妇罗完成了他们的套装并获得五分，而第一个饺子只值一分。这种价值差异意味着玩家之间的竞争不再是零和的。玩家可以设定和实现与对手并不截然对立的目标，由此产生的间接冲突产生了一种不那么具有攻击性的动态，这种动态可以吸引那些可能回避直接冲突的玩家。套装收集可以很容易地支持多个维度，这在除最简单的游戏之外的所有游戏中都很常见。基于数字的套装可以按数字顺序或单个数字的倍数收集。加入颜色或花色以获得另一个维度。这些正交维度创造了选择和紧张感，因为玩家根据其价值、组件分布以及对手可能试图收集的内容来考虑要收集哪种类型的花色。套装收集背后丰富的数学使其成为设计师的绝佳工具，但就其受欢迎程度而言，同样重要的是主题的一致性和 DOI: 10.1201/9781003179184-12
-
-![[page_534.png]]
 
 套装收集的直观性。在《车票之旅》（Ticket to Ride）中，至少从模拟的角度来看，没有理由说明为什么一组四张蓝色火车卡可以连接芝加哥到奥马哈，也可以连接海伦娜到温尼伯，但不能连接温尼伯到杜鲁斯，或达拉斯到埃尔帕索。当然，劳动力、资本和原材料的实际投入是相似的，很难想象为什么在实践中蓝色轨道与绿色轨道有任何不同。然而，通过套装收集，这些问题对玩家、他们对游戏的理解以及他们接受其设想的意愿没有挑战。有些轨道是绿色的，有些是蓝色的。游戏开始。这就是套装收集的真正魔力。这是一个令人难以置信的多功能机制，用于抽象大量可能的游戏活动。有时，这些套装感觉主题丰富，代表了正在模拟的活动，而其他时候，套装仅仅是一种饰面。但我们人类对模式和组合的热爱意味着我们会接受套装收集中相当多的抽象。将此活动与巧妙的计分和收集动态相结合，你就拥有了桌面游戏设计的基本构建块之一。虽然套装收集可以用许多不同种类的组件来实现，但到目前为止，最常见的组件是卡牌和板块。为了简单起见，我们将统称套装元素为卡牌，除非提到使用其他组件的特定游戏。
 
-![[page_535.png]]
 :::

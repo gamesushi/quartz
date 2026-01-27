@@ -10,8 +10,10 @@
 - [[Force Projection]]
 - [[Zone of Control]]
 - [[Line of Sight]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 区域控制 (Area Control)
 
@@ -23,4 +25,5 @@
 - [[Force Projection|力量投射]]
 - [[Zone of Control|控制区]]
 - [[Line of Sight|视线]]
-  :::
+
+:::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p110_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ Starship Samurai (Vega, 2018)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Tikal (Kiesling and Kramer, 1999)
 
-![[page_112.png]]
 :::
+
 :::lang zh
+
 ![[p110_0.png]]
 
 # 描述
@@ -58,5 +60,4 @@ Starship Samurai (Vega, 2018) - 《星舰武士》
 Trough the Ages: A Story of Civilization (Chvátil, 2006) - 《历史巨轮》
 Tikal (Kiesling and Kramer, 1999) - 《提卡尔》
 
-![[page_112.png]]
 :::

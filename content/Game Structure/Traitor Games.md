@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p53_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Saboteur (Moyersoen, 2004)
 Shadows over Camelot (Cathala and Laget, 2005)
 Werewolf (Davidoff and Plotkin, 1986)
 
-![[page_54.png]]
 :::
+
 :::lang zh
+
 ![[p53_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Saboteur (Moyersoen, 2004) - 《矮人矿坑/Saboteur》
 Shadows over Camelot (Cathala and Laget, 2005) - 《圆桌骑士/Shadows over Camelot》
 Werewolf (Davidoff and Plotkin, 1986) - 《狼人杀》
 
-![[page_54.png]]
 :::

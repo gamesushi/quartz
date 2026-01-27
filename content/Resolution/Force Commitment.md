@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p205_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Rex: Final Days of an Empire (Eberle, Goodenoungh, Kitteredge, Konieczka, Olatka
 Rising Sun (Lang, 2018)
 Scythe (Stegmaier, 2016)
 
-![[page_207.png]]
 :::
+
 :::lang zh
+
 ![[p205_0.png]]
 
 # 描述
@@ -52,5 +54,4 @@ Rex: Final Days of an Empire (Eberle, Goodenoungh, Kitteredge, Konieczka, Olatka
 Rising Sun (Lang, 2018) - 《旭日战魂》
 Scythe (Stegmaier, 2016) - 《镰刀战争》
 
-![[page_207.png]]
 :::

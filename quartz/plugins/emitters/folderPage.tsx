@@ -41,7 +41,7 @@ async function* processFolderInfo(
     const externalResources = pageResources(pathToRoot(slug), resources)
     const componentData: QuartzComponentProps = {
       ctx,
-      fileData: file.data,
+      fileData: { ...file.data, slug },
       externalResources,
       cfg,
       children: [],

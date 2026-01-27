@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p485_0.png]]
 
 # Description
@@ -19,8 +20,11 @@ Trough the Desert (Knizia, 1998)
 Illustration 10.6  In Expedition, players expand one of three shared expeditions (red, blue, and yellow) by adding an additional arrow token to the tip. Players are attempting to steer the expeditions to cross spaces they secretly control.
 
 ![[p486_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p485_0.png]]
 
 # 描述
@@ -41,4 +45,5 @@ Trough the Desert (Knizia, 1998) - 《穿越荒漠》
 插图10.6 在《Expedition》中，玩家通过向顶端添加额外的箭头标记来扩展三个共享探险队（红色、蓝色和黄色）之一。玩家试图引导探险队穿过他们秘密控制的空间。
 
 ![[p486_0.png]]
+
 :::

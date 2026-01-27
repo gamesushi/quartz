@@ -28,8 +28,10 @@
 - [[Flicking]]
 - [[Stacking and Balancing]]
 - [[Neighbor Scope]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 判定 (Resolution)
 
@@ -59,4 +61,5 @@
 - [[Flicking|弹指]]
 - [[Stacking and Balancing|堆叠与平衡]]
 - [[Neighbor Scope|邻居范围]]
-  :::
+
+:::

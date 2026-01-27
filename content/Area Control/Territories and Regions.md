@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p521_0.png]]
 
 # Description
@@ -23,8 +24,11 @@ War of the Ring (Di Meglio, Maggi, and Nepitello, 2004)
 Illustration 11.2  The Twilight Struggle board is clearly broken up into regions, as indicated by the backgrounds of the territories. Each territory has a stability rating, and some are designated as Battleground spaces, shown by the dark purple banner.
 
 ![[p522_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p521_0.png]]
 
 # 描述
@@ -49,4 +53,5 @@ War of the Ring (Di Meglio, Maggi, and Nepitello, 2004) - 《魔戒圣战》
 插图 11.2 《冷战热斗》的版图显然被分成了区域，如领土的背景所示。每个领土都有一个稳定等级，有些被指定为战场空间，由深紫色横幅显示。
 
 ![[p522_0.png]]
+
 :::

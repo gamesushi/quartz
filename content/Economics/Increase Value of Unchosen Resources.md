@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p374_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Puerto Rico (Seyfarth, 2002)
 Small World (Keyaerts, 2009)
 Vinci (Keyaerts, 1999)
 
-![[page_376.png]]
 :::
+
 :::lang zh
+
 ![[p374_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Puerto Rico (Seyfarth, 2002) - 《波多黎各》
 Small World (Keyaerts, 2009) - 《小世界》
 Vinci (Keyaerts, 1999) - 《Vinci》
 
-![[page_376.png]]
 :::

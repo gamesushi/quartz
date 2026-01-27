@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p344_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Star Wars: Rebellion (Konieczka, 2016)
 Time War (Peek, 1979)
 World In Flames (Pinder and Rowland, 1985)
 
-![[page_346.png]]
 :::
+
 :::lang zh
+
 ![[p344_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Star Wars: Rebellion (Konieczka, 2016) - 《星球大战：叛乱》
 Time War (Peek, 1979) - 《Time War》
 World In Flames (Pinder and Rowland, 1985) - 《战火世界》
 
-![[page_346.png]]
 :::

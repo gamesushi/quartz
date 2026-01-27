@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p60_0.png]]
 
 # Description
@@ -27,9 +28,10 @@ Pandemic Legacy: Season 1 (Daviau and Leacock, 2015)
 Risk Legacy (Daviau and Dupuis, 2011)
 Zombie Teenz Evolution (Lobet, 2020)
 
-![[page_62.png]]
 :::
+
 :::lang zh
+
 ![[p60_0.png]]
 
 # 描述
@@ -60,5 +62,4 @@ Pandemic Legacy: Season 1 (Daviau and Leacock, 2015) - 《瘟疫危机：承传 
 Risk Legacy (Daviau and Dupuis, 2011) - 《Risk Legacy》
 Zombie Teenz Evolution (Lobet, 2020) - 《Zombie Teenz Evolution》
 
-![[page_62.png]]
 :::

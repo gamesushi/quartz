@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p274_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ The Russian Campaign (Edwards, 1974)
 Space Base (Clair, 2018)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_275.png]]
 :::
+
 :::lang zh
+
 ![[p274_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ The Russian Campaign (Edwards, 1974) - 《俄罗斯战役》
 Space Base (Clair, 2018) - 《太空基地》
 Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 
-![[page_275.png]]
 :::

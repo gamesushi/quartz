@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p498_0.png]]
 
 # Description
@@ -15,8 +16,11 @@ Chainsaw Warrior (Hand, 1987)
 Incan Gold (Faidutti and Moon, 2005)
 Maiden’s Quest (Shannon, 2018)
 One Deck Dungeon (Cieslik, 2016)
+
 :::
+
 :::lang zh
+
 ![[p498_0.png]]
 
 # 描述
@@ -33,4 +37,5 @@ Chainsaw Warrior (Hand, 1987) - 《Chainsaw Warrior》
 Incan Gold (Faidutti and Moon, 2005) - 《印加宝藏》
 Maiden’s Quest (Shannon, 2018) - 《Maiden’s Quest》
 One Deck Dungeon (Cieslik, 2016) - 《地下城》
+
 :::

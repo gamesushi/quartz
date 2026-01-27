@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p70_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Age of Steam (Wallace, 2002)
 El Grande (Kramer and Ulrich, 1995)
 A Game of Trones (Petersen and Wilson, 2003)
 
-![[page_71.png]]
 :::
+
 :::lang zh
+
 ![[p70_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Age of Steam (Wallace, 2002) - 《蒸汽时代》
 El Grande (Kramer and Ulrich, 1995) - 《大王》
 A Game of Trones (Petersen and Wilson, 2003) - 《权力的游戏》
 
-![[page_71.png]]
 :::

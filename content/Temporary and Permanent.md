@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p249_0.png]]
 
 Victory Points
@@ -21,8 +22,11 @@ Kemet (Bariot and Montiage, 2012)
 Illustration 5.1  Kemet has permanent Victory Points (square tokens) and temporary Victory Points (round tokens). The image on the tokens indicates the source of the points, which is of particular help in remembering when the temporary points are lost.
 
 ![[p250_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p249_0.png]]
 
 胜利点数
@@ -45,4 +49,5 @@ Kemet (Bariot and Montiage, 2012) - 《Kemet》
 插图5.1 《Kemet》有永久胜利点数（方形代币）和暂时胜利点数（圆形代币）。代币上的图像指示积分的来源，这对于记住何时丢失暂时积分特别有帮助。
 
 ![[p250_0.png]]
+
 :::

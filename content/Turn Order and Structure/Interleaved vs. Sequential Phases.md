@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p101_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Trough the Ages: A Story of Civilization (Chvátil, 2006)
 Interleaved Orleans (Stockhausen, 2014)
 Power Grid (Friese, 2004)
 
-![[page_102.png]]
 :::
+
 :::lang zh
+
 ![[p101_0.png]]
 
 # 描述
@@ -53,5 +55,4 @@ Trough the Ages: A Story of Civilization (Chvátil, 2006) - 《历史巨轮》
 Orleans (Stockhausen, 2014) - 《奥尔良》
 Power Grid (Friese, 2004) - 《电力公司》
 
-![[page_102.png]]
 :::

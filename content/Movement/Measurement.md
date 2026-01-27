@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p471_0.png]]
 
 # Description
@@ -19,8 +20,11 @@ Warhammer Age of Sigmar (Uncredited, 2015)
 Illustration 10.3  The measurement diagram from the Infinity rules. They specify that movement measurements are made from the front of the unit base at the start to the front at the destination.
 
 ![[p472_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p471_0.png]]
 
 # 描述
@@ -41,4 +45,5 @@ Warhammer Age of Sigmar (Uncredited, 2015) - 《战锤：西格玛时代》
 插图10.3 《无限》规则中的测量图。它们规定移动测量是从起始处的单位基座前部到目的地的前部。
 
 ![[p472_0.png]]
+
 :::

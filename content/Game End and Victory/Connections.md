@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p272_0.png]]
 
 # Description
@@ -24,8 +25,11 @@ Twixt (Randolph, 1962)
 Illustration 5.2  Nearing the end of a game of TransAmerica. The first player to connect all five of their cities (one of each color) wins the round.
 
 ![[p273_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p272_0.png]]
 
 # 描述
@@ -51,4 +55,5 @@ Twixt (Randolph, 1962) - 《Twixt》
 插图5.2 接近《TransAmerica》游戏的一局结束。第一个连接所有五个城市（每个颜色一个）的玩家赢得这一轮。
 
 ![[p273_0.png]]
+
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p262_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Small World (Keyaerts, 2009)
 The Speicherstadt (Feld, 2010)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_263.png]]
 :::
+
 :::lang zh
+
 ![[p262_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Small World (Keyaerts, 2009) - 《小世界》
 The Speicherstadt (Feld, 2010) - 《汉堡仓库城》
 Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 
-![[page_263.png]]
 :::

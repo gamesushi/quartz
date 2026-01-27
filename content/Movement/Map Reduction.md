@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p494_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Sinking of the Titanic (Uncredited, 1975)
 Survive: Escape from Atlantis (Courtland-Smith, 1982)
 Ticket to Ride (Moon, 2004)
 
-![[page_495.png]]
 :::
+
 :::lang zh
+
 ![[p494_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Sinking of the Titanic (Uncredited, 1975) - 《Sinking of the Titanic》
 Survive: Escape from Atlantis (Courtland-Smith, 1982) - 《逃离亚特兰蒂斯》
 Ticket to Ride (Moon, 2004) - 《车票之旅》
 
-![[page_495.png]]
 :::

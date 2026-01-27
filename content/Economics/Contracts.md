@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p370_0.png]]
 
 # Description
@@ -23,8 +24,11 @@ Undermining (Tolman, 2011)
 Illustration 7.7  Two sample contract cards from Century: Spice Road. Paying the cubes shown on the bottom yields the victory points shown just above them.
 
 ![[p371_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p370_0.png]]
 
 # 描述
@@ -49,4 +53,5 @@ Undermining (Tolman, 2011) - 《Undermining》
 插图7.7 《香料之路》中的两张合同样本卡。支付底部显示的方块会产生正上方显示的胜利点数。
 
 ![[p371_0.png]]
+
 :::

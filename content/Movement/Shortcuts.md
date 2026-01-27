@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p506_0.png]]
 
 # Description
@@ -13,8 +14,11 @@ Shortcuts are a way for designers to warp the geometry of the board, to give pla
 
 Clue (Pratt, 1949)
 Dungeoneer (Denmark, 2003)
+
 :::
+
 :::lang zh
+
 ![[p506_0.png]]
 
 # 描述
@@ -29,4 +33,5 @@ Dungeoneer (Denmark, 2003)
 
 Clue (Pratt, 1949) - 《妙探寻凶》
 Dungeoneer (Denmark, 2003) - 《Dungeoneer》
+
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p474_0.png]]
 
 # Description
@@ -13,8 +14,11 @@ First introduced in the dog-sled racing game, Snow Tails, this Drift system is b
 
 Mush! Mush!: Snow Tails 2 (Lamont and Lamont, 2013)
 Snow Tails (Lamont and Lamont, 2008)
+
 :::
+
 :::lang zh
+
 ![[p474_0.png]]
 
 # 描述
@@ -29,4 +33,5 @@ Snow Tails (Lamont and Lamont, 2008)
 
 Mush! Mush!: Snow Tails 2 (Lamont and Lamont, 2013) - 《Mush! Mush!: Snow Tails 2》
 Snow Tails (Lamont and Lamont, 2008) - 《北极拉力》
+
 :::

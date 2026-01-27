@@ -11,8 +11,10 @@
 - [[Deck Construction]]
 - [[Multi-Use Cards]]
 - [[Tags]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 卡牌机制 (Card Mechanisms)
 
@@ -25,4 +27,5 @@
 - [[Deck Construction|套牌构筑]]
 - [[Multi-Use Cards|多用途卡牌]]
 - [[Tags|标签]]
-  :::
+
+:::

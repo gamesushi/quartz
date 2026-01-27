@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p426_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Die Speicherstadt (Feld, 2010)
 Jórvík (Feld, 2016)
 Spyrium (Attia, 2013)
 
-![[page_428.png]]
 :::
+
 :::lang zh
+
 ![[p426_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Spyrium (Attia, 2013)
 Jórvík (Feld, 2016) - 《Jórvík》
 Spyrium (Attia, 2013) - 《Spyrium》
 
-![[page_428.png]]
 :::

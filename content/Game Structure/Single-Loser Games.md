@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p51_0.png]]
 
 # Description
@@ -20,9 +21,10 @@ Jenga (Scott, 1983)
 Pairs (Ernest, Glumpler, and Peterson, 2014)
 Rhino Hero (Frisco and Strumph, 2011)
 
-![[page_52.png]]
 :::
+
 :::lang zh
+
 ![[p51_0.png]]
 
 # 描述
@@ -44,5 +46,4 @@ Jenga (Scott, 1983) - 《叠叠乐》
 Pairs (Ernest, Glumpler, and Peterson, 2014) - 《Pairs》
 Rhino Hero (Frisco and Strumph, 2011) - 《犀牛英雄/Rhino Hero》
 
-![[page_52.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p339_0.png]]
 
 # Description
@@ -21,9 +22,10 @@ Pit (Cayce, Gavitt, and Parker, 1903)
 Sidereal Confluence (Deichmann, 2017)
 Trade on the Tigris (Engelstein and Sturm, 2018)
 
-![[page_340.png]]
 :::
+
 :::lang zh
+
 ![[p339_0.png]]
 
 # 描述
@@ -46,5 +48,4 @@ Pit (Cayce, Gavitt, and Parker, 1903) - 《Pit》
 Sidereal Confluence (Deichmann, 2017) - 《Sidereal Confluence》
 Trade on the Tigris (Engelstein and Sturm, 2018) - 《Trade on the Tigris》
 
-![[page_340.png]]
 :::

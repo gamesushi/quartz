@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p502_0.png]]
 
 # Description
@@ -15,9 +16,10 @@ Hive (Yianni, 2001)
 Maelstrom (Hardy, Jolly, and Petersen, 2001)
 Vortex (Hardy, Jolly, and Petersen, 2001)
 
-![[page_503.png]]
 :::
+
 :::lang zh
+
 ![[p502_0.png]]
 
 # 描述
@@ -34,5 +36,4 @@ Hive (Yianni, 2001) - 《昆虫棋/蜂巢》
 Maelstrom (Hardy, Jolly, and Petersen, 2001) - 《Maelstrom》
 Vortex (Hardy, Jolly, and Petersen, 2001) - 《Vortex》
 
-![[page_503.png]]
 :::

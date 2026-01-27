@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p496_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Stay Alive (Barlow, 1965)
 Wiz-War (Jolly, 1983)
 Yedo (Ginste and Plancke, 2012)
 
-![[page_497.png]]
 :::
+
 :::lang zh
+
 ![[p496_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Stay Alive (Barlow, 1965) - 《Stay Alive》
 Wiz-War (Jolly, 1983) - 《Wiz-War》
 Yedo (Ginste and Plancke, 2012) - 《Yedo》
 
-![[page_497.png]]
 :::

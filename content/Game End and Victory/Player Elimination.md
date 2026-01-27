@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p260_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Secret Hitler (Boxleiter, Gupta, and Matthews, 2016)
 Shadow Hunters (Ikeda, 2005)
 Werewolf (Davidoff and Plotkin, 1986)
 
-![[page_261.png]]
 :::
+
 :::lang zh
+
 ![[p260_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Secret Hitler (Boxleiter, Gupta, and Matthews, 2016) - 《希特勒的秘密》
 Shadow Hunters (Ikeda, 2005) - 《暗影猎人》
 Werewolf (Davidoff and Plotkin, 1986) - 《狼人杀》
 
-![[page_261.png]]
 :::

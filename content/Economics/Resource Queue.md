@@ -1,5 +1,4 @@
 :::lang en
-![[page_381.png]]
 
 # Description
 
@@ -26,10 +25,9 @@ Patchwork (Rosenberg, 2014)
 Retreat to Darkmoor (Loomis and Shalev, 2016)
 Walk the Dogs (Moon, Weissblum 2005)
 
-![[page_383.png]]
 :::
+
 :::lang zh
-![[page_381.png]]
 
 # 描述
 
@@ -56,29 +54,26 @@ Patchwork (Rosenberg, 2014) - 《拼布艺术》
 Retreat to Darkmoor (Loomis and Shalev, 2016) - 《Retreat to Darkmoor》
 Walk the Dogs (Moon, Weissblum 2005) - 《Walk the Dogs》
 
-![[page_383.png]]
 :::
+
 :::lang en
+
 Auctions
 
 A common concern in game design is how to allocate resources fairly among players. One of the most versatile solutions is an auction. Auctions pro-vide for player agency, drama, interaction, strategy, and calculation. Tey are engaging and skill-testing, while providing players the opportunity to acquire whatever they wish, as long as they are able to pay. The branch of mathematics called Game Teory studies auctions extensively, and game designers can draw on a rich trove of auction types with widely varying dynamics. Auctions can help keep a game in balance because players can dynamically adjust their pricing in response to fluctuations in the value of goods in a game. For a time, auction mechanisms were wildly popular, and Reiner Knizia, the master of the auction, dominated the tabletop industry and the awards circuit with a dizzying array of clever and innovative auction games. Other genres, like 18xx, also incorporated auctions, especially on setup. Yet, over time, the auction has waned in popularity, as Worker Placement (Chapter 9)
 and Drafting Mechanisms (CAR-06)
 presented alternative methods for allocating actions and resources in games. Why did this shift occur? To some extent, gamer tastes change, like fashion, but designers should be aware of some of the drawbacks of the auction mechanism that contributed to its decline. Auctions depend on players being able to make accurate valuations of the lots up for auction. As players gain experience with a game, these assessments are easier to make, but for many players, the first few plays can be very frustrating. Auctions are also fragile to players who make bidding mistakes, like over-spending early. In many auction games, one bad judgment can cripple a player for the rest of the game. A challenging counterpoint to players being able to accurately judge value is that they should not be able to judge it too accurately. As an example, consider DOI:  10.1201/9781003179184-8
 
-![[page_384.png]]
-
 how much you would bid for a $10 bill. Any bid other than $10 doesn’t make sense: bid more and you’ll overpay. Bid less, and you’ll be. There needs to be some obscuring of the precise value of the lot up for bid. Some ways to do that include hidden goals, having the values depend on what lots may be available in the future, or a mechanism like set collection (Chapter 12), which makes the same good have different values to different players. Auctions can also slow a game down quite a bit. While this isn’t a problem when auctions are the central mechanism of the game, it can present problems for pacing and playtime when they are a subsystem in a bigger game. Fortunately, there are many auction mechanics that are specifically designed to address this challenge, and we discuss them in this chapter. Multiple-lot auctions, simultaneous or single-bid auctions, and auctions with substantial constraints on bidding amounts all help make auctions work better in the context of tabletop games. As you read this section, you may find that many other mechanisms can be described as a kind of auction or are isomorphic to an auction. We’ll point to examples throughout this section that may be surprising or eye-opening. Keep in mind, however, that the math underlying an auction, or any mechanism, is only one piece of the puzzle. How players experience a mechanism, how it’s presented, and the way it supports the game’s theme and setting are as much a part of the mechanism as the underlying math. Nonetheless, auctions are like the skeletal system of games, even games with no explicitly named auction mechanisms. In many cases, it is their mathematical dynamics and structure that support the rest of the game.
 
-![[page_385.png]]
 :::
+
 :::lang zh
+
 拍卖 (Auctions)
 
 游戏设计中的一个普遍关注点是如何在玩家之间公平分配资源。最通用的解决方案之一是拍卖。拍卖提供了玩家代理、戏剧性、互动、策略和计算。它们既引人入胜又考验技巧，同时为玩家提供了获得他们想要的任何东西的机会，只要他们能够支付。被称为博弈论的数学分支广泛研究拍卖，游戏设计师可以利用具有广泛不同动态的丰富拍卖类型宝库。拍卖有助于保持游戏平衡，因为玩家可以根据游戏中货物价值的波动动态调整定价。有一段时间，拍卖机制非常流行，拍卖大师Reiner Knizia凭借一系列令人眼花缭乱的巧妙创新的拍卖游戏主导了桌面行业和奖项巡回赛。其他类型，如18xx，也包含了拍卖，特别是在设置时。然而，随着时间的推移，拍卖的受欢迎程度有所下降，因为工人放置（第9章）和轮抽机制（CAR-06）提供了游戏中分配行动和资源的替代方法。为什么会发生这种转变？在某种程度上，玩家的口味像时尚一样变化，但设计师应该意识到拍卖机制的一些缺点导致了它的衰落。拍卖取决于玩家能够通过拍卖对拍品进行准确的估值。随着玩家获得游戏经验，这些评估更容易做出，但对于许多玩家来说，前几次游玩可能会非常令人沮丧。拍卖对于犯下出价错误的玩家也很脆弱，比如早期超支。在许多拍卖游戏中，一个糟糕的判断可能会使玩家在剩下的游戏中陷入瘫痪。玩家能够准确判断价值的一个具有挑战性的对立面是，他们不应该能够太准确地判断它。作为一个例子，考虑
 
-![[page_384.png]]
-
 你会为一张10美元的钞票出价多少。除10美元以外的任何出价都没有意义：出价更多，你会多付。出价更少，你会（即刻获利？原文似乎中断）。需要对拍卖品的精确价值进行一些模糊处理。做到这一点的一些方法包括隐藏目标，让价值取决于未来可能可用的拍品，或者像集合收集（第12章）这样的机制，这使得同一商品对不同玩家具有不同的价值。拍卖也会使游戏速度变慢很多。虽然当拍卖是游戏的核心机制时这不是问题，但当它们是更大游戏中的子系统时，它可能会给节奏和游戏时间带来问题。幸运的是，有许多拍卖机制专门设计用于应对这一挑战，我们将在本章中讨论它们。多拍品拍卖、同时或单次出价拍卖以及对出价金额有实质性限制的拍卖都有助于使拍卖在桌面游戏的背景下更好地运作。在阅读本节时，你可能会发现许多其他机制可以被描述为一种拍卖或与拍卖同构。我们将在本节中指出可能令人惊讶或大开眼界的例子。然而，请记住，拍卖或任何机制背后的数学只是拼图的一部分。玩家如何体验机制，它如何呈现，以及它如何支持游戏的主题和背景，与底层数学一样是机制的一部分。尽管如此，拍卖就像游戏的骨架系统，即使是没有明确命名的拍卖机制的游戏也是如此。在许多情况下，是它们的数学动态和结构支持了游戏的其余部分。
 
-![[page_385.png]]
 :::

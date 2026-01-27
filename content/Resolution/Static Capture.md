@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p198_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ Tash-Kalar: Arena of Legends (Chvátil, 2013)
 Trouble (Kohner, Kohner, and Kroll, 1965)
 Trough The Desert (Knizia, 1998)
 
-![[page_199.png]]
 :::
+
 :::lang zh
+
 ![[p198_0.png]]
 
 # 描述
@@ -56,5 +58,4 @@ Tash-Kalar: Arena of Legends (Chvátil, 2013) - 《Tash-Kalar: Arena of Legends�
 Trouble (Kohner, Kohner, and Kroll, 1965) - 《Trouble》
 Trough The Desert (Knizia, 1998) - 《穿越荒漠》
 
-![[page_199.png]]
 :::

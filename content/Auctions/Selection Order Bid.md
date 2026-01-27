@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p411_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ Age of Steam (Wallace, 2002)
 Eggs & Empire (Pinchback and Riddle, 2014)
 For Sale (Dorra, 1997)
 
-![[page_412.png]]
 :::
+
 :::lang zh
+
 ![[p411_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Age of Steam (Wallace, 2002) - 《蒸气时代》
 Eggs & Empire (Pinchback and Riddle, 2014) - 《Eggs & Empire》
 For Sale (Dorra, 1997) - 《For Sale》
 
-![[page_412.png]]
 :::

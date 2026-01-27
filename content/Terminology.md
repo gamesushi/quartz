@@ -16,8 +16,10 @@
 - [[Action Timer]]
 - [[Time Track]]
 - [[Passed Action Token]]
-  :::
-  :::lang zh
+
+:::
+
+:::lang zh
 
 # 术语 (Terminology)
 
@@ -35,4 +37,5 @@
 - [[Action Timer|行动计时器]]
 - [[Time Track|时间轨迹]]
 - [[Passed Action Token|传递行动代币]]
-  :::
+
+:::

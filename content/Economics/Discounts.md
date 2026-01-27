@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p357_0.png]]
 
 # Description
@@ -17,9 +18,10 @@ converted into a new building—it merely allows for its acquisition at no cost.
 Civilization (Tresham, 1980)
 Splendor (André, 2014)
 
-![[page_358.png]]
 :::
+
 :::lang zh
+
 ![[p357_0.png]]
 
 # 描述
@@ -38,5 +40,4 @@ Splendor (André, 2014)
 Civilization (Tresham, 1980) - 《Civilization》
 Splendor (André, 2014) - 《璀璨宝石》
 
-![[page_358.png]]
 :::

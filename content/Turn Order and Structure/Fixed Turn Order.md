@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p66_0.png]]
 
 # Description
@@ -23,9 +24,10 @@ Snakes & Ladders (Unknown, ∼200 bce)
 Splendor (André, 2014)
 Trough the Ages: A Story of Civilization (Chvátil, 2006)
 
-![[page_67.png]]
 :::
+
 :::lang zh
+
 ![[p66_0.png]]
 
 # 描述
@@ -50,5 +52,4 @@ Snakes & Ladders (Unknown, ∼200 bce) - 《蛇梯棋》
 Splendor (André, 2014) - 《璀璨宝石》
 Trough the Ages: A Story of Civilization (Chvátil, 2006) - 《历史巨轮》
 
-![[page_67.png]]
 :::

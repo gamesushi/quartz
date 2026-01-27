@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p270_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ FUSE (Klenko, 2015)
 The Omega Virus (Gray, 1992)
 Space Alert (Chvátil, 2008)
 
-![[page_271.png]]
 :::
+
 :::lang zh
+
 ![[p270_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ FUSE (Klenko, 2015) - 《FUSE》
 The Omega Virus (Gray, 1992) - 《The Omega Virus》
 Space Alert (Chvátil, 2008) - 《Space Alert》
 
-![[page_271.png]]
 :::

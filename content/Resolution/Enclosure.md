@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p200_0.png]]
 
 # Description
@@ -20,8 +21,11 @@ Trough the Desert (Knizia, 1998)
 Illustration 4.3  A game of Go in progress. White has surrounded territory on the lower left and upper right.
 
 ![[p201_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p200_0.png]]
 
 # 描述
@@ -43,4 +47,5 @@ Trough the Desert (Knizia, 1998) - 《穿越荒漠》
 插图4.3 进行中的围棋游戏。白棋包围了左下角和右上角的领土。
 
 ![[p201_0.png]]
+
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p89_0.png]]
 
 # Description
@@ -16,9 +17,10 @@ all players get to perform it, but the player(s) who chose it get to take a more
 Citadels (Faidutti, 2000)
 Race for the Galaxy (Lehmann, 2007)
 
-![[page_90.png]]
 :::
+
 :::lang zh
+
 ![[p89_0.png]]
 
 # 描述
@@ -36,5 +38,4 @@ Race for the Galaxy (Lehmann, 2007)
 Citadels (Faidutti, 2000) - 《富饶之城》
 Race for the Galaxy (Lehmann, 2007) - 《银河竞逐》
 
-![[page_90.png]]
 :::

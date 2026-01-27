@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p315_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Karuba (Dorn, 2013)
 King of Tokyo (Garfield, 2011)
 Pandemic (Leacock, 2008)
 
-![[page_316.png]]
 :::
+
 :::lang zh
+
 ![[p315_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Karuba (Dorn, 2013) - 《Karuba》
 King of Tokyo (Garfield, 2011) - 《东京之王》
 Pandemic (Leacock, 2008) - 《瘟疫危机》
 
-![[page_316.png]]
 :::

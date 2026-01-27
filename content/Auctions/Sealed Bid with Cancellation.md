@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p397_0.png]]
 
 # Description
@@ -16,9 +17,10 @@ This counter-intuitive mechanism hasn’t proven especially popular over the yea
 Hol’s Der Geier (Raj) (Randolph, 1988)
 Sky Runner (Glimne, Karlsson and Sevelin, 1999)
 
-![[page_398.png]]
 :::
+
 :::lang zh
+
 ![[p397_0.png]]
 
 # 描述
@@ -36,5 +38,4 @@ Sky Runner (Glimne, Karlsson and Sevelin, 1999)
 Hol’s Der Geier (Raj) (Randolph, 1988) - 《Hol’s Der Geier (Raj)》
 Sky Runner (Glimne, Karlsson and Sevelin, 1999) - 《Sky Runner》
 
-![[page_398.png]]
 :::

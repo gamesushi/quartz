@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p473_0.png]]
 
 # Description
@@ -14,8 +15,11 @@ As an alternative to giving fixed Movement Points to units (MOV-04), this mechan
 Battleball (Baker, 2003)
 Formula De (Lavauer and Randall, 1991)
 Mush (Moon, 1994)
+
 :::
+
 :::lang zh
+
 ![[p473_0.png]]
 
 # 描述
@@ -31,4 +35,5 @@ Mush (Moon, 1994)
 Battleball (Baker, 2003) - 《Battleball》
 Formula De (Lavauer and Randall, 1991) - 《方程式赛车》
 Mush (Moon, 1994) - 《Mush》
+
 :::

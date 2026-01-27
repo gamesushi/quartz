@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p480_0.png]]
 
 # Description
@@ -25,9 +26,10 @@ Guillotine (Peterson, 1998)
 Roadkill (Greenwood and Verssen, 1993)
 Up Front (Allen, 1983)
 
-![[page_482.png]]
 :::
+
 :::lang zh
+
 ![[p480_0.png]]
 
 # 描述
@@ -54,5 +56,4 @@ Guillotine (Peterson, 1998) - 《Guillotine》
 Roadkill (Greenwood and Verssen, 1993) - 《Roadkill》
 Up Front (Allen, 1983) - 《Up Front》
 
-![[page_482.png]]
 :::

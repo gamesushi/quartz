@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p558_0.png]]
 
 # Description
@@ -19,9 +20,10 @@ Haggis (Ross, 2010)
 President (Unknown)
 Tichu (Hostettler, 1991)
 
-![[page_559.png]]
 :::
+
 :::lang zh
+
 ![[p558_0.png]]
 
 # 描述
@@ -42,5 +44,4 @@ Haggis (Ross, 2010) - 《Haggis》
 President (Unknown) - 《大富豪/斗地主》（President通常对应大富豪，Landlord对应斗地主）
 Tichu (Hostettler, 1991) - 《梯级戏/地主》
 
-![[page_559.png]]
 :::

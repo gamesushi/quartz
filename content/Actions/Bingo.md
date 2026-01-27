@@ -1,5 +1,4 @@
 :::lang en
-![[page_155.png]]
 
 # Description
 
@@ -22,10 +21,9 @@ Rise of Augustus (Mori, 2013)
 Super Skill Pinball (Engelstein, 2020)
 Take It Easy (Burley, 1983)
 
-![[page_156.png]]
 :::
+
 :::lang zh
-![[page_155.png]]
 
 # 描述
 
@@ -48,5 +46,4 @@ Rise of Augustus (Mori, 2013) - 《奥古斯都的崛起》
 Super Skill Pinball (Engelstein, 2020) - 《超级弹珠台》
 Take It Easy (Burley, 1983) - 《轻松搞定》
 
-![[page_156.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p136_0.png]]
 
 # Description
@@ -25,9 +26,10 @@ Noria (Wagner, 2017)
 Tzolk’in: The Mayan Calendar (Luciani and Tascini, 2012)
 Warpgate (Nichipurov, 2018)
 
-![[page_137.png]]
 :::
+
 :::lang zh
+
 ![[p136_0.png]]
 
 # 描述
@@ -54,5 +56,4 @@ Noria (Wagner, 2017) - 《诺利亚》
 Tzolk’in: The Mayan Calendar (Luciani and Tascini, 2012) - 《卓尔金历》
 Warpgate (Nichipurov, 2018) - 《传送门》
 
-![[page_137.png]]
 :::

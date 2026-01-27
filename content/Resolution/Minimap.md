@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p202_0.png]]
 
 # Description
@@ -24,8 +25,11 @@ Titan (McAllister and Trampier, 1980)
 Illustration 4.4b  The battle board in Axis & Allies: Europe. The boxes are used to organize units by combat strength and track casualties. It obviates the need for players to memorize the combat strength of all the different units.
 
 ![[p204_0.png]]
+
 :::
+
 :::lang zh
+
 ![[p202_0.png]]
 
 # 描述
@@ -53,4 +57,5 @@ Titan (McAllister and Trampier, 1980) - 《泰坦》
 插图4.4b 《Axis & Allies: Europe》中的战斗版图。方框用于按战斗力组织单位并跟踪伤亡。它避免了玩家记住所有不同单位战斗力的需要。
 
 ![[p204_0.png]]
+
 :::

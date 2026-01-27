@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p341_0.png]]
 
 # Description
@@ -30,9 +31,10 @@ Stockpile (Sobol and Orden, 2015)
 Supremacy (Simpson, 1984)
 Wealth of Nations (Carroll, 2008)
 
-![[page_343.png]]
 :::
+
 :::lang zh
+
 ![[p341_0.png]]
 
 # 描述
@@ -64,5 +66,4 @@ Stockpile (Sobol and Orden, 2015) - 《股市大亨》
 Supremacy (Simpson, 1984) - 《Supremacy》
 Wealth of Nations (Carroll, 2008) - 《国富论》
 
-![[page_343.png]]
 :::

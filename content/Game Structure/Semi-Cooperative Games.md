@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p48_0.png]]
 
 # Description
@@ -24,11 +25,10 @@ The Omega Virus (Gray, 1992)
 Republic of Rome (Berthold, Greenwood, and Haines, 1990)
 Survive: Escape from Atlantis (Courtland-Smith, 1982)
 
-![[page_49.png]]
-
-![[page_50.png]]
 :::
+
 :::lang zh
+
 ![[p48_0.png]]
 
 # 描述
@@ -54,7 +54,4 @@ The Omega Virus (Gray, 1992) - 《The Omega Virus》
 Republic of Rome (Berthold, Greenwood, and Haines, 1990) - 《罗马共和国》
 Survive: Escape from Atlantis (Courtland-Smith, 1982) - 《逃离亚特兰蒂斯》
 
-![[page_49.png]]
-
-![[page_50.png]]
 :::

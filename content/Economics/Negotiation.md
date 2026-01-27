@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p377_0.png]]
 
 # Description
@@ -22,9 +23,10 @@ Republic of Rome (Berthold, Greenwood, and Haines, 1990)
 The Resistance (Eskrisge, 2009)
 Werewolf (Davidoff and Plotkin, 1986)
 
-![[page_378.png]]
 :::
+
 :::lang zh
+
 ![[p377_0.png]]
 
 # 描述
@@ -48,5 +50,4 @@ Republic of Rome (Berthold, Greenwood, and Haines, 1990) - 《罗马共和国》
 The Resistance (Eskrisge, 2009) - 《抵抗组织》
 Werewolf (Davidoff and Plotkin, 1986) - 《狼人杀》
 
-![[page_378.png]]
 :::

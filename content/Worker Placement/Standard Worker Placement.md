@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p437_0.png]]
 
 # Description
@@ -33,9 +34,10 @@ Trough the Ages: A Story of Civilization (Chvátil, 1986)
 Tribune: Primus Inter Pares (Schmiel, 2007)
 Tzolk'in: The Mayan Calendar (Luciani and Tascini, 2012)
 
-![[page_438.png]]
 :::
+
 :::lang zh
+
 ![[p437_0.png]]
 
 # 描述
@@ -70,5 +72,4 @@ Trough the Ages: A Story of Civilization (Chvátil, 1986) - 《历史巨轮》
 Tribune: Primus Inter Pares (Schmiel, 2007) - 《Tribune》
 Tzolk'in: The Mayan Calendar (Luciani and Tascini, 2012) - 《卓尔金：玛雅历法》
 
-![[page_438.png]]
 :::

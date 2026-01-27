@@ -1,5 +1,4 @@
 :::lang en
-![[page_334.png]]
 
 a,b,c? b a c a
 
@@ -21,10 +20,9 @@ Loaded Questions (Poses, 1997)
 Who in the Room (Uncredited, 2018)
 Wits & Wagers (Crapuchettes, 2005)
 
-![[page_335.png]]
 :::
+
 :::lang zh
-![[page_334.png]]
 
 a,b,c? b a c a
 
@@ -46,5 +44,4 @@ Loaded Questions (Poses, 1997) - 《Loaded Questions》
 Who in the Room (Uncredited, 2018) - 《Who in the Room》
 Wits & Wagers (Crapuchettes, 2005) - 《Wits & Wagers》
 
-![[page_335.png]]
 :::

@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p399_0.png]]
 
 # Description
@@ -26,9 +27,10 @@ Ra (Knizia, 1999)
 Stockpile (Sobol and Orden, 2015)
 Twilight Struggle (Gupta and Matthews, 2005)
 
-![[page_401.png]]
 :::
+
 :::lang zh
+
 ![[p399_0.png]]
 
 # 描述
@@ -58,5 +60,4 @@ Ra (Knizia, 1999) - 《Ra》
 Stockpile (Sobol and Orden, 2015) - 《股市大亨》
 Twilight Struggle (Gupta and Matthews, 2005) - 《冷战热斗》
 
-![[page_401.png]]
 :::

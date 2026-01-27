@@ -1,4 +1,5 @@
 :::lang en
+
 ![[p91_0.png]]
 
 # Description
@@ -18,9 +19,10 @@ Pillars of the Earth (Rieneck and Stadler, 2006)
 A Victory Lost: Crisis in Ukraine 1942–1943 (Nakamura, 2006)
 Warrior Knights (Carver, Clequin, Faidutti, and Konieczka, 2006)
 
-![[page_92.png]]
 :::
+
 :::lang zh
+
 ![[p91_0.png]]
 
 # 描述
@@ -40,5 +42,4 @@ Pillars of the Earth (Rieneck and Stadler, 2006) - 《Pillars of the Earth》
 A Victory Lost: Crisis in Ukraine 1942–1943 (Nakamura, 2006) - 《A Victory Lost: Crisis in Ukraine 1942–1943》
 Warrior Knights (Carver, Clequin, Faidutti, and Konieczka, 2006) - 《Warrior Knights》
 
-![[page_92.png]]
 :::
