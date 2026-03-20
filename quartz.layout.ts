@@ -5,7 +5,29 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [
+    Component.Comments({
+      provider: 'giscus',
+      options: {
+        // data-repo
+        repo: 'gamesushi/quartz',
+        // data-repo-id
+        repoId: 'R_kgDORCLNog',
+        // data-category
+        category: 'Announcements',
+        // data-category-id
+        categoryId: 'DIC_kwDORCLNos4C42F_',
+        // data-mapping
+        mapping: 'pathname',
+        // data-strict
+        strict: false,
+        // data-reactions-enabled
+        reactionsEnabled: true,
+        // data-input-position
+        inputPosition: 'bottom',
+      }
+    }),
+  ],
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/jackyzha0/quartz",
